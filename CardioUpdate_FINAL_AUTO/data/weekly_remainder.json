@@ -1,5 +1,2805 @@
 [
   {
+    "title": "Pain Catastrophising in People With No Pain: Systematic Review and Latent Class Analysis.",
+    "doi": "10.1111/papr.70229",
+    "pmid": "43104690",
+    "pmcid": "PMC13815650",
+    "url": "https://doi.org/10.1111/papr.70229",
+    "firstPublicationDate": "2027-01-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Systematic Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Trends in Pharmaceutical Dispensing for Bipolar Disorder in Aotearoa New Zealand.",
+    "doi": "10.1111/bdi.70211",
+    "pmid": "43104733",
+    "pmcid": "PMC13815653",
+    "url": "https://doi.org/10.1111/bdi.70211",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "The neuroendocrine integration of stress networks.",
+    "doi": "10.1111/jne.70334",
+    "pmid": "43104647",
+    "pmcid": "PMC13815527",
+    "url": "https://doi.org/10.1111/jne.70334",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "The Bidirectional Relationship Between Leisure Activity and Loneliness Among Older Adults: A Population-Based Longitudinal Study.",
+    "doi": "10.1002/brb3.71948",
+    "pmid": "43099888",
+    "pmcid": "PMC13812628",
+    "url": "https://doi.org/10.1002/brb3.71948",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Staffing estimation in diagnostic medical physics: A comparison of workforce models applied to a single academic institution.",
+    "doi": "10.1002/acm2.70927",
+    "pmid": "43104699",
+    "pmcid": "PMC13815662",
+    "url": "https://doi.org/10.1002/acm2.70927",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "other",
+        "Comparative Study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Safety and Pharmacokinetics of the Long-Acting SARS-CoV-2 Antibody Combination AZD7442 in a Pediatric Population: Results From the TRUST Study.",
+    "doi": "10.1111/cts.70791",
+    "pmid": "43103822",
+    "pmcid": "PMC13814662",
+    "url": "https://doi.org/10.1111/cts.70791",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Multicenter Study",
+        "Clinical Trial, Phase I",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Resident Outcomes of Homelike Models of Care in Long Term Care: A Retrospective Propensity-Score Matched Comparative Cohort Study.",
+    "doi": "10.1111/ajag.70255",
+    "pmid": "43104687",
+    "pmcid": "PMC13815652",
+    "url": "https://doi.org/10.1111/ajag.70255",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Comparative Study",
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Quinazoline Derivatives as Potent and Selective G Protein-Coupled Receptor Kinase 5 and 6 Inhibitors, Structure-Activity Relationships and X-Ray Structural Studies.",
+    "doi": "10.1002/cmdc.70580",
+    "pmid": "43104610",
+    "pmcid": "PMC13815336",
+    "url": "https://doi.org/10.1002/cmdc.70580",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Pyrroloquinoline Quinone as Add-On Treatment for Negative and Cognitive Symptoms in Chronic Schizophrenia: Study Protocol for a Randomized Double-Blinded Placebo-Controlled Trial.",
+    "doi": "10.1002/brb3.71983",
+    "pmid": "43102900",
+    "pmcid": "PMC13814350",
+    "url": "https://doi.org/10.1002/brb3.71983",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Clinical Trial Protocol",
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Prevention of Lower Limb Reamputation in People With Diabetes: A Scoping Review and Evidence Synthesis.",
+    "doi": "10.1002/jfa2.70241",
+    "pmid": "43102121",
+    "pmcid": "PMC13813265",
+    "url": "https://doi.org/10.1002/jfa2.70241",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Scoping Review",
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Paeonia lactiflora Pall. Extracts Alleviate Depressive and Anxiety Symptoms of PMDD-LDS by Binding to GABAA-Rs and Inhibiting Cl- Channel Current.",
+    "doi": "10.1002/brb3.71952",
+    "pmid": "43102836",
+    "pmcid": "PMC13814269",
+    "url": "https://doi.org/10.1002/brb3.71952",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Non-coding RNAs in cardiac development: Molecular mechanisms and signalling pathway interactions.",
+    "doi": "10.1002/ctm2.70909",
+    "pmid": "43106080",
+    "pmcid": "PMC13815937",
+    "url": "https://doi.org/10.1002/ctm2.70909",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Feasibility of artificial intelligence-assisted deliverable volumetric-modulated arc therapy planning for esophageal cancer.",
+    "doi": "10.1002/acm2.70924",
+    "pmid": "43104678",
+    "pmcid": "PMC13815538",
+    "url": "https://doi.org/10.1002/acm2.70924",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Developing a Conceptual Core Competency Framework for Weight Management Nurses Using a Straussian Grounded Theory Approach.",
+    "doi": "10.1002/nop2.71064",
+    "pmid": "43104279",
+    "pmcid": "PMC13814823",
+    "url": "https://doi.org/10.1002/nop2.71064",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Construction of a Core Competence Evaluation Index System for Specialist Nurses in Maxillofacial Surgery Under the Background of Digital Intelligence in China: A Delphi Study.",
+    "doi": "10.1002/nop2.71079",
+    "pmid": "43104707",
+    "pmcid": "PMC13815667",
+    "url": "https://doi.org/10.1002/nop2.71079",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Chromosome-scale genome assembly of Wonderful pomegranate and haplotype reconstruction from single-pollen genome sequencing.",
+    "doi": "10.1002/tpg2.70339",
+    "pmid": "43104790",
+    "pmcid": "PMC13815789",
+    "url": "https://doi.org/10.1002/tpg2.70339",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Bio-Active Graft (Bag) Technique for Complex Wounds: A Retrospective Analysis of 17 Consecutive Cases.",
+    "doi": "10.1111/iwj.71032",
+    "pmid": "43100033",
+    "pmcid": "PMC13812730",
+    "url": "https://doi.org/10.1111/iwj.71032",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Amino Acid Chemometric Profiling Reveals Nutritional Variability Among 21 Chrysanthemum and Related Asteraceae Flower Accessions.",
+    "doi": "10.1002/cbdv.71968",
+    "pmid": "43104260",
+    "pmcid": "PMC13815106",
+    "url": "https://doi.org/10.1002/cbdv.71968",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "A Randomized Controlled Clinical Study on the Efficacy of Tiaoren Tongdu Acupuncture in Older Adults With Mild-to-Moderate Depression.",
+    "doi": "10.1002/brb3.71964",
+    "pmid": "43099936",
+    "pmcid": "PMC13812635",
+    "url": "https://doi.org/10.1002/brb3.71964",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Slit-Like Ventricles in Diffuse Cerebral Edema After Cardiac Arrest: A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815735",
+    "url": "https://europepmc.org/article/PMC/PMC13815735",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Skin in Deep Space: Dermatological Challenges of Long-Duration Lunar and Mars Exploration Missions",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815260",
+    "url": "https://europepmc.org/article/PMC/PMC13815260",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Severe Immune-Mediated Steroid-Refractory Thrombocytopenia in a Patient With COVID-19",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815460",
+    "url": "https://europepmc.org/article/PMC/PMC13815460",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Sacubitril/Valsartan Versus Angiotensin-Converting Enzyme Inhibitor or Angiotensin Receptor Blocker Therapy: Rehospitalization Outcomes in a Predominantly Hispanic Population With Heart Failure",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816087",
+    "url": "https://europepmc.org/article/PMC/PMC13816087",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Role of Vitamin D as an Adjunctive Therapy in the Treatment of Type 2 Diabetes Mellitus: An Evidence-Based Review",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815802",
+    "url": "https://europepmc.org/article/PMC/PMC13815802",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Role of Family Medicine in Acute Diabetic Emergencies and Related Healthcare Utilization: A Systematic Review",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816208",
+    "url": "https://europepmc.org/article/PMC/PMC13816208",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Role of Brain Magnetic Resonance Imaging in the Evaluation of Seizure Disorders at a Tertiary Care Centre in Rajasthan, India: A Descriptive Observational Study",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815592",
+    "url": "https://europepmc.org/article/PMC/PMC13815592",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Recent developments in niosomal drug delivery for effective wound healing",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13814725",
+    "url": "https://europepmc.org/article/PMC/PMC13814725",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "New surgical technique for repairing ALCAPA originating from the non-facing pulmonary sinus: The Aswan Drawbridge technique",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816197",
+    "url": "https://europepmc.org/article/PMC/PMC13816197",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Multiple Causes of Death Associated With Stroke in Young Adults Aged 20-49 Years in Brazil: A Population-Based Time-Series Analysis From 2015 to 2024",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815946",
+    "url": "https://europepmc.org/article/PMC/PMC13815946",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Mobility-Related Disability, Body Mass Index, and Cardiometabolic Disease Among Adults in Puducherry, India: A Cross-Sectional Mediation Analysis",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816024",
+    "url": "https://europepmc.org/article/PMC/PMC13816024",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Mitochondrial and inflammatory mechanisms linking SGLT2 inhibition to cardiac aging: a narrative review of mitohormesis, NLRP3 suppression, and cellular senescence",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13814727",
+    "url": "https://europepmc.org/article/PMC/PMC13814727",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Long-Term Phosphodiesterase Type 5 (PDE5) Inhibitor Therapy and Serum Uric Acid Levels in Men With Erectile Dysfunction: A Retrospective Analysis",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815736",
+    "url": "https://europepmc.org/article/PMC/PMC13815736",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Lactate Kinetics and Procalcitonin Clearance as Predictors of 28-Day Mortality in Patients With Sepsis Admitted to a Medical Intensive Care Unit: A Prospective Observational Study",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815242",
+    "url": "https://europepmc.org/article/PMC/PMC13815242",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Inflammatory cytokine signatures and factors associated with cardiogenic shock in acute coronary syndrome: Insights from an observational study",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816196",
+    "url": "https://europepmc.org/article/PMC/PMC13816196",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Histidine-Tryptophan-Ketoglutarate (Custodiol) Cardioplegia in the Arterial Switch Operation for Transposition of the Great Arteries: A Systematic Review",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815801",
+    "url": "https://europepmc.org/article/PMC/PMC13815801",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Giant Type II Sacrococcygeal Teratoma in a Neonate: A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816086",
+    "url": "https://europepmc.org/article/PMC/PMC13816086",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Fulminant Emphysematous Hepatic Abscesses Due to Clostridium perfringens With Massive Intravascular Hemolysis: A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815457",
+    "url": "https://europepmc.org/article/PMC/PMC13815457",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Extracellular vesicles in cardiovascular diseases: From molecular signatures to therapeutic applications",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816192",
+    "url": "https://europepmc.org/article/PMC/PMC13816192",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Energy Drink Consumption, Caffeine Knowledge, and Screening Attitudes Among Medical Students at Two U.S. Medical Schools",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815953",
+    "url": "https://europepmc.org/article/PMC/PMC13815953",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Emerging Technologies in Aquatic Physical Therapy and Rehabilitation: A Systematic Review",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816132",
+    "url": "https://europepmc.org/article/PMC/PMC13816132",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Efficacy and Safety of DoceAqualip in a Patient With Metastatic Triple-Negative Breast Cancer Beyond 40 Cycles: A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816211",
+    "url": "https://europepmc.org/article/PMC/PMC13816211",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Effects of synbiotic supplementation on inflammatory and anti-inflammatory markers in adults: A GRADE-assessed systematic review and meta-analysis of randomized controlled trials",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13814607",
+    "url": "https://europepmc.org/article/PMC/PMC13814607",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Do left ventricular non-compaction findings in special populations reflect a reversible physiological adaptation or a structural cardiomyopathy with clinical implications?",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816193",
+    "url": "https://europepmc.org/article/PMC/PMC13816193",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Designing for the heart: How architecture shapes cardiac care",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816191",
+    "url": "https://europepmc.org/article/PMC/PMC13816191",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Editorial"
+      ]
+    }
+  },
+  {
+    "title": "Comparison of Opioid Utilization With Different Perioperative Pain Protocols After Scheduled Cesarean Delivery",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816150",
+    "url": "https://europepmc.org/article/PMC/PMC13816150",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Association Between Vitamin A Deficiency and Pneumonia Severity in Hospitalized Children Aged Six Months to Five Years",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816165",
+    "url": "https://europepmc.org/article/PMC/PMC13816165",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Appropriate Complexity: Designing specialist cardiac care in Rwanda",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816194",
+    "url": "https://europepmc.org/article/PMC/PMC13816194",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "A Case of Postpartum Pulmonary Edema Associated With Prolonged Trendelenburg Positioning",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816025",
+    "url": "https://europepmc.org/article/PMC/PMC13816025",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "A Case Report on Cardiovascular Rehabilitation After Repair of Residual Aortic Dissection: An Under-Explored Benefit?",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816203",
+    "url": "https://europepmc.org/article/PMC/PMC13816203",
+    "firstPublicationDate": "2026-11-29",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Validation of the qLabs FIB Point-of-Care Fibrinogen Test for Hemostasis Management in Cardiothoracic Surgery Patients During Cardiopulmonary Bypass.",
+    "doi": "10.1111/ijlh.70280",
+    "pmid": "43106085",
+    "pmcid": "",
+    "url": "https://doi.org/10.1111/ijlh.70280",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Letter"
+      ]
+    }
+  },
+  {
+    "title": "The association between work experiences and chronic health conditions: Using data from the MIDUS study.",
+    "doi": "10.1177/13591053261507871",
+    "pmid": "43106063",
+    "pmcid": "",
+    "url": "https://doi.org/10.1177/13591053261507871",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Surgical reentry and evolving post-transplant risk among durable LVAD recipients.",
+    "doi": "10.1016/j.healun.2026.10.024",
+    "pmid": "43106226",
+    "pmcid": "",
+    "url": "https://doi.org/10.1016/j.healun.2026.10.024",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Letter"
+      ]
+    }
+  },
+  {
+    "title": "Stomach-Brain Coupling, Heartbeat-Evoked Potentials, and Interoceptive Appraisal for Body Dissatisfaction: An OPM-MEG Study",
+    "doi": "10.31234/osf.io/kg29b_v1",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.31234/osf.io/kg29b_v1",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Preprint"
+      ]
+    }
+  },
+  {
+    "title": "Stomach-Brain Coupling, Heartbeat-Evoked Potentials, and Interoceptive Appraisal for Body Dissatisfaction: An OPM-MEG Study",
+    "doi": "10.31234/osf.io/kg29b",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.31234/osf.io/kg29b",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Preprint"
+      ]
+    }
+  },
+  {
+    "title": "Socioeconomic disparities in sudden cardiac arrest and modeled lifestyle-modification scenarios in Korea: a multicenter case-control study.",
+    "doi": "10.1080/07853890.2026.2769221",
+    "pmid": "43106043",
+    "pmcid": "",
+    "url": "https://doi.org/10.1080/07853890.2026.2769221",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Multicenter Study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Serum Neurogranin as a Diagnostic Biomarker for Acute Ischemic Stroke: Performance Comparison Between Thrombotic and Embolic subtypes",
+    "doi": "10.12688/f1000research.173387.3",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.12688/f1000research.173387.3",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Preprint"
+      ]
+    }
+  },
+  {
+    "title": "Sarcopenia, Dynapenia, and Myopenia: Underrecognized Burdens in Chagas Disease",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13813268",
+    "url": "https://europepmc.org/article/PMC/PMC13813268",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Reply: Gender-based comparison of clinical, epidemiological, and laboratory characteristics in hemodialysis patients",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13814470",
+    "url": "https://europepmc.org/article/PMC/PMC13814470",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Reply"
+      ]
+    }
+  },
+  {
+    "title": "Patient acceptability of remotely controlled cardiac MRI acquisition across 75– 1,200 km: a mixed-methods study across Denmark and the Faroe Islands",
+    "doi": "10.21203/rs.3.rs-11686132/v1",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-11686132/v1",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Preprint"
+      ]
+    }
+  },
+  {
+    "title": "Multimodality imaging of an interventricular septal hemangioma with dual coronary supply.",
+    "doi": "10.1080/00015385.2026.2766091",
+    "pmid": "43106061",
+    "pmcid": "",
+    "url": "https://doi.org/10.1080/00015385.2026.2766091",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Material Biology and Engineering of Silk Fibroin: Translational Medicine Perspectives",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816146",
+    "url": "https://europepmc.org/article/PMC/PMC13816146",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Long-term Outcomes of Interwoven Nitinol Stents for Intragraft Stenosis in Hemodialysis Grafts.",
+    "doi": "10.1177/15385744261513785",
+    "pmid": "43106198",
+    "pmcid": "",
+    "url": "https://doi.org/10.1177/15385744261513785",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "In Vitro and In Vivo Evaluation of the Neuroprotective Effects of Methanolic Bark Extract of Aporosa cardiosperma in Experimental Models Relevant to Alzheimer's Disease.",
+    "doi": "10.1007/s12035-026-06370-1",
+    "pmid": "43104223",
+    "pmcid": "PMC13815001",
+    "url": "https://doi.org/10.1007/s12035-026-06370-1",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Hybrid Reconstruction of Autogenous Hemodialysis Vascular Access After Repeated Access Infections and Central Venous Occlusion.",
+    "doi": "10.1177/15385744261513783",
+    "pmid": "43106132",
+    "pmcid": "",
+    "url": "https://doi.org/10.1177/15385744261513783",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Homeopathy for Hypertension: A Systematic Review and Meta-Analysis.",
+    "doi": "10.1177/27683605261511044",
+    "pmid": "43106159",
+    "pmcid": "",
+    "url": "https://doi.org/10.1177/27683605261511044",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Hepatocyte‐Targeted Delivery of Recombinant Uricase mRNA via Novel Ionizable Lipid Nanoparticles for Hyperuricemia Treatment",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816148",
+    "url": "https://europepmc.org/article/PMC/PMC13816148",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Heart‐Brain Interaction and Its Relevance for Individual Trait Characteristics",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13816154",
+    "url": "https://europepmc.org/article/PMC/PMC13816154",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Guillain–Barré Syndrome Following Dengue Fever: A Rare Case Report From Sudan",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815782",
+    "url": "https://europepmc.org/article/PMC/PMC13815782",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study"
+      ]
+    }
+  },
+  {
+    "title": "Gastrodin mitigates vascular dementia via SIRT1-mediated eIF2α deacetylation and ER stress reduction.",
+    "doi": "10.1186/s13020-026-01486-x",
+    "pmid": "43104442",
+    "pmcid": "PMC13815980",
+    "url": "https://doi.org/10.1186/s13020-026-01486-x",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "From Multimodality Imaging to Cardiac Digital Twins for Ventricular Tachycardia Ablation.",
+    "doi": "10.1111/pace.70511",
+    "pmid": "43106141",
+    "pmcid": "",
+    "url": "https://doi.org/10.1111/pace.70511",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Evaluation of Feature Attributes for the Prediction of Heart Disease Using Machine Learning",
+    "doi": "10.12688/f1000research.178061.2",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.12688/f1000research.178061.2",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Preprint"
+      ]
+    }
+  },
+  {
+    "title": "Electroacupuncture pretreatment for the prevention of acute myocardial ischaemia in mice: A mechanistic study based on the cholinergic anti-inflammatory pathway.",
+    "doi": "10.1177/09645284261501982",
+    "pmid": "43106131",
+    "pmcid": "",
+    "url": "https://doi.org/10.1177/09645284261501982",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Divergent Future Trajectories of Injury Hospitalization Burdens Attributable to Temperature and Its Variability Under Climate Change in Northwest China",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815936",
+    "url": "https://europepmc.org/article/PMC/PMC13815936",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Designing a community-based hypertension prevention intervention in rural, low-resource South Africa: a participatory mixed-methods study protocol",
+    "doi": "10.12688/f1000research.188915.1",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.12688/f1000research.188915.1",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Preprint"
+      ]
+    }
+  },
+  {
+    "title": "Cuff properties and blood pressure accuracy: a quantitative assessment.",
+    "doi": "10.1080/03091902.2026.2768557",
+    "pmid": "43106162",
+    "pmcid": "",
+    "url": "https://doi.org/10.1080/03091902.2026.2768557",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Biallelic MYBPC3-Related Cardiomyopathy: A Record-Early Fetal Presentation at 17 Weeks.",
+    "doi": "10.1177/10935266261510470",
+    "pmid": "43106123",
+    "pmcid": "",
+    "url": "https://doi.org/10.1177/10935266261510470",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Aortic Gene Expression and Aortic Aneurysm Susceptibility: Genetic Associations and Tissue Expression Characteristics.",
+    "doi": "10.1177/15578100261511711",
+    "pmid": "43106152",
+    "pmcid": "",
+    "url": "https://doi.org/10.1177/15578100261511711",
+    "firstPublicationDate": "2026-11-28",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "[Cardiovascular epidemiological transition among young Brazilians: a time-series analysis, Brazil, 2008-2024].",
+    "doi": "10.1590/s2237-96222026v35e20251498.pt",
+    "pmid": "43105652",
+    "pmcid": "PMC13814417",
+    "url": "https://doi.org/10.1590/s2237-96222026v35e20251498.pt",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Whole-slide digital holographic microscopy for quantitative, label-free assessment of laser coagulation in esophageal models.",
+    "doi": "10.1117/1.jbo.31.11.116504",
+    "pmid": "43105998",
+    "pmcid": "PMC13814488",
+    "url": "https://doi.org/10.1117/1.jbo.31.11.116504",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "When Mind Controls the Heart: A Rare and Diagnostically Challenging Cause of Recurrent Syncope; Ictal Asystole–A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815534",
+    "url": "https://europepmc.org/article/PMC/PMC13815534",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study"
+      ]
+    }
+  },
+  {
+    "title": "Unmasking Intramural Preferential Propagation Using First‐Deflection and Near‐Field Annotation Mapping",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815043",
+    "url": "https://europepmc.org/article/PMC/PMC13815043",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "brief-report",
+        "Brief Report"
+      ]
+    }
+  },
+  {
+    "title": "Transient telomerase mRNA delivery extends the proliferative capacity of patient-derived Duchenne muscular dystrophy myogenic progenitors",
+    "doi": "10.64898/2026.11.25.769108",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.11.25.769108",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Preprint"
+      ]
+    }
+  },
+  {
+    "title": "Transient ischemic attacks and stroke as precursors to cognitive impairment and dementia: a narrative review of risks and preventive strategies.",
+    "doi": "10.1590/1980-5764-dn-2026-0484",
+    "pmid": "43105733",
+    "pmcid": "PMC13813199",
+    "url": "https://doi.org/10.1590/1980-5764-dn-2026-0484",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Thrombosis in tumor immunotherapy, anticoagulant therapy, and thrombosis-based anticancer approaches.",
+    "doi": "10.1186/s40364-026-01028-5",
+    "pmid": "43104549",
+    "pmcid": "PMC13815990",
+    "url": "https://doi.org/10.1186/s40364-026-01028-5",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "The influence of manikin sex on basic life support performance: a pilot study.",
+    "doi": "10.1186/s12245-026-01445-1",
+    "pmid": "43104323",
+    "pmcid": "PMC13815964",
+    "url": "https://doi.org/10.1186/s12245-026-01445-1",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Sequential Treatment of Pyoderma Gangrenosum With Glucocorticoids and Topical Traditional Chinese Medicine: A Case Report and Literature Review",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815343",
+    "url": "https://europepmc.org/article/PMC/PMC13815343",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study"
+      ]
+    }
+  },
+  {
+    "title": "Selective long-term cognitive outcomes after COVID-19 during pregnancy.",
+    "doi": "10.1590/1980-5764-dn-2026-0545",
+    "pmid": "43105389",
+    "pmcid": "PMC13813200",
+    "url": "https://doi.org/10.1590/1980-5764-dn-2026-0545",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Reviewed article: Martins, GK; Reis, MEDS; Lima, JVL; Dantas, CF. Cardiovascular epidemiological transition among young Brazilians: a time-series analysis, Brazil, 2008-2024. Epidemiol Serv Saude. 2026:35;e20251498.",
+    "doi": "10.1590/s2237-96222026v35e20251498.a",
+    "pmid": "43105662",
+    "pmcid": "PMC13814416",
+    "url": "https://doi.org/10.1590/s2237-96222026v35e20251498.a",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "reviewer-report",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Rethinking Normal: Estimated Right Ventricular Systolic Pressure Below 35mmHg and Mortality Risk.",
+    "doi": "10.1016/j.echo.2026.11.014",
+    "pmid": "43103643",
+    "pmcid": "",
+    "url": "https://doi.org/10.1016/j.echo.2026.11.014",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Quercetin capped gold nanoparticles mitigate doxorubicin induced oxidative stress in H9c2 cardiomyoblasts.",
+    "doi": "10.1186/s11671-026-05158-5",
+    "pmid": "43102565",
+    "pmcid": "PMC13815137",
+    "url": "https://doi.org/10.1186/s11671-026-05158-5",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Prone Position Baker's Cyst Excision With Exemplary Recovery in a Resource‐Constrained Setting: A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815530",
+    "url": "https://europepmc.org/article/PMC/PMC13815530",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study"
+      ]
+    }
+  },
+  {
+    "title": "Predictive radiographic risk factors for adjacent segment degeneration following degenerative lumbar spine fusion: a systematic review and meta-analysis.",
+    "doi": "10.1007/s10143-026-04552-y",
+    "pmid": "43102517",
+    "pmcid": "PMC13815007",
+    "url": "https://doi.org/10.1007/s10143-026-04552-y",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Potential mediating role of metabolomic signatures in the association between periodontal disease and cardiovascular disease.",
+    "doi": "10.1038/s44325-026-00163-0",
+    "pmid": "43103972",
+    "pmcid": "PMC13814911",
+    "url": "https://doi.org/10.1038/s44325-026-00163-0",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Pituitary dysfunction and longitudinal endocrine changes in primary empty sella: a real-world retrospective study.",
+    "doi": "10.1186/s12902-026-02763-4",
+    "pmid": "43104429",
+    "pmcid": "PMC13813585",
+    "url": "https://doi.org/10.1186/s12902-026-02763-4",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Phytochemical Modulation of Oncogenic Signaling in Hematological Malignancies: Mechanistic Insights and Emerging Therapeutic Strategies",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815535",
+    "url": "https://europepmc.org/article/PMC/PMC13815535",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Phosphodiesterases: classes, mechanisms of action, physiology, diseases, inhibitors, and therapy.",
+    "doi": "10.1186/s43556-026-00684-1",
+    "pmid": "43102773",
+    "pmcid": "PMC13815066",
+    "url": "https://doi.org/10.1186/s43556-026-00684-1",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Oral Tofacitinib for Rapid Clinical Improvement in Generalized Refractory Pigmented Purpuric Dermatosis: A Report of Two Cases",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815531",
+    "url": "https://europepmc.org/article/PMC/PMC13815531",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study"
+      ]
+    }
+  },
+  {
+    "title": "Obstructive sleep apnea and in-hospital pulmonary events in robot-assisted radical prostatectomy: a nationwide study.",
+    "doi": "10.1007/s11701-026-04225-4",
+    "pmid": "43102681",
+    "pmcid": "PMC13814958",
+    "url": "https://doi.org/10.1007/s11701-026-04225-4",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Obstructive Sleep Apnea and Upper Aerodigestive Complications after Single- and Multilevel ACDF: A National Propensity-Matched Cohort Study.",
+    "doi": "10.1177/21925682261513706",
+    "pmid": "43102149",
+    "pmcid": "PMC13814887",
+    "url": "https://doi.org/10.1177/21925682261513706",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Novel toilet filtration system for contrast material removal at the source: first outpatient results.",
+    "doi": "10.1186/s13244-026-02480-5",
+    "pmid": "43104171",
+    "pmcid": "PMC13815115",
+    "url": "https://doi.org/10.1186/s13244-026-02480-5",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "New technologies and cardiovascular longevity: From reactive cardiology to proactive longevity engineering.",
+    "doi": "10.1016/j.pcad.2026.11.018",
+    "pmid": "43103554",
+    "pmcid": "",
+    "url": "https://doi.org/10.1016/j.pcad.2026.11.018",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Microbiome-Guided Personalized Interventions in Lifestyle Medicine: A Narrative Review",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13814886",
+    "url": "https://europepmc.org/article/PMC/PMC13814886",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "May-Thurner Syndrome as an Underrecognized Cause of Iliofemoral Deep Vein Thrombosis in a Young Adult Male.",
+    "doi": "10.1002/ccr3.74001",
+    "pmid": "43105753",
+    "pmcid": "PMC13813263",
+    "url": "https://doi.org/10.1002/ccr3.74001",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Marked Neurological and Cardiac Improvement Following 6 Months of Omaveloxolone Therapy in a Young Woman With Friedreich Ataxia: A Case Report.",
+    "doi": "10.1002/ccr3.73934",
+    "pmid": "43105379",
+    "pmcid": "PMC13813260",
+    "url": "https://doi.org/10.1002/ccr3.73934",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Leadless versus traditional pacemakers post-TAVI: a two-center study of device performance, complications, and access disparities.",
+    "doi": "10.1016/j.amjcard.2026.11.040",
+    "pmid": "43103558",
+    "pmcid": "",
+    "url": "https://doi.org/10.1016/j.amjcard.2026.11.040",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Large-scale plasma metabolomics and risk of incident glaucoma: UK Biobank prospective cohort and multi-omics study.",
+    "doi": "10.1136/bjo-2026-330904",
+    "pmid": "43103835",
+    "pmcid": "",
+    "url": "https://doi.org/10.1136/bjo-2026-330904",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Laminin-based basement membrane network governs tissue morphogenesis and biomechanical stabilization of developing cardiac valves.",
+    "doi": "10.1126/sciadv.aee7280",
+    "pmid": "43102953",
+    "pmcid": "PMC13814114",
+    "url": "https://doi.org/10.1126/sciadv.aee7280",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Incidental Detection of a Large Atrial Septal Defect During Evaluation of Tic Exacerbations in a Girl With Tourette's Disorder: A Case Report.",
+    "doi": "10.1155/crps/1394457",
+    "pmid": "43105887",
+    "pmcid": "PMC13813959",
+    "url": "https://doi.org/10.1155/crps/1394457",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "In silico DNA gyrase binding analysis of levofloxacin degradants: integrating DFT calculations, molecular docking, and dynamics simulation.",
+    "doi": "10.1039/d6ra06833b",
+    "pmid": "43105432",
+    "pmcid": "PMC13812745",
+    "url": "https://doi.org/10.1039/d6ra06833b",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Impact of the Wood-Burning Justa Stove Intervention on Inflammation in a Stepped-Wedge Randomised Trial in Rural Honduras.",
+    "doi": "10.1029/2026gh001871",
+    "pmid": "43105643",
+    "pmcid": "PMC13813022",
+    "url": "https://doi.org/10.1029/2026gh001871",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Identification and Validation of Urinary Ceruloplasmin as a Promising Non‐Invasive Biomarker of Tubulointerstitial Fibrosis",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815665",
+    "url": "https://europepmc.org/article/PMC/PMC13815665",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "High-Normal Serum GGT Is Associated With Hepatobiliary Carcinoma in an East Asian Population: A Dose-Response Meta-Analysis.",
+    "doi": "10.1002/jgh3.70489",
+    "pmid": "43105745",
+    "pmcid": "PMC13813267",
+    "url": "https://doi.org/10.1002/jgh3.70489",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Healthy Vitamin D Status in Elite Athletes Is Associated With Lower Stress Fracture Risk, Higher Bone Mineral Density, and Reduced Bone Resorption Markers.",
+    "doi": "10.1002/ars2.70143",
+    "pmid": "43105317",
+    "pmcid": "PMC13813069",
+    "url": "https://doi.org/10.1002/ars2.70143",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Gurmar (Gymnema sylvestre) as a Natural Modulator of Sweet Taste and Glycemic Response in Food and Health",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815339",
+    "url": "https://europepmc.org/article/PMC/PMC13815339",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Genetic Association and Potential Molecular Links Between Ankylosing Spondylitis and Atlantoaxial Subluxation: A Multiomics Mendelian Randomization Study.",
+    "doi": "10.1155/humu/7844867",
+    "pmid": "43105625",
+    "pmcid": "PMC13813116",
+    "url": "https://doi.org/10.1155/humu/7844867",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Fracture of a Peripherally Inserted Central Catheter in a Pediatric Patient: A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815344",
+    "url": "https://europepmc.org/article/PMC/PMC13815344",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study"
+      ]
+    }
+  },
+  {
+    "title": "Familial erythrocytosis, differential diagnosis and clinical impact.",
+    "doi": "10.1186/s13052-026-02294-7",
+    "pmid": "43099562",
+    "pmcid": "PMC13813380",
+    "url": "https://doi.org/10.1186/s13052-026-02294-7",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Expanding minimally invasive options in emergency general surgery: a multicentre evaluation of a novel MIS platform.",
+    "doi": "10.1007/s00068-026-03396-x",
+    "pmid": "43102615",
+    "pmcid": "PMC13814987",
+    "url": "https://doi.org/10.1007/s00068-026-03396-x",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Multicenter Study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Exon 35–44 Duplication in the DMD Gene Associated With a Mild Becker‐Like Dystrophinopathy Phenotype: A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815345",
+    "url": "https://europepmc.org/article/PMC/PMC13815345",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study"
+      ]
+    }
+  },
+  {
+    "title": "Exertional Syncope and Left Ventricular Hypertrabeculation in a Young Marine: A Diagnostic Challenge.",
+    "doi": "10.7759/cureus.120337",
+    "pmid": "43105767",
+    "pmcid": "PMC13813730",
+    "url": "https://doi.org/10.7759/cureus.120337",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Epidemiology of distal radius, proximal humerus and vertebral compression fractures in Qatar population.",
+    "doi": "10.1007/s11657-026-01793-8",
+    "pmid": "43102705",
+    "pmcid": "PMC13815010",
+    "url": "https://doi.org/10.1007/s11657-026-01793-8",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Effect of Time-Restricted Eating Windows on Weight Loss, Adherence, and Satisfaction: A Randomized Clinical Trial.",
+    "doi": "10.1002/oby.70333",
+    "pmid": "43104607",
+    "pmcid": "",
+    "url": "https://doi.org/10.1002/oby.70333",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Dry Eye Disease and Cardiometabolic Comorbidities.",
+    "doi": "10.1080/09286586.2026.2764148",
+    "pmid": "43102820",
+    "pmcid": "",
+    "url": "https://doi.org/10.1080/09286586.2026.2764148",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Diagnostic and Therapeutic Challenges in Exercise‐Induced Rhabdomyolysis: A Case Report",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815338",
+    "url": "https://europepmc.org/article/PMC/PMC13815338",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study"
+      ]
+    }
+  },
+  {
+    "title": "Design, synthesis, and antiseizure evaluation of benzhydryl 5-arylfuran-2-carboxylates: GABA-A/SV2A targeting, EEG, and ADMET profiling.",
+    "doi": "10.1039/d6ra09076a",
+    "pmid": "43105137",
+    "pmcid": "PMC13812657",
+    "url": "https://doi.org/10.1039/d6ra09076a",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Delayed inflammatory peak in adult varicella zoster virus vasculitis and the need for ongoing neurovascular monitoring.",
+    "doi": "10.1186/s13256-026-06894-z",
+    "pmid": "43104467",
+    "pmcid": "PMC13813418",
+    "url": "https://doi.org/10.1186/s13256-026-06894-z",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Concussion history and the range of chronic impairments.",
+    "doi": "10.1007/s00415-026-14289-9",
+    "pmid": "43102531",
+    "pmcid": "PMC13814949",
+    "url": "https://doi.org/10.1007/s00415-026-14289-9",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Comparison of Outcomes Between Single-Level Cervical Disc Arthroplasty and Anterior Cervical Discectomy and Fusion in Nicotine-Dependent Patients.",
+    "doi": "10.1177/21925682261504441",
+    "pmid": "43103410",
+    "pmcid": "PMC13814894",
+    "url": "https://doi.org/10.1177/21925682261504441",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Cerebellar haemorrhage associated with a congenital vascular malformation in a four-week-old Bernese mountain dog puppy.",
+    "doi": "10.1186/s13028-026-00897-y",
+    "pmid": "43104533",
+    "pmcid": "PMC13815979",
+    "url": "https://doi.org/10.1186/s13028-026-00897-y",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Central Hemodynamic Reloading and Reverse Remodeling After Cardiac Resynchronization Therapy: A Prospective Reference‐Cohort Study",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815539",
+    "url": "https://europepmc.org/article/PMC/PMC13815539",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Case Report: Wild-Type Transthyretin Amyloid Cardiomyopathy (ATTRwt-CM) in a 75-Year-Old Male: A Multimodal Imaging-Guided Diagnosis.",
+    "doi": "10.1155/cric/1496640",
+    "pmid": "43105531",
+    "pmcid": "PMC13812933",
+    "url": "https://doi.org/10.1155/cric/1496640",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Cardioprotective effects of AMPK activation in H1N1 influenza virus infection.",
+    "doi": "10.1126/sciadv.aec3205",
+    "pmid": "43102943",
+    "pmcid": "PMC13814111",
+    "url": "https://doi.org/10.1126/sciadv.aec3205",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Biomedical Assessment of Physiological Responses to Cupping Therapy in Humans: A Systematic Review.",
+    "doi": "10.1002/hsr2.73571",
+    "pmid": "43105627",
+    "pmcid": "PMC13813018",
+    "url": "https://doi.org/10.1002/hsr2.73571",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Bioactive Peptides From Camel Milk-Plant Protein Blends During Simulated Infant Digestion: Enhanced Functional Potential of the Camel-Chickpea System.",
+    "doi": "10.1002/fsn3.72608",
+    "pmid": "43105462",
+    "pmcid": "PMC13812806",
+    "url": "https://doi.org/10.1002/fsn3.72608",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Bimodal Age Pattern in the Rising Incidence of Stroke with Comorbid Diabetes: A 20-Year Population-Based Study in Shenzhen, China.",
+    "doi": "10.1007/s44197-026-00676-y",
+    "pmid": "43102709",
+    "pmcid": "PMC13815144",
+    "url": "https://doi.org/10.1007/s44197-026-00676-y",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Association of the ACE insertion/deletion polymorphism with diabetic retinopathy and machine learning-based risk prediction in a brazilian population: a pilot case-control study.",
+    "doi": "10.1007/s11033-026-13213-8",
+    "pmid": "43102698",
+    "pmcid": "PMC13814968",
+    "url": "https://doi.org/10.1007/s11033-026-13213-8",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "A scoping review of large-animal models of oleic acid-induced acute lung injury: a call for standardisation and improved translatability.",
+    "doi": "10.1186/s40635-026-00999-x",
+    "pmid": "43102770",
+    "pmcid": "PMC13815071",
+    "url": "https://doi.org/10.1186/s40635-026-00999-x",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "A novel TREX1 frameshift variant (c.802del p. (Arg268Glyfs*9) associated with retinal vasculopathy with cerebral leukoencephalopathy and systemic manifestations: a case report.",
+    "doi": "10.1186/s12886-026-05544-8",
+    "pmid": "43104340",
+    "pmcid": "PMC13815965",
+    "url": "https://doi.org/10.1186/s12886-026-05544-8",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "A GPC3-targeted MOF-818 nanoplatform for synergistic hepatocellular carcinoma therapy: integrating traditional Chinese medicine and nanotechnology.",
+    "doi": "10.1039/d6ra08718c",
+    "pmid": "43105645",
+    "pmcid": "PMC13813051",
+    "url": "https://doi.org/10.1039/d6ra08718c",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "A Case Report of Infantile Seizures Caused by Compound Heterozygous PPFIBP1 Variants.",
+    "doi": "10.1155/crpe/9664954",
+    "pmid": "43105691",
+    "pmcid": "PMC13813111",
+    "url": "https://doi.org/10.1155/crpe/9664954",
+    "firstPublicationDate": "2026-11-27",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Timing of Aspirin Initiation During Acute Pancreatitis and Its Effect On Long-Term Cardiovascular Outcomes.",
+    "doi": "10.1097/mcg.0000000000002472",
+    "pmid": "43102817",
+    "pmcid": "",
+    "url": "https://doi.org/10.1097/mcg.0000000000002472",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Stress granules: formation, biological functions, cellular signaling, diseases, and therapeutic targets.",
+    "doi": "10.1186/s43556-026-00685-0",
+    "pmid": "43097245",
+    "pmcid": "PMC13812228",
+    "url": "https://doi.org/10.1186/s43556-026-00685-0",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Severe Diabetic Foot Ulcer Complicated by Watershed Cerebral Infarction and Multiorgan Failure in Uncontrolled Type 2 Diabetes Mellitus: A Case Report.",
+    "doi": "10.1002/ccr3.74016",
+    "pmid": "43105185",
+    "pmcid": "PMC13812724",
+    "url": "https://doi.org/10.1002/ccr3.74016",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Preoperative botulinum toxin and its association with outcomes in complex incisional hernia repair.",
+    "doi": "10.1007/s00423-026-04391-x",
+    "pmid": "43097202",
+    "pmcid": "PMC13812109",
+    "url": "https://doi.org/10.1007/s00423-026-04391-x",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Placenta Accreta Spectrum After One Previous Caesarean Section and Prior Curettage: Diagnostic Evolution and Delayed Urological Complications Following Caesarean Hysterectomy: A Case Report.",
+    "doi": "10.1002/ccr3.74014",
+    "pmid": "43105390",
+    "pmcid": "PMC13812723",
+    "url": "https://doi.org/10.1002/ccr3.74014",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Pharmacogenomic Testing in Pediatric Medicine: A Literature-Based Overview of Implementation Programs.",
+    "doi": "10.1002/cpt.70577",
+    "pmid": "43098984",
+    "pmcid": "PMC13811977",
+    "url": "https://doi.org/10.1002/cpt.70577",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Parinaud Syndrome Secondary to a Unilateral Midbrain Infarction Triggered by an Isolated Hypertensive Episode: A Case Report.",
+    "doi": "10.1155/crnm/6640608",
+    "pmid": "43105460",
+    "pmcid": "PMC13812808",
+    "url": "https://doi.org/10.1155/crnm/6640608",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Frequency and clinical profile of acute de novo movement disorder presentations to the emergency department: a case series.",
+    "doi": "10.1136/bmjno-2026-001902",
+    "pmid": "43105526",
+    "pmcid": "PMC13812921",
+    "url": "https://doi.org/10.1136/bmjno-2026-001902",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "brief-report",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "D-Penicillamine Therapy and Aortic Root Dimensions in Wilson's Disease: A Cardiovascular Magnetic Resonance Study.",
+    "doi": "10.1002/jmd2.70147",
+    "pmid": "43105292",
+    "pmcid": "PMC13812526",
+    "url": "https://doi.org/10.1002/jmd2.70147",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Convergence of Multidrug Resistance and Hypervirulence-Associated Markers in Klebsiella pneumoniae Carrying NDM-5, OXA-48 and ESBLs Among COVID-19 Patients in Tunisia.",
+    "doi": "10.1155/ijm/6522544",
+    "pmid": "43105360",
+    "pmcid": "PMC13812644",
+    "url": "https://doi.org/10.1155/ijm/6522544",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Community Health Worker-Led Prescribing and Dispensing for Hypertension and Diabetes in Rural Lesotho: A Mixed-Methods Pilot Study.",
+    "doi": "10.5334/aogh.5222",
+    "pmid": "43105399",
+    "pmcid": "PMC13813171",
+    "url": "https://doi.org/10.5334/aogh.5222",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "A Rare Case of Endometrioid Cancer With Lymph Node Metastasis and Endometriosis.",
+    "doi": "10.1002/ccr3.73914",
+    "pmid": "43105097",
+    "pmcid": "PMC13812520",
+    "url": "https://doi.org/10.1002/ccr3.73914",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "A Misdiagnosed Left Coronary-Right Atrial Fistula With Aneurysmal Transformation Mimicking an Atrial Septal Defect: A Case Report.",
+    "doi": "10.1002/ccr3.74037",
+    "pmid": "43105428",
+    "pmcid": "PMC13812796",
+    "url": "https://doi.org/10.1002/ccr3.74037",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "case-study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Association Between Estimated Pulse Wave Velocity and Cardiovascular Disease Risk in Middle-Aged and Older Chinese Adults With Metabolic Dysfunction-Associated Fatty Liver Disease: A Cross-Sectional and Longitudinal Analysis of the CHARLS Cohort.",
+    "doi": "10.1155/crp/3430377",
+    "pmid": "43095122",
+    "pmcid": "PMC13798249",
+    "url": "https://doi.org/10.1155/crp/3430377",
+    "firstPublicationDate": "2026-11-25",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Prevalence and Associated Factors of Diabetic Complications Among Type 2 Diabetes Patients in Addis Ababa Hospitals, Ethiopia: Cross-Sectional Study.",
+    "doi": "10.1002/hsr2.73565",
+    "pmid": "43095378",
+    "pmcid": "PMC13797755",
+    "url": "https://doi.org/10.1002/hsr2.73565",
+    "firstPublicationDate": "2026-11-24",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Predicting Morbidity, Mortality, Revision, and Ambulation in Patients Undergoing Major Lower Limb Amputation for Peripheral Arterial Disease or Diabetes Mellitus: The Case for Regional Level Clinical Prediction Models.",
+    "doi": "10.1016/j.ejvs.2026.11.038",
+    "pmid": "43072712",
+    "pmcid": "",
+    "url": "https://doi.org/10.1016/j.ejvs.2026.11.038",
+    "firstPublicationDate": "2026-11-23",
+    "firstIndexDate": "2026-11-24",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Current Landscape of Stem Cells and Their Extracellular Vesicles in Chronic Kidney Disease: Mechanisms, Efficacy, and Translational Challenges.",
+    "doi": "10.2147/ijn.s657474",
+    "pmid": "43105811",
+    "pmcid": "PMC13813863",
+    "url": "https://doi.org/10.2147/ijn.s657474",
+    "firstPublicationDate": "2026-11-23",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Cluster-Sampled Survey on the Prevalence, Distribution, and Types of Congenital Heart Disease among School-Aged Children in a District of Kathmandu, Nepal.",
+    "doi": "10.5334/gh.1598",
+    "pmid": "43105385",
+    "pmcid": "PMC13813170",
+    "url": "https://doi.org/10.5334/gh.1598",
+    "firstPublicationDate": "2026-11-23",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Multicenter Study",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Extra-adrenal paragangliomas, protein losing enteropathy and cirrhosis on CT after Fontan repair",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815363",
+    "url": "https://europepmc.org/article/PMC/PMC13815363",
+    "firstPublicationDate": "2026-11-21",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Adult Congenital Heart Disease: At the Crossroads of Innovation (Webcast Sept 16 2026).",
+    "doi": "10.14797/mdcvj.1972",
+    "pmid": "43105899",
+    "pmcid": "PMC13814141",
+    "url": "https://doi.org/10.14797/mdcvj.1972",
+    "firstPublicationDate": "2026-11-20",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "Video-Audio Media",
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Patterns, characteristics and annual administration of propofol infusions in a single centre, paediatric intensive care unit",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13815359",
+    "url": "https://europepmc.org/article/PMC/PMC13815359",
+    "firstPublicationDate": "2026-11-19",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Laparoscopic surgery and cerebral oxygen saturation in neonates and infants: a prospective observational study",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13814648",
+    "url": "https://europepmc.org/article/PMC/PMC13814648",
+    "firstPublicationDate": "2026-11-18",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Characterization of Gut Microbiome in Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD).",
+    "doi": "10.3390/molecules31224175",
+    "pmid": "43093572",
+    "pmcid": "PMC13806579",
+    "url": "https://doi.org/10.3390/molecules31224175",
+    "firstPublicationDate": "2026-11-17",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Altered ROCK1/ROCK2 Expression and RhoA/ROCK-Related Transcriptional Signatures Across Human and Experimental Models of Alcohol Exposure.",
+    "doi": "10.3390/antiox15111476",
+    "pmid": "43089095",
+    "pmcid": "PMC13800055",
+    "url": "https://doi.org/10.3390/antiox15111476",
+    "firstPublicationDate": "2026-11-15",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Targeted Micronutritional Support in Adults with Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Prospective, Single-Arm Pilot Study of Hepatic Steatosis and Cardiometabolic Outcomes.",
+    "doi": "10.3390/nu18223784",
+    "pmid": "43092901",
+    "pmcid": "PMC13806373",
+    "url": "https://doi.org/10.3390/nu18223784",
+    "firstPublicationDate": "2026-11-14",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Midterm outcomes of mitral valve replacement in children: a retrospective study.",
+    "doi": "10.3389/fped.2026.1959948",
+    "pmid": "43105535",
+    "pmcid": "PMC13812836",
+    "url": "https://doi.org/10.3389/fped.2026.1959948",
+    "firstPublicationDate": "2026-11-13",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Higher left atrial volumetric/mechanical coupling index is associated with postoperative adverse events in significant aortic regurgitation.",
+    "doi": "10.3389/fcvm.2026.1935880",
+    "pmid": "43104991",
+    "pmcid": "PMC13812279",
+    "url": "https://doi.org/10.3389/fcvm.2026.1935880",
+    "firstPublicationDate": "2026-11-13",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Experimental models of hypoplastic left heart syndrome: multidimensional phenotyping for clinical translation.",
+    "doi": "10.3389/fcell.2026.1994933",
+    "pmid": "43105359",
+    "pmcid": "PMC13813144",
+    "url": "https://doi.org/10.3389/fcell.2026.1994933",
+    "firstPublicationDate": "2026-11-13",
+    "firstIndexDate": "2026-11-29",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Development and validation of A nomogram for predicting postreperfusion syndrome in pediatric living-donor liver transplantation patients.",
+    "doi": "10.3389/fped.2026.1914640",
+    "pmid": "43105057",
+    "pmcid": "PMC13812384",
+    "url": "https://doi.org/10.3389/fped.2026.1914640",
+    "firstPublicationDate": "2026-11-13",
+    "firstIndexDate": "2026-11-28",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Environmental Micro- and Nanoplastics and Metabolic Dysfunction-Associated Steatotic Liver Disease: A Current Review.",
+    "doi": "10.3390/biology15222076",
+    "pmid": "43088716",
+    "pmcid": "PMC13800219",
+    "url": "https://doi.org/10.3390/biology15222076",
+    "firstPublicationDate": "2026-11-12",
+    "firstIndexDate": "2026-11-26",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Gut Microbial Metabolites in Alzheimer's Disease: A Liver-Centered Perspective on the Gut-Liver-Brain Axis.",
+    "doi": "10.3390/microorganisms14112606",
+    "pmid": "43092470",
+    "pmcid": "PMC13806448",
+    "url": "https://doi.org/10.3390/microorganisms14112606",
+    "firstPublicationDate": "2026-11-11",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Adipose-Liver-Brain Redox Crosstalk in Obesity-Associated Cognitive Vulnerability: A Narrative Review.",
+    "doi": "10.3390/antiox15111459",
+    "pmid": "43089078",
+    "pmcid": "PMC13800066",
+    "url": "https://doi.org/10.3390/antiox15111459",
+    "firstPublicationDate": "2026-11-10",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Chronic Hepatitis B and Steatotic Liver Disease: From Bidirectional Interaction to Hepatocellular Carcinoma Risk.",
+    "doi": "10.3390/life16111866",
+    "pmid": "43090687",
+    "pmcid": "PMC13804619",
+    "url": "https://doi.org/10.3390/life16111866",
+    "firstPublicationDate": "2026-11-04",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "TC-E 5003 Reduces Hepatic Triglyceride Accumulation in Western Diet-Fed LDL Receptor Knockout and APOE*3-Leiden.CETP Mice.",
+    "doi": "10.3390/biom16111598",
+    "pmid": "43089987",
+    "pmcid": "PMC13800836",
+    "url": "https://doi.org/10.3390/biom16111598",
+    "firstPublicationDate": "2026-11-02",
+    "firstIndexDate": "2026-11-27",
+    "cardioupdate_detected_at": "2026-11-29",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
     "title": "Teaching the Language of Clinical Reasoning: A Semantic Qualifier Toolkit.",
     "doi": "10.1111/tct.70579",
     "pmid": "43099287",
@@ -61,7 +2861,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -77,7 +2876,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -93,7 +2891,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -170,14 +2967,14 @@
     "title": "The Influence of Oral Frailty on Mortality and Medical Costs in Older Adults in Japan: A Seven-Year Cohort Study.",
     "doi": "10.1111/ggi.70934",
     "pmid": "43104201",
-    "pmcid": "",
+    "pmcid": "PMC13815086",
     "url": "https://doi.org/10.1111/ggi.70934",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -186,14 +2983,14 @@
     "title": "Synthesis and Hypolipidemic Activity of Hexaazaisowurtzitane Derivative.",
     "doi": "10.1002/cbdv.71971",
     "pmid": "43104258",
-    "pmcid": "",
+    "pmcid": "PMC13815085",
     "url": "https://doi.org/10.1002/cbdv.71971",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -202,14 +2999,14 @@
     "title": "Stress Hyperglycemia Predicts Recurrent Stroke in Patients With Acute Mild Ischemic Stroke or High-Risk TIA of Presumed Atherosclerotic Cause.",
     "doi": "10.1002/cns.71292",
     "pmid": "43104832",
-    "pmcid": "",
+    "pmcid": "PMC13815916",
     "url": "https://doi.org/10.1002/cns.71292",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Multicenter Study",
         "Randomized Controlled Trial",
         "Journal Article"
@@ -220,14 +3017,14 @@
     "title": "Sleep Quality and the Association Between Basal Ganglia Enlarged Perivascular Spaces and Cognitive Function in Cerebral Small Vessel Disease: A Cross-Sectional Indirect Effect Analysis.",
     "doi": "10.1002/brb3.71979",
     "pmid": "43102869",
-    "pmcid": "",
+    "pmcid": "PMC13814266",
     "url": "https://doi.org/10.1002/brb3.71979",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -276,7 +3073,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Systematic Review",
         "Review",
         "Journal Article"
@@ -287,14 +3083,14 @@
     "title": "Preoperative Treatment for Potential Resectable Esophageal Cancer: Insights From a Multicenter Real-World Study.",
     "doi": "10.1002/cam4.72499",
     "pmid": "43104612",
-    "pmcid": "",
+    "pmcid": "PMC13815340",
     "url": "https://doi.org/10.1002/cam4.72499",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Multicenter Study",
         "Journal Article"
       ]
@@ -336,13 +3132,14 @@
     "title": "Joint Modeling of Recurrent and Terminal Events With Discretely-Distributed Non-Parametric Frailty: Application on Re-Hospitalizations and Death in Heart Failure Patients.",
     "doi": "10.1002/bimj.70206",
     "pmid": "43102280",
-    "pmcid": "",
+    "pmcid": "PMC13813847",
     "url": "https://doi.org/10.1002/bimj.70206",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
+        "research-article",
         "Journal Article"
       ]
     }
@@ -383,7 +3180,7 @@
     "title": "Factor XIa Inhibitors and Stroke Prevention: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Including the Phase 3 OCEANIC-STROKE Trial.",
     "doi": "10.1002/brb3.71981",
     "pmid": "43102870",
-    "pmcid": "",
+    "pmcid": "PMC13814268",
     "url": "https://doi.org/10.1002/brb3.71981",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
@@ -391,7 +3188,7 @@
     "pubTypeList": {
       "pubType": [
         "Meta-Analysis",
-        "IM",
+        "research-article",
         "Systematic Review",
         "Journal Article"
       ]
@@ -417,14 +3214,14 @@
     "title": "Effects of Case-Based Learning Combined With Scenario Simulation on Nursing Interns' Theoretical Knowledge, Clinical Skills, Critical-Thinking Disposition and Emergency Competence: A Quasi-Experimental Study.",
     "doi": "10.1002/nop2.71008",
     "pmid": "43104793",
-    "pmcid": "",
+    "pmcid": "PMC13815788",
     "url": "https://doi.org/10.1002/nop2.71008",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -449,14 +3246,14 @@
     "title": "Digital subtraction cardiac angiography by synthetic-mask energy subtraction: phantom demonstration for iodine and stent imaging.",
     "doi": "10.1002/mp.70777",
     "pmid": "43104718",
-    "pmcid": "",
+    "pmcid": "PMC13815655",
     "url": "https://doi.org/10.1002/mp.70777",
     "firstPublicationDate": "2026-12-01",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -953,14 +3750,14 @@
     "title": "Prognostic value of right ventricular function derived from 13N-ammonia PET in patients with ischemic heart disease.",
     "doi": "10.1007/s00259-026-08233-2",
     "pmid": "43104130",
-    "pmcid": "",
+    "pmcid": "PMC13814979",
     "url": "https://doi.org/10.1007/s00259-026-08233-2",
     "firstPublicationDate": "2026-11-28",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -992,7 +3789,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1008,7 +3804,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -1754,7 +4549,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Published Erratum"
       ]
     }
@@ -1770,7 +4564,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Published Erratum"
       ]
     }
@@ -1931,7 +4724,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -1997,7 +4789,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2029,7 +4820,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2222,7 +5012,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2238,7 +5027,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2269,7 +5057,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Editorial"
       ]
     }
@@ -2278,14 +5065,14 @@
     "title": "Urologist-administered sedation (UrAS): a prospective feasibility study of non-anaesthesiological analgosedation with propofol and esketamine in endourological interventions.",
     "doi": "10.1007/s00345-026-06947-4",
     "pmid": "43102617",
-    "pmcid": "",
+    "pmcid": "PMC13814982",
     "url": "https://doi.org/10.1007/s00345-026-06947-4",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -2301,7 +5088,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2317,7 +5103,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -2364,7 +5149,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2380,7 +5164,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2396,7 +5179,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2412,7 +5194,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2475,7 +5256,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2491,7 +5271,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2522,7 +5301,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2554,7 +5332,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -2571,7 +5348,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Editorial"
       ]
     }
@@ -2602,7 +5378,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2633,7 +5408,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2665,7 +5439,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2696,7 +5469,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2727,7 +5499,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2759,7 +5530,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -2776,7 +5546,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2854,7 +5623,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -2918,8 +5686,7 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "Letter",
-        "IM"
+        "Letter"
       ]
     }
   },
@@ -2973,14 +5740,14 @@
     "title": "Melanocortin-responsive arcuate Kiss1 neurons drive BAT thermogenesis through glutamatergic input to the dorsomedial hypothalamus.",
     "doi": "10.1126/sciadv.aee7475",
     "pmid": "43102938",
-    "pmcid": "",
+    "pmcid": "PMC13814099",
     "url": "https://doi.org/10.1126/sciadv.aee7475",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -2996,7 +5763,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3012,7 +5778,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3028,7 +5793,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3044,7 +5808,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3060,7 +5823,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3076,8 +5838,7 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "Letter",
-        "IM"
+        "Letter"
       ]
     }
   },
@@ -3101,13 +5862,14 @@
     "title": "Intraoperative aneurysm sac embolization using an N-butyl-2-cyanoacrylate-Lipiodol-ethanol mixture during emergency endovascular repair of ruptured abdominal aortic aneurysm: initial clinical experience.",
     "doi": "10.1186/s42155-026-00809-1",
     "pmid": "43102541",
-    "pmcid": "",
+    "pmcid": "PMC13815117",
     "url": "https://doi.org/10.1186/s42155-026-00809-1",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
+        "brief-report",
         "Journal Article"
       ]
     }
@@ -3170,7 +5932,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3186,7 +5947,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3217,7 +5977,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -3234,7 +5993,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3291,13 +6049,14 @@
     "title": "HPTLC approach for determining withaferin A in polyherbal formulations and extracts from Withania somnifera characterized by greenness, blueness, and whiteness profiles.",
     "doi": "10.1039/d6ra10289a",
     "pmid": "43105169",
-    "pmcid": "",
+    "pmcid": "PMC13812742",
     "url": "https://doi.org/10.1039/d6ra10289a",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
+        "research-article",
         "Journal Article"
       ]
     }
@@ -3306,13 +6065,14 @@
     "title": "Glucagon-like peptide-1 (GLP-1) agonist treatment and bariatric surgery for the management of early-onset, severe obesity associated with two homozygous melanocortin 4 receptor (MC4R) variants: a case report.",
     "doi": "10.1186/s40348-026-00270-z",
     "pmid": "43102718",
-    "pmcid": "",
+    "pmcid": "PMC13815122",
     "url": "https://doi.org/10.1186/s40348-026-00270-z",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
+        "research-article",
         "Journal Article"
       ]
     }
@@ -3328,7 +6088,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3352,13 +6111,14 @@
     "title": "Front-of-neck point-of-care ultrasound versus capnography for detection of tracheal tube position during cardiopulmonary resuscitation: a randomized simulation-based trial.",
     "doi": "10.1186/s12245-026-01358-z",
     "pmid": "43104298",
-    "pmcid": "",
+    "pmcid": "PMC13815989",
     "url": "https://doi.org/10.1186/s12245-026-01358-z",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
+        "research-article",
         "Journal Article"
       ]
     }
@@ -3405,7 +6165,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3437,7 +6196,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3446,13 +6204,14 @@
     "title": "Explainable Ensemble Machine Learning for Predicting Cardiovascular Disease Using Clinical, Behavioral, and Socio-Demographic Factors in Bangladesh: A Cross-Sectional Study.",
     "doi": "10.1002/hsr2.73558",
     "pmid": "43105199",
-    "pmcid": "",
+    "pmcid": "PMC13812807",
     "url": "https://doi.org/10.1002/hsr2.73558",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
+        "research-article",
         "Journal Article"
       ]
     }
@@ -3468,7 +6227,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3567,7 +6325,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Editorial"
       ]
     }
@@ -3583,7 +6340,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3599,7 +6355,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3615,7 +6370,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3631,7 +6385,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3740,7 +6493,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article",
         "Case Reports"
       ]
@@ -3772,7 +6524,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3788,8 +6539,7 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "Letter",
-        "IM"
+        "Letter"
       ]
     }
   },
@@ -3835,7 +6585,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3867,7 +6616,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3883,7 +6631,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -3900,7 +6647,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3916,7 +6662,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3925,14 +6670,14 @@
     "title": "Artificial Intelligence, Exercise and Cardiovascular Disease: A Structured Narrative Review.",
     "doi": "10.1007/s11883-026-01484-2",
     "pmid": "43102733",
-    "pmcid": "",
+    "pmcid": "PMC13815015",
     "url": "https://doi.org/10.1007/s11883-026-01484-2",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "review-article",
         "Review",
         "Journal Article"
       ]
@@ -3949,7 +6694,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3965,7 +6709,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -3981,7 +6724,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -4012,7 +6754,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -4028,7 +6769,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -4045,7 +6785,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -4070,14 +6809,14 @@
     "title": "A spatial peroxisomal switch of AGPS drives ether lipid-induced ferroptosis in vascular calcification.",
     "doi": "10.1126/sciadv.aeh3708",
     "pmid": "43102948",
-    "pmcid": "",
+    "pmcid": "PMC13814102",
     "url": "https://doi.org/10.1126/sciadv.aeh3708",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
+        "research-article",
         "Journal Article"
       ]
     }
@@ -4093,7 +6832,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -4102,13 +6840,14 @@
     "title": "A novel simulator system for airway ultrasound training to identify oesophageal endotracheal tube malposition.",
     "doi": "10.1186/s12245-026-01412-w",
     "pmid": "43104341",
-    "pmcid": "",
+    "pmcid": "PMC13813679",
     "url": "https://doi.org/10.1186/s12245-026-01412-w",
     "firstPublicationDate": "2026-11-27",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
+        "research-article",
         "Journal Article"
       ]
     }
@@ -4377,7 +7116,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -4820,7 +7558,6 @@
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -4911,13 +7648,14 @@
     "title": "Intestinal barrier dysfunction and systemic inflammation in adult patients after Fontan operation without protein-losing enteropathy.",
     "doi": "10.3389/fcvm.2026.2000991",
     "pmid": "43105146",
-    "pmcid": "",
+    "pmcid": "PMC13812355",
     "url": "https://doi.org/10.3389/fcvm.2026.2000991",
     "firstPublicationDate": "2026-11-13",
     "firstIndexDate": "2026-11-28",
     "cardioupdate_detected_at": "2026-11-28",
     "pubTypeList": {
       "pubType": [
+        "research-article",
         "Journal Article"
       ]
     }

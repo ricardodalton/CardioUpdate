@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T18:16:15.227238+00:00",
+    "items": [
+      {
+        "title": "Aficamten reduce más los biomarcadores de estrés y lesión miocárdica que metoprolol en miocardiopatía hipertrófica obstructiva",
+        "what_happened": "Un análisis del ensayo aleatorizado fase 3 MAPLE-HCM comparó aficamten con metoprolol en 175 adultos con miocardiopatía hipertrófica obstructiva sintomática. A las 24 semanas, el NT-proBNP disminuyó un 73% con aficamten y aumentó un 42% con metoprolol; el efecto relativo entre tratamientos fue de -81% (IC 95%: -85% a -76%). También se comunicó una reducción mayor de troponina I cardiaca de alta sensibilidad con aficamten.",
+        "why_relevant": "Aporta un soporte mecanístico coherente con los efectos clínicos comunicados por MAPLE-HCM: la reducción de NT-proBNP se correlacionó con mejor capacidad de ejercicio, menor gradiente del tracto de salida del ventrículo izquierdo y mejor estado de salud. Sin embargo, este artículo analiza biomarcadores, que son desenlaces sustitutos; el resumen no permite valorar eventos clínicos, seguridad ni efectos sobre mortalidad u hospitalización.",
+        "practical_implication": "En pacientes con miocardiopatía hipertrófica obstructiva sintomática, los hallazgos refuerzan que aficamten puede producir una descompresión hemodinámica y menor estrés miocárdico que metoprolol. La decisión terapéutica debe seguir basándose en los desenlaces clínicos y de seguridad del ensayo principal, no en la variación aislada de biomarcadores.",
+        "source_title": "Effect of Aficamten vs Metoprolol on Cardiac Biomarkers in Obstructive Hypertrophic Cardiomyopathy.",
+        "journal": "JACC. Heart failure",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.jchf.2026.103508",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-11-24"
+      },
+      {
+        "title": "Un programa especializado colombiano logra alta implementación de terapia cuádruple y recuperación de fracción de eyección en IC-FEr",
+        "what_happened": "Una cohorte de registro de 485 adultos con insuficiencia cardiaca y fracción de eyección reducida en Cali, Colombia, evaluó la implementación de tratamiento dirigido por guías. El 73,6% recibió terapia cuádruple con ARNI, betabloqueante, antagonista del receptor mineralocorticoide e inhibidor de SGLT2. Entre 466 pacientes con mediciones pareadas, la fracción de eyección mediana aumentó de 32% a 44%, y el 40,8% alcanzó recuperación estricta de la fracción de eyección.",
+        "why_relevant": "Documenta que una elevada implementación de los cuatro pilares farmacológicos es alcanzable en un programa multidisciplinar latinoamericano y se asocia con recuperación funcional ventricular relevante. No demuestra que el programa ni la terapia cuádruple causaran dicha recuperación: es una cohorte retrospectiva de pacientes ya incorporados a un programa especializado, con posible sesgo de supervivencia y sin comparación con atención habitual. La fracción de eyección es además un desenlace sustituto; el resumen no comunica mortalidad ni hospitalizaciones comparativas.",
+        "practical_implication": "El estudio apoya la organización de programas estructurados que faciliten titulación y seguimiento de los cuatro pilares de tratamiento. La recuperación de fracción de eyección no debe justificar la retirada del tratamiento modificador de pronóstico.",
+        "source_title": "Guideline-Directed Medical Therapy and Ejection Fraction Recovery in a Specialised Heart Failure Programme in Colombia: A Registry-Based Cohort Study.",
+        "journal": "Global heart",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.5334/gh.1606",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-11-25"
+      },
+      {
+        "title": "Trayectorias conjuntas de adiposidad central y glucosa predicen insuficiencia cardiaca incidente a largo plazo",
+        "what_happened": "En 41.767 participantes del estudio Kailuan con mediciones repetidas del índice de redondez corporal y glucosa plasmática en ayunas, se identificaron cuatro trayectorias conjuntas. Durante una mediana de 12,1 años se registraron 747 casos de insuficiencia cardiaca. Frente a la trayectoria baja de ambos parámetros, las razones de riesgo ajustadas fueron 1,47 para la trayectoria moderada/moderada, 2,31 para la de mayor adiposidad con glucosa alta y 2,90 para adiposidad alta con la glucosa más elevada.",
+        "why_relevant": "El tamaño muestral, la exposición repetida y el seguimiento prolongado vinculan la combinación evolutiva de adiposidad central y disglucemia con un desenlace clínico importante: insuficiencia cardiaca incidente. La asociación no prueba causalidad y la aplicabilidad a otras poblaciones necesita confirmación; tampoco permite determinar si el índice de redondez corporal añade utilidad clínica sobre medidas convencionales de adiposidad y riesgo metabólico.",
+        "practical_implication": "La evaluación longitudinal del peso central y de la glucemia puede identificar perfiles con mayor riesgo de insuficiencia cardiaca y reforzar la prioridad de intervenciones sobre obesidad y metabolismo. Los grupos de trayectoria y sus riesgos no constituyen por sí mismos umbrales terapéuticos validados.",
+        "source_title": "Parallel long-term changes in body roundness index and fasting plasma glucose and their association with incident heart failure: evidence from the Kailuan study.",
+        "journal": "Journal of global health",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.7189/jogh.16.04335",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-11-27"
+      },
+      {
+        "title": "El mapeo sistemático de tres territorios muestra factibilidad en la reablación de extrasístoles ventriculares del tracto de salida",
+        "what_happened": "Un estudio prospectivo, unicéntrico y no controlado incluyó 23 procedimientos de reablación de extrasístoles ventriculares del tracto de salida. El protocolo exigía cartografía venosa coronaria, incluida la evaluación de ramas septales accesibles, y mapeo de ambos tractos de salida, derecho e izquierdo. Se completó en 22 pacientes; se comunicó éxito agudo en 21 y éxito clínico en seguimiento en 20 pacientes. No se observaron complicaciones mayores, aunque una disección de la gran vena cardiaca impidió completar el mapeo venoso.",
+        "why_relevant": "Aborda un problema clínicamente difícil, la recurrencia tras ablación de extrasístoles ventriculares, y ofrece una estrategia anatómica reproducible para procedimientos de repetición. La muestra es muy pequeña, no existe grupo comparador y el enfoque combinó varias intervenciones —ecocardiografía intracardiaca, remapeo guiado por respuesta y radiofrecuencia individualizada—, por lo que no puede atribuirse el resultado al mapeo de tres territorios ni establecer superioridad.",
+        "practical_implication": "El protocolo puede servir como marco de evaluación en reablaciones complejas, especialmente cuando se sospecha foco intramural o origen septal. No justifica todavía sustituir estrategias convencionales ni prometer una tasa de éxito concreta a los pacientes.",
+        "source_title": "Systematic Three-Site Mapping for Redo Ablation of Outflow-Tract Premature Ventricular Contractions.",
+        "journal": "Journal of arrhythmia",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/joa3.70533",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-11-25"
+      },
+      {
+        "title": "La función ventricular derecha derivada de PET con 13N-amonio se asocia con el riesgo de muerte cardiaca u hospitalización por insuficiencia cardiaca",
+        "what_happened": "Un estudio retrospectivo de 200 pacientes con cardiopatía isquémica evaluó la excursión sistólica del plano anular tricuspídeo y el cambio fraccional de área del ventrículo derecho obtenidos mediante PET con 13N-amonio. Ambas mediciones se correlacionaron significativamente con las obtenidas por ecocardiografía transtorácica y se asociaron con el desenlace combinado de muerte cardiaca u hospitalización por insuficiencia cardiaca durante un seguimiento medio de 40 ± 23 meses.",
+        "why_relevant": "Sugiere que una exploración PET realizada en cardiopatía isquémica puede aportar una medición adicional de función ventricular derecha y estratificación pronóstica con desenlaces clínicos relevantes. La evidencia es retrospectiva, de tamaño moderado y procedente de un contexto tecnológico especializado. El resumen no proporciona razones de riesgo, intervalos de confianza, número de eventos ni el incremento pronóstico frente a ecocardiografía, por lo que la magnitud de utilidad incremental no puede evaluarse.",
+        "practical_implication": "Cuando un paciente con cardiopatía isquémica ya requiere PET miocárdico, la valoración de función ventricular derecha podría complementar la información pronóstica. La ecocardiografía sigue siendo la técnica de referencia práctica hasta contar con validación prospectiva y demostración de beneficio en decisiones clínicas.",
+        "source_title": "Prognostic value of right ventricular function derived from &lt;sup&gt;13&lt;/sup&gt;N-ammonia PET in patients with ischemic heart disease.",
+        "journal": "European journal of nuclear medicine and molecular imaging",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s00259-026-08233-2",
+        "specialty": "Circulación pulmonar y pericardio",
+        "publication_date": "2026-11-28"
+      },
+      {
+        "title": "La inteligencia artificial detecta calcificaciones arteriales mamarias con elevada precisión diagnóstica en mamografía",
+        "what_happened": "Una revisión sistemática identificó cinco estudios, con 12.924 mamografías, que compararon sistemas de inteligencia artificial para detección de calcificaciones arteriales mamarias frente a la valoración de radiólogos. Los sistemas mostraron áreas bajo la curva entre 0,84 y 0,96, sensibilidades de 0,696 a 0,87 y especificidades de 0,92 a 0,98.",
+        "why_relevant": "Las calcificaciones arteriales mamarias podrían proporcionar una señal de riesgo cardiovascular específica de mujeres a partir de una prueba realizada habitualmente con otro objetivo. La revisión evaluó precisión diagnóstica, no reducción de eventos cardiovasculares, cambios en tratamiento ni mejora de resultados centrados en pacientes. Además, solo incluyó cinco estudios y el patrón de referencia fue la lectura radiológica, no la enfermedad cardiovascular clínica.",
+        "practical_implication": "La detección automatizada podría facilitar el informe sistemático de calcificaciones arteriales mamarias y motivar una evaluación convencional de factores de riesgo cardiovascular. No existe evidencia en el resumen para usar el hallazgo aislado como diagnóstico de aterosclerosis ni para indicar tratamiento preventivo específico.",
+        "source_title": "Artificial intelligence for breast arterial calcification detection on mammography: A systematic review of diagnostic accuracy.",
+        "journal": "PLOS digital health",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pdig.0001829",
+        "specialty": "Inteligencia artificial en cardiología",
+        "publication_date": "2026-11-24"
+      },
+      {
+        "title": "Las muertes relacionadas con el embarazo son más frecuentes en áreas rurales y las causas cardiovasculares predominan en todos los entornos",
+        "what_happened": "El análisis de vigilancia de los CDC examinó 7.357 muertes relacionadas con el embarazo en Estados Unidos entre 2015 y 2024. Las razones de mortalidad relacionada con el embarazo fueron mayores en condados rurales que en los urbanos en los distintos estratos de edad, raza y etnia y categorías de causa. Las condiciones cardiovasculares, incluida la miocardiopatía, figuraron entre las causas más frecuentes en todas las categorías geográficas.",
+        "why_relevant": "La mortalidad materna representa un desenlace extremo y prevenible en el que la enfermedad cardiovascular tiene una contribución sustancial. El informe pone de relieve una brecha potencial de acceso a atención primaria, obstétrica y especializada. Su diseño descriptivo de vigilancia no identifica causas de las diferencias rural-urbanas, ni permite estimar el efecto de estrategias cardiológicas concretas.",
+        "practical_implication": "Los sistemas asistenciales pueden priorizar vías de detección de riesgo cardiovascular preconcepcional, durante el embarazo y en el posparto, especialmente en zonas rurales. Los resultados respaldan la coordinación entre obstetricia, atención primaria y cardiología, pero no definen una intervención única eficaz.",
+        "source_title": "Differences Between Urban and Rural Counties in Pregnancy-Related Deaths - United States, 2015-2024.",
+        "journal": "MMWR. Morbidity and mortality weekly report",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.15585/mmwr.mm7546a1",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-11-26"
+      },
+      {
+        "title": "Los índices TyG combinados con obesidad se asocian con enfermedad cardiovascular incidente en supervivientes de cáncer",
+        "what_happened": "Una cohorte prospectiva de UK Biobank incluyó 24.763 supervivientes de cáncer sin enfermedad cardiovascular basal. Durante una mediana de 15,9 años ocurrieron 4.590 eventos cardiovasculares. Por cada desviación estándar, TyG-BMI, TyG-WHtR y TyG-WC se asociaron con incrementos del 14%, 14% y 16%, respectivamente, en el riesgo de enfermedad cardiovascular; TyG solo se asoció con un incremento del 6%. Las asociaciones fueron más marcadas en supervivientes de cáncer de mama, colorrectal y próstata.",
+        "why_relevant": "El tamaño de la cohorte, el seguimiento prolongado y el número de eventos permiten explorar indicadores metabólico-antropométricos sencillos en una población con riesgo cardiovascular elevado. Se trata de asociaciones observacionales: los índices no han demostrado mejorar la predicción frente a herramientas establecidas, ni que su uso reduzca eventos. Los puntos de inflexión identificados requieren validación externa antes de emplearse como umbrales clínicos.",
+        "practical_implication": "En supervivientes de cáncer, la adiposidad central y el perfil metabólico merecen una valoración cardiovascular sistemática. Los índices TyG combinados pueden ser candidatos para investigación en estratificación de riesgo, pero no sustituyen la valoración de factores de riesgo y toxicidades oncológicas ya establecida.",
+        "source_title": "Triglyceride-glucose combined with obesity indices and cardiovascular disease risk in cancer survivors: A UK Biobank cohort study with threshold identification.",
+        "journal": "Cancer epidemiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.canep.2026.103283",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-11-25"
+      },
+      {
+        "title": "La velocidad de onda de pulso estimada se asocia con enfermedad cardiovascular incidente en adultos con hígado graso metabólico",
+        "what_happened": "En el estudio CHARLS, 4.349 adultos chinos de mediana y mayor edad con enfermedad hepática grasa asociada a disfunción metabólica y sin enfermedad cardiovascular basal fueron seguidos hasta 2018. Cada incremento de una unidad en velocidad de onda de pulso estimada se asoció con mayor riesgo de enfermedad cardiovascular incidente (HR 1,17; IC 95%: 1,12-1,23); el cuartil superior presentó un HR de 2,55 frente al inferior. Se describió una relación no lineal con punto de inflexión aproximado de 9,3.",
+        "why_relevant": "El análisis longitudinal encuentra una asociación consistente entre un marcador estimado de rigidez arterial y enfermedad cardiovascular incidente en una población metabólicamente vulnerable. No demuestra que la rigidez arterial cause los eventos ni que medir este índice mejore las decisiones clínicas. Al ser una medida estimada, puede estar condicionada por variables clínicas incorporadas en su cálculo; el resumen no permite valorar la cantidad de eventos ni la discriminación incremental sobre modelos convencionales.",
+        "practical_implication": "La presencia de enfermedad hepática grasa metabólica debe impulsar una valoración intensiva de riesgo cardiovascular convencional. La velocidad de onda de pulso estimada puede generar hipótesis para estratificación, pero no debe utilizarse como objetivo terapéutico ni como sustituto de la evaluación de presión arterial, lípidos, glucosa y riesgo global.",
+        "source_title": "Association Between Estimated Pulse Wave Velocity and Cardiovascular Disease Risk in Middle-Aged and Older Chinese Adults With Metabolic Dysfunction-Associated Fatty Liver Disease: A Cross-Sectional and Longitudinal Analysis of the CHARLS Cohort.",
+        "journal": "Cardiology research and practice",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1155/crp/3430377",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-11-25"
+      },
+      {
+        "title": "La alternancia mensual de aspirina y clopidogrel en cardiopatía coronaria estable no demuestra seguridad cardiovascular",
+        "what_happened": "Una cohorte retrospectiva no aleatorizada de 160 pacientes mayores con cardiopatía coronaria estable comparó un régimen de alternancia mensual entre aspirina con cubierta entérica y clopidogrel frente a doble antiagregación continua durante seis meses. El grupo de alternancia presentó menos síntomas gastrointestinales y mayor adherencia. Ocurrieron tres eventos cardiovasculares mayores en cada grupo, pero los autores reconocieron que el estudio carecía gravemente de potencia para establecer no inferioridad cardiovascular.",
+        "why_relevant": "El estudio aborda intolerancia gastrointestinal y adherencia, problemas frecuentes en pacientes mayores tratados con antiagregantes. Sin embargo, el régimen evaluado no puede considerarse seguro ni equivalente a las estrategias antitrombóticas establecidas: la asignación fue no aleatorizada, el seguimiento fue breve y el número de eventos fue insuficiente incluso según los propios autores. La ausencia de diferencia estadística en eventos no demuestra ausencia de daño.",
+        "practical_implication": "La alternancia mensual de aspirina y clopidogrel no debe adoptarse como alternativa a los esquemas antitrombóticos recomendados. Ante síntomas gastrointestinales o baja adherencia, la estrategia debe centrarse en revisar la indicación y duración de la antiagregación, las causas de intolerancia y las opciones respaldadas por guías.",
+        "source_title": "The effect of alternating use of enteric-coated aspirin and clopidogrel on gastrointestinal symptoms and patient compliance in elderly patients with coronary heart disease.",
+        "journal": "Pakistan journal of pharmaceutical sciences",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.36721/PJPS/2026.40.17106.1",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2027"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-11-28",
     "generated_at": "2026-11-28T17:49:42.204485+00:00",
     "items": [
