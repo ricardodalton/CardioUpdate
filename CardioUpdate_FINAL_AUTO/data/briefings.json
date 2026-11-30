@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T22:55:32.028418+00:00",
+    "items": [
+      {
+        "title": "Tras síndrome coronario agudo, la intensificación precoz con ezetimiba se asocia con mejor consecución de objetivos de c-LDL",
+        "what_happened": "En una cohorte retrospectiva unicéntrica de 90 pacientes atendidos tras un síndrome coronario agudo y en rehabilitación cardiaca, el c-LDL descendió de forma significativa a lo largo de una secuencia terapéutica con atorvastatina 80 mg, rosuvastatina y posterior adición de ezetimiba. El mayor descenso adicional se observó después de añadir ezetimiba; la monoterapia secuencial con estatinas de alta intensidad fue insuficiente para alcanzar los objetivos de c-LDL en una proporción relevante.",
+        "why_relevant": "Aporta evidencia de práctica real en prevención secundaria, donde el retraso en la intensificación hipolipemiante puede dejar expuestos a pacientes de muy alto riesgo. El desenlace es la consecución de un objetivo lipídico sustituto, no eventos cardiovasculares, y el diseño observacional, el tamaño reducido, el centro único y la ausencia de cifras detalladas de reducción y consecución de objetivos en el resumen limitan la estimación de magnitud y causalidad.",
+        "practical_implication": "Tras un síndrome coronario agudo, conviene revisar tempranamente el c-LDL y evitar prolongar estrategias de monoterapia ineficaces cuando persiste fuera de objetivo. El estudio respalda considerar una intensificación guiada por objetivos, aunque no demuestra que una secuencia concreta reduzca eventos.",
+        "source_title": "Lipid-lowering treatment following acute coronary syndrome: real-world LDL-cholesterol target attainment and implications of restricted formulary access.",
+        "journal": "Acta cardiologica",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1080/00015385.2026.2767484",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-11-26"
+      },
+      {
+        "title": "La fibrosis con ensanchamiento de espacios aéreos en TC se asocia con mayor mortalidad tras cirugía de cáncer de pulmón",
+        "what_happened": "Una cohorte retrospectiva de 720 pacientes sometidos a resección de cáncer de pulmón evaluó marcadores de TC preoperatoria. La fibrosis con ensanchamiento de espacios aéreos estuvo presente en el 8,2% de la cohorte y se asoció, tras ajuste multivariable, con mortalidad a 30 días (OR ajustada 10,42; IC 95%: 2,77-39,23), mortalidad a 90 días (OR ajustada 6,46; IC 95%: 2,22-18,85) y peor supervivencia a largo plazo (HR ajustada 1,58; IC 95%: 1,04-2,41).",
+        "why_relevant": "Identifica un hallazgo disponible en la TC de estadificación que podría mejorar la estratificación perioperatoria en cirugía oncológica torácica, con desenlaces de mortalidad clínicamente relevantes. La precisión es limitada por el escaso número absoluto de muertes, reflejado en intervalos de confianza amplios. Por su diseño retrospectivo y de un solo centro, la asociación no prueba que incorporar este marcador al proceso de decisión mejore resultados.",
+        "practical_implication": "La evaluación preoperatoria multidisciplinar podría considerar la búsqueda sistemática de este patrón radiológico en las TC ya disponibles. Antes de modificar indicaciones quirúrgicas o algoritmos de riesgo, se requiere validación externa y demostración de valor incremental frente a los modelos clínico-funcionales establecidos.",
+        "source_title": "Association of airspace enlargement with fibrosis on CT with postoperative mortality after lung cancer surgery.",
+        "journal": "Annals of the American Thoracic Society",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/annalsats/aaoag263",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-11-30"
+      },
+      {
+        "title": "La exposición a D-penicilamina se asocia con mayor diámetro del seno aórtico en enfermedad de Wilson",
+        "what_happened": "En un estudio prospectivo unicéntrico con resonancia magnética cardiovascular de 76 pacientes con enfermedad de Wilson, quienes recibían D-penicilamina presentaron mayor diámetro del seno aórtico que quienes recibían otras terapias quelantes. Tras ajuste por edad, sexo e índice de masa corporal, la asociación estimada fue de 2,31 mm (IC 95%: 0,91-3,70). Dos pacientes con dilatación del seno superior a 40 mm recibían D-penicilamina.",
+        "why_relevant": "Plantea una posible señal vascular estructural vinculada a un tratamiento que puede alterar el entrecruzamiento del colágeno y la integridad de fibras elásticas. El hallazgo es potencialmente relevante para el seguimiento de una población infrecuente, pero sigue siendo una asociación observacional, de tamaño pequeño y sin demostración de progresión atribuible al fármaco ni de disección, cirugía o mortalidad.",
+        "practical_implication": "En pacientes con exposición prolongada a D-penicilamina, puede valorarse un seguimiento cardiovascular dirigido si existen factores clínicos o hallazgos de dilatación aórtica. El resumen no respalda cribado universal ni cambios terapéuticos basados exclusivamente en esta asociación.",
+        "source_title": "D-Penicillamine Therapy and Aortic Root Dimensions in Wilson's Disease: A Cardiovascular Magnetic Resonance Study.",
+        "journal": "JIMD reports",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/jmd2.70147",
+        "specialty": "Aorta y enfermedad vascular periférica",
+        "publication_date": "2026-11-26"
+      },
+      {
+        "title": "Un desfibrilador de una sola guía con dipolo auricular flotante logra captura auricular aguda en la mayoría de pacientes",
+        "what_happened": "En un estudio prospectivo de dos centros italianos, 25 pacientes con desfibrilador implantable de una sola guía tipo DX fueron sometidos a evaluación de estimulación auricular aguda mediante el dipolo auricular flotante. La captura auricular se consiguió en 22 pacientes (88%) con configuración bipolar, frente al 72% y 68% con dos configuraciones unipolares; la configuración bipolar mostró umbrales de estimulación inferiores.",
+        "why_relevant": "Ofrece una prueba de concepto para ampliar las posibilidades de sistemas de una sola guía, potencialmente reduciendo la necesidad de una guía auricular adicional en escenarios seleccionados. La evidencia se limita a la captura aguda, a 25 pacientes y a medidas técnicas; no informa sobre estabilidad crónica de captura, seguridad, complicaciones, carga de arritmias ni desenlaces centrados en pacientes.",
+        "practical_implication": "La capacidad de estimulación auricular no debería asumirse como estable ni utilizarse todavía para sustituir indicaciones convencionales de sistemas bicamerales. El hallazgo puede orientar investigación y selección muy individualizada de dispositivos cuando la detección auricular sea prioritaria.",
+        "source_title": "Atrial Pacing Capability of a Single-Lead Implantable Cardioverter-Defibrillator Incorporating an Atrial Floating Dipole.",
+        "journal": "Journal of cardiovascular electrophysiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1111/jce.70571",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-11-25"
+      },
+      {
+        "title": "La restricción universal del ejercicio en miocardiopatía hipertrófica pierde respaldo en pacientes de bajo riesgo",
+        "what_happened": "Esta revisión describe la evolución desde la restricción generalizada de ejercicio hacia recomendaciones individualizadas en miocardiopatía hipertrófica. Resume evidencia según la cual la actividad física vigorosa mejora la capacidad funcional y no incrementa los eventos adversos en la mayoría de pacientes de bajo riesgo, junto con el énfasis de las guías contemporáneas en estratificación de riesgo y decisión compartida.",
+        "why_relevant": "Puede modificar una recomendación cotidiana con repercusión directa sobre capacidad funcional y calidad de vida. Sin embargo, se trata de una revisión y el resumen no permite conocer los tamaños muestrales, las definiciones de actividad vigorosa, las tasas de muerte súbita o arritmias, ni la calidad de los estudios que sustentan sus conclusiones; por ello no justifica extrapolación a pacientes de alto riesgo.",
+        "practical_implication": "La prescripción de ejercicio debería individualizarse tras valorar síntomas, arritmias, obstrucción, función ventricular, antecedentes personales y familiares, y otros marcadores de riesgo. La actividad vigorosa no debe prohibirse de manera automática, pero tampoco recomendarse sin estratificación y decisión compartida.",
+        "source_title": "Strategy for Exercise Restriction in Hypertrophic Cardiomyopathy.",
+        "journal": "Cardiology clinics",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.ccl.2026.08.007",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2027"
+      },
+      {
+        "title": "La selección de terapia hormonal para cáncer de próstata debe incorporar el fenotipo cardiovascular",
+        "what_happened": "La revisión analiza el riesgo cardiovascular de la deprivación androgénica, agonistas y antagonistas de la hormona liberadora de gonadotropinas e inhibidores de la vía del receptor androgénico. Señala que los análisis agrupados suelen favorecer a los antagonistas frente a los agonistas en pacientes con enfermedad cardiovascular establecida, mientras que la evidencia aleatorizada comparativa sigue sin ser concluyente. También resume la asociación de los inhibidores del receptor androgénico con hipertensión y otros eventos cardiovasculares.",
+        "why_relevant": "La exposición a terapias hormonales es frecuente y puede interactuar con enfermedad aterosclerótica, factores metabólicos, hipertensión y riesgo electrofisiológico preexistentes. La prioridad clínica radica en integrar prevención cardiovascular y elección oncológica cuando existen alternativas eficaces. La revisión no aporta estimaciones cuantitativas de riesgo ni confirma superioridad cardiovascular de una estrategia específica, y reconoce la incertidumbre de los ensayos aleatorizados.",
+        "practical_implication": "La valoración basal cardiovascular, la optimización intensiva de factores de riesgo y el seguimiento coordinado entre oncología, urología y cardiología deberían formar parte del tratamiento. Cuando la eficacia oncológica sea comparable, el perfil cardiovascular individual puede contribuir a seleccionar y monitorizar la terapia, sin asumir que los antagonistas sean universalmente más seguros.",
+        "source_title": "Cardiovascular Risk Associated with Hormonal Therapy in Prostate Cancer: A Cardio-Oncology Approach to Treatment Selection.",
+        "journal": "Current cardiology reports",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s11886-026-02458-1",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-11-25"
+      },
+      {
+        "title": "La obstrucción coronaria en TAVI requiere planificación anatómica y estrategias preventivas individualizadas",
+        "what_happened": "La revisión actualiza el riesgo de obstrucción coronaria durante implante valvular aórtico transcatéter, especialmente en procedimientos valve-in-valve. Resume factores anatómicos evaluables mediante tomografía cardiaca y las opciones de rescate o prevención, incluidos intervencionismo coronario de rescate, stenting tipo chimney y técnicas preventivas como BASILICA y ShortCut.",
+        "why_relevant": "La obstrucción coronaria es infrecuente pero potencialmente catastrófica, por lo que una adecuada selección anatómica puede modificar de forma sustancial la seguridad del procedimiento. El resumen califica la mortalidad del intervencionismo de rescate como alta, pero no proporciona tasas, comparaciones directas ni calidad de la evidencia para las técnicas preventivas; no permite establecer una estrategia preferente universal.",
+        "practical_implication": "La TC preprocedimiento debe emplearse para identificar anatomía de riesgo y planificar acceso coronario futuro, particularmente en valve-in-valve. En anatomía de alto riesgo, la decisión sobre técnicas preventivas debe realizarse en equipos con experiencia estructural y coronaria, considerando las limitaciones que determinadas técnicas imponen al acceso coronario posterior.",
+        "source_title": "Coronary Risk in Transcatheter Aortic Valve Replacement, Overview of Data, Challenges, and Best Practices.",
+        "journal": "Interventional cardiology clinics",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.iccl.2026.08.007",
+        "specialty": "Valvulopatías",
+        "publication_date": "2027"
+      },
+      {
+        "title": "La reparación endovascular total del arco aórtico ofrece una alternativa menos invasiva, pero persisten riesgos neurológicos y de reintervención",
+        "what_happened": "Esta revisión narrativa examina plataformas para reconstrucción endovascular total del arco aórtico, incluidas tecnologías ramificadas, fenestradas y alternativas. Comunica éxitos técnicos de 90% a 100% y tasas de ictus entre 3,7% y 11%, con endofugas y reintervenciones como problemas persistentes.",
+        "why_relevant": "La reparación endovascular del arco puede ampliar las opciones para pacientes de alto riesgo no adecuados para cirugía abierta. Los desenlaces comunicados incluyen éxito técnico e ictus, pero la revisión no fue sistemática ni metaanalítica, y el resumen no permite evaluar la selección de pacientes, comparabilidad entre dispositivos, durabilidad, mortalidad o sesgo de los estudios incluidos.",
+        "practical_implication": "La indicación debe depender de anatomía, urgencia, riesgo quirúrgico, disponibilidad de dispositivos y experiencia institucional. Las tasas de éxito técnico no deben interpretarse como equivalencia con cirugía abierta ni como garantía de menor riesgo neurológico; la vigilancia de endofugas y reintervenciones sigue siendo esencial.",
+        "source_title": "Total Endovascular Aortic Arch Repair: A Review of Current Technologies and Clinical Decision Frameworks.",
+        "journal": "Heart failure clinics",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.hfc.2026.09.005",
+        "specialty": "Aorta y enfermedad vascular periférica",
+        "publication_date": "2027"
+      },
+      {
+        "title": "La enfermedad periodontal se asocia de forma modesta con enfermedad cardiovascular incidente y con firmas metabolómicas",
+        "what_happened": "En una cohorte de 232.569 participantes del UK Biobank sin enfermedad cardiovascular basal, la enfermedad periodontal se asoció con mayor riesgo de enfermedad cardiovascular incidente tras ajuste multivariable (HR 1,053; IC 95%: 1,027-1,079). Se identificaron 113 metabolitos asociados con enfermedad periodontal; análisis exploratorios de mediación sugirieron que un patrón metabólico compuesto explicaría estadísticamente el 27,4% de la asociación observada.",
+        "why_relevant": "El gran tamaño muestral y el desenlace incidente aportan interés para prevención poblacional, pero el incremento de riesgo fue pequeño y no establece causalidad. La mediación metabólica es exploratoria y estadística: no demuestra que los metabolitos identificados sean mecanismos causales ni que tratar la enfermedad periodontal reduzca eventos cardiovasculares.",
+        "practical_implication": "La enfermedad periodontal puede considerarse un marcador de perfil de riesgo y una oportunidad para reforzar prevención cardiovascular integral y salud oral. No se justifica prescribir intervenciones periodontales con el objetivo de prevenir eventos cardiovasculares basándose en este estudio.",
+        "source_title": "Potential mediating role of metabolomic signatures in the association between periodontal disease and cardiovascular disease.",
+        "journal": "NPJ cardiovascular health",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1038/s44325-026-00163-0",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-11-27"
+      },
+      {
+        "title": "La captación coronaria de 68Ga-DOTATATE se asocia con rasgos de placa coronaria de alto riesgo",
+        "what_happened": "En un estudio de 40 participantes asintomáticos sin eventos cardiovasculares previos, la PET/TC con 68Ga-DOTATATE se comparó con angiografía coronaria por TC. A nivel de placa, una mayor captación del trazador se asoció con mayor volumen de placa no calcificada y de baja densidad, así como con placas clasificadas de alto riesgo en la angiografía por TC.",
+        "why_relevant": "El trabajo apoya la posibilidad de combinar información anatómica y de inflamación macrofágica para caracterizar placas coronarias. No demuestra predicción de infarto, muerte cardiovascular ni beneficio de modificar tratamiento según la captación. La muestra es muy pequeña, predominantemente masculina y seleccionada, y los resultados son de imagen sustituta.",
+        "practical_implication": "La PET con 68Ga-DOTATATE debe considerarse una herramienta de investigación para caracterización de placa y no una prueba de estratificación rutinaria en personas asintomáticas. Serán necesarios estudios prospectivos que demuestren valor pronóstico incremental y utilidad clínica antes de incorporarla a decisiones terapéuticas.",
+        "source_title": "Association of coronary &lt;sup&gt;68&lt;/sup&gt;Ga-DOTATATE uptake with CCTA-derived plaque burden in patients without prior cardiovascular events.",
+        "journal": "European journal of nuclear medicine and molecular imaging",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s00259-026-08248-9",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-11-24"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-11-29",
     "generated_at": "2026-11-29T18:16:15.227238+00:00",
     "items": [
