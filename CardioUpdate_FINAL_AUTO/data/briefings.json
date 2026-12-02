@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T07:19:48.073917+00:00",
+    "items": [
+      {
+        "title": "Vernakalant logra cardioversión farmacológica rápida de la fibrilación auricular frente a placebo y comparadores activos",
+        "what_happened": "Un metaanálisis de 13 ensayos aleatorizados con 2947 pacientes evaluó vernakalant para cardioversión de fibrilación auricular. Frente a placebo, aumentó la reversión a ritmo sinusal en 90 minutos (RR 7,88; IC 95% 4,08-15,22); también mostró mayor conversión que los comparadores activos agrupados (RR 1,89; IC 95% 1,07-3,34). No se observaron diferencias significativas en acontecimientos adversos graves, acontecimientos adversos emergentes ni discontinuación.",
+        "why_relevant": "La conversión rápida a ritmo sinusal es un desenlace clínicamente útil en la fibrilación auricular aguda y la síntesis procede de ensayos aleatorizados. La heterogeneidad fue considerable frente a comparadores activos (I²=89%), y el beneficio no fue significativo frente a ibutilida. El resumen tampoco aporta datos sobre recurrencia de fibrilación auricular, hospitalización, ictus o mortalidad, por lo que demuestra eficacia para cardioversión temprana, no superioridad en pronóstico a largo plazo.",
+        "practical_implication": "Vernakalant puede considerarse una opción para cardioversión farmacológica rápida en pacientes seleccionados cuando esté disponible y sea apropiado según sus contraindicaciones. La selección frente a otros fármacos debe seguir basándose en el contexto clínico, la cardiopatía estructural y la seguridad individual.",
+        "source_title": "Efficacy and Safety of Vernakalant for Cardioversion of Atrial Fibrillation (AF): A Meta-Analysis of Randomized Controlled Trials (RCTs).",
+        "journal": "Annals of noninvasive electrocardiology : the official journal of the International Society for Holter and Noninvasive Electrocardiology, Inc",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1111/anec.70263",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2027"
+      },
+      {
+        "title": "La recuperación de bradiarritmias tras infarto agudo de miocardio suele producirse durante los primeros cinco días",
+        "what_happened": "En una cohorte retrospectiva de 115 pacientes con infarto agudo de miocardio que siguieron requiriendo marcapasos temporal más de seis horas tras la reperfusión, 93 pacientes (80,9%) recuperaron un ritmo intrínseco estable durante el ingreso. Entre quienes se recuperaron, la mediana hasta la recuperación fue de 27,3 horas; el 87,1% lo hizo antes de 72 horas y el 97,8% antes de cinco días. El implante de marcapasos permanente fue más frecuente en infarto sin elevación del ST que en infarto con elevación del ST.",
+        "why_relevant": "El estudio aborda una decisión frecuente con consecuencias relevantes: cuándo mantener la estimulación temporal y cuándo implantar un marcapasos definitivo tras un infarto. La elevada proporción de recuperación apoya evitar decisiones irreversibles prematuras en pacientes estables. No obstante, es una cohorte retrospectiva, de un solo centro y limitada a pacientes que persistían dependientes de estimulación más de seis horas; por ello, no establece un umbral universal de espera ni identifica causalmente quién puede evitar un dispositivo definitivo.",
+        "practical_implication": "En ausencia de indicaciones urgentes persistentes para un marcapasos definitivo, la evolución durante las primeras 72 horas y hasta cinco días tras la reperfusión puede informar una estrategia de observación con estimulación temporal y vigilancia estrecha.",
+        "source_title": "Recovery of Bradyarrhythmias Requiring Temporary Pacing After Acute Myocardial Infarction.",
+        "journal": "Annals of noninvasive electrocardiology : the official journal of the International Society for Holter and Noninvasive Electrocardiology, Inc",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1111/anec.70266",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2027"
+      },
+      {
+        "title": "El interferón se asocia con menos eventos cardiovasculares mayores que la hidroxiurea en policitemia vera",
+        "what_happened": "Un registro multicéntrico comparó interferón-α con hidroxiurea iniciados durante el primer año tras el diagnóstico de policitemia vera. Después de emparejamiento por puntuación de propensión, se compararon 565 pacientes por grupo. El interferón se asoció con menor incidencia de MACE, definido como muerte por cualquier causa, trombosis arterial o venosa, insuficiencia cardíaca incidente o hipertensión pulmonar incidente: 20,5% frente a 30,3%; HR 0,71; IC 95% 0,56-0,90.",
+        "why_relevant": "La policitemia vera confiere un riesgo trombótico y cardiovascular sustancial, y el desenlace compuesto incluye eventos directamente relevantes para los pacientes. El tamaño de la cohorte y el ajuste por propensión fortalecen la señal, pero no eliminan la confusión residual, especialmente por selección de tratamiento, gravedad de la enfermedad o variables no registradas. Al ser un estudio retrospectivo, no demuestra que el interferón cause la reducción de eventos.",
+        "practical_implication": "La elección de citoreducción en policitemia vera puede incorporar la posible diferencia de riesgo cardiovascular observada, junto con edad, perfil hematológico, tolerabilidad, contraindicaciones y objetivos oncohematológicos. Se necesitan estudios prospectivos para confirmar un beneficio cardiovascular causal.",
+        "source_title": "Impact of Interferon Therapy Versus Hydroxyurea on Cardiovascular Outcomes Among Patients With Polycythemia Vera.",
+        "journal": "European journal of haematology",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1111/ejh.70383",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La estimulación ventricular derecha elevada tras TAVI se asocia con miocardiopatía de nueva aparición",
+        "what_happened": "En una cohorte retrospectiva monocéntrica de 292 pacientes sometidos a implante transcatéter de válvula aórtica con fracción de eyección basal superior al 50%, la miocardiopatía al año, definida como fracción de eyección inferior al 45%, fue más frecuente con carga de estimulación ventricular derecha de al menos 80% que en controles con conducción intrínseca: 33,3% frente a 3,7%. No hubo casos en el grupo con carga inferior al 80%. La mortalidad fue mayor en ambos grupos con marcapasos que en los controles, sin diferencia entre las dos cargas de estimulación.",
+        "why_relevant": "La necesidad de marcapasos es una complicación frecuente tras TAVI, y el deterioro sistólico es un desenlace clínicamente relevante. La asociación entre carga muy alta de estimulación y miocardiopatía es consistente con el mecanismo de disincronía ventricular. Sin embargo, el estudio es retrospectivo, de un único centro, con solo 30 pacientes en el grupo de alta carga, y la mayor mortalidad en portadores de marcapasos puede reflejar enfermedad de conducción u otros factores basales no medidos.",
+        "practical_implication": "Los pacientes con marcapasos tras TAVI y elevada carga de estimulación ventricular derecha pueden requerir seguimiento ecocardiográfico de la función ventricular y revisión de la programación. Si aparece deterioro sistólico, la estrategia de estimulación debe reevaluarse en función de la dependencia y del contexto anatómico y clínico.",
+        "source_title": "Impact of High-Burden RV Pacing on Left Ventricular Systolic Dysfunction and Cardiomyopathy Post-TAVR.",
+        "journal": "The American journal of cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.amjcard.2026.11.043",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-11-29"
+      },
+      {
+        "title": "La ablación de fibrilación auricular en miocardiopatía hipertrófica se asocia con menor mortalidad total frente a tratamiento médico",
+        "what_happened": "Un metaanálisis de cinco estudios observacionales con 3714 adultos con miocardiopatía hipertrófica y fibrilación auricular comparó ablación con catéter frente a tratamiento médico. La ablación se asoció con menor mortalidad por cualquier causa (RR 0,64; IC 95% 0,48-0,87; I²=0%). No se observaron asociaciones significativas con hospitalización por insuficiencia cardíaca, mortalidad cardiovascular o relacionada con miocardiopatía hipertrófica, ni ictus isquémico o tromboembólico.",
+        "why_relevant": "La población presenta una elevada carga sintomática y riesgo clínico, y la mortalidad total es un desenlace relevante. No obstante, toda la evidencia incluida es observacional; la selección de pacientes para ablación puede estar fuertemente relacionada con menor riesgo basal, acceso a centros especializados y otras variables no medidas. La ausencia de beneficio significativo en hospitalización, mortalidad cardiovascular e ictus limita la inferencia pronóstica.",
+        "practical_implication": "La ablación puede seguir considerándose una estrategia de control de ritmo en pacientes seleccionados con miocardiopatía hipertrófica y fibrilación auricular, particularmente cuando fracasa o no se tolera el tratamiento antiarrítmico. Los datos disponibles no justifican presentarla como intervención con beneficio probado de supervivencia.",
+        "source_title": "Atrial Fibrillation Catheter Ablation in Patients With Hypertrophic Cardiomyopathy: An Updated Systematic Review and Meta-Analysis.",
+        "journal": "Journal of arrhythmia",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/joa3.70521",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-11-29"
+      },
+      {
+        "title": "La reparación mitral no mostró supervivencia superior al reemplazo bioprotésico en pacientes mayores",
+        "what_happened": "Una cohorte retrospectiva comparó reparación mitral con reemplazo mitral bioprotésico en pacientes mayores de 65 años. Tras emparejar 154 pares por 24 características basales, no se detectó diferencia significativa en supervivencia a medio y largo plazo entre las estrategias (HR 0,67; IC 95% 0,40-1,12). Los resultados fueron similares en el subgrupo con enfermedad degenerativa. El grupo de reemplazo requirió con mayor frecuencia balón de contrapulsación intraaórtico.",
+        "why_relevant": "La elección entre reparación y reemplazo condiciona riesgo perioperatorio, durabilidad y seguimiento, especialmente en pacientes de mayor edad. El estudio cuestiona la presunción de una ventaja pronóstica universal de la reparación en esta población. Sin embargo, la comparación no es aleatorizada; pese al emparejamiento, la factibilidad anatómica, complejidad valvular, experiencia quirúrgica y variables no registradas pueden haber determinado tanto la técnica como los resultados. El resumen no proporciona duración exacta del seguimiento ni resultados funcionales o de calidad de vida.",
+        "practical_implication": "En pacientes mayores, la elección entre reparación y reemplazo bioprotésico debe individualizarse según anatomía reparable, comorbilidad, riesgo quirúrgico, expectativas de durabilidad y preferencias informadas, sin asumir superioridad de supervivencia de la reparación solo por el tipo de procedimiento.",
+        "source_title": "Outcomes of Mitral Valve Replacement with Bioprosthetic Valve Versus Repair in the Elderly.",
+        "journal": "Clinical cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/clc.70549",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La fibrilación auricular de nueva aparición se documenta en alrededor del 3% de los pacientes tratados con inhibidores de puntos de control inmunitario",
+        "what_happened": "Un metaanálisis de ocho estudios observacionales, con 18.302 pacientes expuestos a inhibidores de puntos de control inmunitario y 494 episodios incidentes de fibrilación auricular, estimó una incidencia acumulada de fibrilación auricular de nueva aparición del 3,0% (IC 95% 1,9%-4,7%). La tasa agrupada en tres estudios fue de 24,7 por 1000 persona-años. Las medianas notificadas hasta el inicio se situaron entre 101 y 175 días tras comenzar el tratamiento.",
+        "why_relevant": "El trabajo aporta una estimación cuantificada del problema y un intervalo temporal potencialmente útil para la vigilancia clínica en una población oncológica creciente. La heterogeneidad fue muy alta tanto para la incidencia acumulada como para la tasa por persona-tiempo, y los estudios carecen de grupos comparadores apropiados. Por ello, no permite atribuir la fibrilación auricular al tratamiento inmunitario ni definir una estrategia de cribado que haya demostrado mejorar resultados.",
+        "practical_implication": "La valoración cardiovascular durante el tratamiento con inhibidores de puntos de control inmunitario puede mantener atención a síntomas, pulso irregular y factores predisponentes para fibrilación auricular, especialmente varios meses después de iniciar la terapia. La intensidad de vigilancia debe individualizarse; el resumen no demuestra beneficio de monitorización sistemática.",
+        "source_title": "Atrial Fibrillation After Immune Checkpoint Inhibitor Therapy: Incidence, Timing, and Associated Factors - A Systematic Review and Meta-Analysis.",
+        "journal": "The American journal of cardiology",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.amjcard.2026.11.041",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "Guía italiana multidisciplinaria respalda la dieta mediterránea para prevención cardiovascular",
+        "what_happened": "Un grupo de sociedades científicas italianas y del Instituto Nacional de Salud elaboró 84 recomendaciones mediante una revisión sistemática de nueve dominios de salud y un dominio económico, utilizando la metodología NUTRIGRADE. El resumen informa evidencia de alta calidad que respalda una asociación protectora de la dieta mediterránea frente a infarto de miocardio, ictus, fibrilación auricular y enfermedad arterial periférica, así como reducción de morbimortalidad cardiovascular, especialmente en personas de alto riesgo.",
+        "why_relevant": "La alimentación es un componente transversal de la prevención cardiovascular y una guía basada en revisión sistemática puede facilitar intervenciones estructuradas en la consulta. Sin embargo, el resumen no especifica las recomendaciones cardiovasculares concretas, sus poblaciones objetivo, la certeza de la evidencia por desenlace ni los tamaños de efecto. Por tanto, no permite jerarquizar qué componentes dietéticos o estrategias de implementación ofrecen mayor beneficio en cada paciente.",
+        "practical_implication": "La dieta mediterránea puede incorporarse como intervención preventiva dentro del abordaje global de riesgo cardiovascular, junto con tratamiento farmacológico, control de presión arterial, actividad física y abandono del tabaco. La aplicación debe adaptarse a las comorbilidades, preferencias, recursos y patrón dietético de cada persona.",
+        "source_title": "2025 National Guidelines on the Mediterranean Diet: Executive Summary of a Joint Report by Italian Scientific Societies and the National Institute of Health Task Force on Clinical Practice Guidelines.",
+        "journal": "Nutrition reviews",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/nutrit/nuaf263",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "Pacientes con lupus eritematoso sistémico y enfermedad aterosclerótica establecida reciben menos estatinas en prevención secundaria",
+        "what_happened": "Un registro vinculado a historias clínicas electrónicas comparó adultos con lupus eritematoso sistémico con individuos sin enfermedad reumatológica entre 2016 y 2022. El lupus se asoció con mayor prevalencia de hipertensión, diabetes, hiperlipidemia, obesidad y enfermedad cardiovascular aterosclerótica, incluidos enfermedad coronaria, enfermedad arterial periférica e ictus. Pese a tener enfermedad aterosclerótica establecida, los pacientes con lupus fueron menos propensos a recibir estatinas para prevención secundaria; la brecha persistió en subgrupos de edad y sexo.",
+        "why_relevant": "El hallazgo identifica una posible brecha de tratamiento en una población con elevada carga aterosclerótica e inflamación crónica. Tiene relevancia inmediata para la revisión de calidad asistencial, aunque el diseño basado en registros y códigos diagnósticos puede producir clasificación incompleta de enfermedad, prescripción, intolerancia o contraindicaciones. El estudio describe desigualdad de tratamiento; no evalúa adherencia, concentraciones de LDL, eventos posteriores ni causalidad.",
+        "practical_implication": "En pacientes con lupus y enfermedad cardiovascular aterosclerótica documentada, la conciliación farmacológica y la revisión sistemática de indicación, intensidad, tolerancia y adherencia a estatinas pueden ayudar a detectar oportunidades de prevención secundaria conforme a las guías vigentes.",
+        "source_title": "The Cardiovascular Prevention Gap in Systemic Lupus Erythematosus: Real-World Evidence from a Large Health System Registry.",
+        "journal": "European journal of preventive cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/eurjpc/zwag586",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-11-30"
+      },
+      {
+        "title": "La resonancia magnética cardiaca preimplante identifica marcadores asociados con respuesta a resincronización",
+        "what_happened": "Un metaanálisis de 13 cohortes, con datos de 543 respondedores y 347 no respondedores a terapia de resincronización cardiaca, halló que los respondedores presentaban una carga de cicatriz miocárdica media 12,86 puntos porcentuales menor. Los respondedores también mostraron menor probabilidad de realce tardío de gadolinio. Los volúmenes ventriculares y la fracción de eyección basal fueron similares entre respondedores y no respondedores.",
+        "why_relevant": "La falta de respuesta a la resincronización sigue siendo un problema clínico importante, y la caracterización de cicatriz por resonancia podría contribuir a refinar la selección de candidatos. Sin embargo, la evidencia procede exclusivamente de cohortes, el desenlace principal es la respuesta a la terapia y no se informan en el resumen efectos sobre mortalidad, hospitalización o calidad de vida. La asociación no demuestra que excluir o redirigir a pacientes según resonancia mejore resultados.",
+        "practical_implication": "La resonancia cardiaca preimplante puede aportar información complementaria sobre cicatriz y realce tardío cuando sea factible y no retrase una indicación clara de resincronización. Sus hallazgos deben integrarse con criterios electrocardiográficos, etiología, anatomía coronaria y evaluación clínica, sin sustituir las indicaciones establecidas.",
+        "source_title": "Role of Cardiac Magnetic Resonance in Predicting Response to Cardiac Resynchronization Therapy: A Systematic Review and Meta-Analysis.",
+        "journal": "Clinical cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/clc.70521",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-12-01"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-11-30",
     "generated_at": "2026-11-30T22:55:32.028418+00:00",
     "items": [
