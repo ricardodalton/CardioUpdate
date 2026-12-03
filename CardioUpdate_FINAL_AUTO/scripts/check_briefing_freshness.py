@@ -85,6 +85,8 @@ def main():
     print("Recovery required." if stale else "Briefing up to date; no recovery required.")
     with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
         out.write(f"recover={'true' if stale else 'false'}\n")
+        component = "all" if local_date < TODAY and main_week < expected_friday.isoformat() else "briefing" if local_date < TODAY else "studies" if main_week < expected_friday.isoformat() else "deploy"
+        out.write(f"component={component}\n")
         out.write(f"missing_dates={','.join(missing)}\n")
 
 
