@@ -20,7 +20,7 @@ on:
       - 'CardioUpdate_FINAL_AUTO/data/areas.json'
 
 concurrency:
-  group: cardioupdate-daily-update
+  group: pages
   cancel-in-progress: false
 
 permissions:
@@ -47,15 +47,19 @@ jobs:
         working-directory: CardioUpdate_FINAL_AUTO
         run: pip install -r requirements-updater.txt
       - name: Apply weekly UI migration
+        continue-on-error: true
         working-directory: CardioUpdate_FINAL_AUTO
         run: python scripts/migrate_weekly_ui.py
       - name: Apply article layout migration
+        continue-on-error: true
         working-directory: CardioUpdate_FINAL_AUTO
         run: python scripts/migrate_article_layout.py
       - name: Apply weekly remainder bibliography
+        continue-on-error: true
         working-directory: CardioUpdate_FINAL_AUTO
         run: python scripts/migrate_weekly_remainder.py
       - name: Apply daily briefing UI
+        continue-on-error: true
         working-directory: CardioUpdate_FINAL_AUTO
         run: python scripts/migrate_daily_briefing.py
       - name: Generate daily briefing
@@ -74,7 +78,6 @@ jobs:
           CARDIOUPDATE_MAX_WEEKLY: '30'
         run: python scripts/update_studies_with_pubmed.py
       - name: Validate database
-        continue-on-error: true
         working-directory: CardioUpdate_FINAL_AUTO
         run: python -m unittest discover -s tests -p 'test_*.py'
       - name: Commit pipeline state
