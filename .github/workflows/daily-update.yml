@@ -51,32 +51,34 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r CardioUpdate_FINAL_AUTO/requirements-updater.txt
-      - name: Generate selected component
-        if: github.event_name != 'workflow_dispatch' || inputs.component == 'all' || inputs.component == matrix.component
+      - name: Generate daily briefing
+        if: matrix.component == 'briefing' && (github.event_name != 'workflow_dispatch' || inputs.component == 'all' || inputs.component == 'briefing')
         working-directory: CardioUpdate_FINAL_AUTO
         env:
-          OPENAI_API_KEY: ${{ matrix.component == 'briefing' && secrets.OPENAI_API_KEY || '' }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CARDIOUPDATE_AI_MODEL: gpt-5.6-terra
-          CARDIOUPDATE_MIN_WEEKLY: '20'
-          CARDIOUPDATE_MAX_WEEKLY: '30'
-          COMPONENT: ${{ matrix.component }}
         run: |
           set -e
-          if [ "$COMPONENT" = briefing ]; then
-            if ! python -c 'import json,datetime; from zoneinfo import ZoneInfo; today=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat(); assert any(x.get("date")==today and x.get("items") for x in json.load(open("data/briefings.json")))'; then
-              python scripts/update_briefing.py
-            fi
-            python -c 'import json,datetime; from zoneinfo import ZoneInfo; today=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat(); assert any(x.get("date")==today and x.get("items") for x in json.load(open("data/briefings.json")))'
-            python -m unittest discover -s tests -p 'test_update_briefing.py'
-            mkdir -p /tmp/component
-            cp data/briefings.json /tmp/component/
-          else
-            python scripts/update_studies_with_pubmed.py
-            python -m unittest discover -s tests -p 'test_update_studies.py'
-            python -c 'import json,datetime; from zoneinfo import ZoneInfo; m=json.load(open("data/meta.json")); now=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")); assert datetime.datetime.fromisoformat(m["candidate_updated_at"]).astimezone(now.tzinfo).date()==now.date(); assert m["individual_analysis_enabled"] is False; assert m["edition_end"]==(now.date()-datetime.timedelta(days=(now.weekday()-5)%7+1)).isoformat()'
-            mkdir -p /tmp/component
-            cp data/{areas,candidates,weekly_remainder,studies,meta}.json /tmp/component/
+          if ! python -c 'import json,datetime; from zoneinfo import ZoneInfo; today=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat(); assert any(x.get("date")==today and x.get("items") for x in json.load(open("data/briefings.json")))'; then
+            python scripts/update_briefing.py
           fi
+          python -c 'import json,datetime; from zoneinfo import ZoneInfo; today=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat(); assert any(x.get("date")==today and x.get("items") for x in json.load(open("data/briefings.json")))'
+          python -m unittest discover -s tests -p 'test_update_briefing.py'
+          mkdir -p /tmp/component
+          cp data/briefings.json /tmp/component/
+      - name: Generate weekly studies
+        if: matrix.component == 'studies' && (github.event_name != 'workflow_dispatch' || inputs.component == 'all' || inputs.component == 'studies')
+        working-directory: CardioUpdate_FINAL_AUTO
+        env:
+          CARDIOUPDATE_MIN_WEEKLY: '20'
+          CARDIOUPDATE_MAX_WEEKLY: '30'
+        run: |
+          set -e
+          python scripts/update_studies_with_pubmed.py
+          python -m unittest discover -s tests -p 'test_update_studies.py'
+          python -c 'import json,datetime; from zoneinfo import ZoneInfo; m=json.load(open("data/meta.json")); now=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")); assert datetime.datetime.fromisoformat(m["candidate_updated_at"]).astimezone(now.tzinfo).date()==now.date(); assert m["individual_analysis_enabled"] is False; assert m["edition_end"]==(now.date()-datetime.timedelta(days=(now.weekday()-5)%7+1)).isoformat()'
+          mkdir -p /tmp/component
+          cp data/{areas,candidates,weekly_remainder,studies,meta}.json /tmp/component/
       - uses: actions/upload-artifact@v4
         if: github.event_name != 'workflow_dispatch' || inputs.component == 'all' || inputs.component == matrix.component
         with:
