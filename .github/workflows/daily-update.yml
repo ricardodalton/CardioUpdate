@@ -10,6 +10,10 @@ on:
         type: choice
         options: [all, briefing, studies, deploy]
         default: all
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-update.yml'
   push:
     branches: [main]
     paths:
@@ -35,7 +39,7 @@ permissions:
 
 jobs:
   generate:
-    if: github.event_name != 'workflow_dispatch' || inputs.component != 'deploy'
+    if: github.event_name != 'pull_request' && (github.event_name != 'workflow_dispatch' || inputs.component != 'deploy')
     strategy:
       fail-fast: false
       matrix:
@@ -93,6 +97,7 @@ jobs:
           python-version: '3.11'
       - run: pip install -r CardioUpdate_FINAL_AUTO/requirements-updater.txt
       - uses: actions/download-artifact@v4
+        if: needs.generate.result != 'skipped'
         with:
           pattern: component-*
           path: /tmp/components
@@ -100,7 +105,7 @@ jobs:
       - name: Apply only successful component artifacts
         run: |
           if [ -d /tmp/components ]; then
-            find /tmp/components -maxdepth 1 -name '*.json' -exec cp {} CardioUpdate_FINAL_AUTO/data/ \\;
+            cp /tmp/components/*.json CardioUpdate_FINAL_AUTO/data/ 2>/dev/null || test -z "$(ls -A /tmp/components)"
           fi
       - name: Validate combined database
         working-directory: CardioUpdate_FINAL_AUTO
@@ -154,3 +159,14 @@ jobs:
             curl --fail --silent --show-error --retry 5 --retry-all-errors --retry-delay 10 "${SITE%/}/data/$file?audit=$GITHUB_RUN_ID" -o "/tmp/$file"
             cmp "/tmp/$file" "CardioUpdate_FINAL_AUTO/data/$file"
           done
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r CardioUpdate_FINAL_AUTO/requirements-updater.txt
+      - working-directory: CardioUpdate_FINAL_AUTO
+        run: python -m unittest discover -s tests -p 'test_*.py'
