@@ -43,5 +43,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh workflow run daily-update.yml --ref main
+          gh workflow run daily-update.yml --ref main -f component="${{ steps.freshness.outputs.component }}"
           echo "Triggered a full update and Pages deployment for the missing briefing."
