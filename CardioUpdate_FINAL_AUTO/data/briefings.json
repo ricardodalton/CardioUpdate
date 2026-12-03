@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T10:43:24.600269+00:00",
+    "items": [
+      {
+        "title": "Evolocumab iniciado antes de la ICP en infarto agudo: mayor control de LDL-C sin beneficio clínico detectable a un año",
+        "what_happened": "El ensayo AMUNDSEN asignó aleatoriamente a 2.161 pacientes con infarto agudo de miocardio de alto riesgo tratados con intervención coronaria percutánea a evolocumab cada dos semanas, iniciado antes de la reperfusión y añadido al tratamiento estándar, o a tratamiento estándar. A los 12 meses, el objetivo combinado de LDL-C menor de 55 mg/dL y reducción de al menos el 50% se alcanzó en el 82% frente al 40%, respectivamente. El resumen concluye que no se detectó beneficio clínico durante el primer año en muerte por cualquier causa u hospitalización cardiovascular no planificada.",
+        "why_relevant": "Es un ensayo internacional, aleatorizado y de gran tamaño que evalúa una estrategia directamente aplicable en el laboratorio de cateterismo. Refuerza que el inicio inmediato de evolocumab consigue una reducción intensa y sostenida del LDL-C, pero no demuestra un efecto clínico agudo adicional durante un año. El resumen no proporciona las tasas de eventos ni la estimación del efecto del desenlace clínico; por ello, no permite cuantificar la precisión de la ausencia de beneficio.",
+        "practical_implication": "En pacientes con infarto agudo sometidos a intervención coronaria percutánea, el uso precoz de evolocumab puede considerarse una estrategia eficaz para alcanzar rápidamente objetivos de LDL-C. Los datos disponibles no justifican atribuirle un beneficio clínico pleiotrópico agudo adicional al tratamiento estándar durante el primer año.",
+        "source_title": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.",
+        "journal": "JAMA",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1001/jama.2026.17302",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "Los trastornos hipertensivos del embarazo se asocian con mayor riesgo cardiovascular a largo plazo, con diferencias por etnia",
+        "what_happened": "Una cohorte inglesa basada en registros electrónicos vinculados incluyó 3.694.284 mujeres sin hipertensión ni enfermedad cardiovascular previas. Tras una mediana de seguimiento de 10,1 años, las mujeres con trastornos hipertensivos del embarazo presentaron mayor riesgo de hipertensión incidente, eventos cardiovasculares adversos mayores y mortalidad cardiovascular que aquellas con embarazos normotensivos: hazard ratios ajustados de 3,70, 1,97 y 1,38, respectivamente. La magnitud de las asociaciones varió significativamente según el grupo étnico.",
+        "why_relevant": "El tamaño muestral, el seguimiento prolongado y la evaluación de eventos clínicamente relevantes aportan evidencia sólida para considerar los trastornos hipertensivos del embarazo como un marcador de riesgo cardiovascular de por vida. La heterogeneidad por etnia es relevante para la equidad en prevención. Al tratarse de un estudio observacional, las asociaciones no establecen causalidad ni demuestran que una estrategia concreta de seguimiento reduzca eventos.",
+        "practical_implication": "La historia de trastornos hipertensivos del embarazo debería incorporarse a la valoración cardiovascular longitudinal. El seguimiento de presión arterial y de factores de riesgo puede individualizarse, particularmente en mujeres de grupos étnicos con mayor riesgo observado.",
+        "source_title": "Association between hypertensive disorders of pregnancy and long-term cardiovascular risk by ethnic group: A cohort study using linked electronic health records in England.",
+        "journal": "PLoS medicine",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pmed.1005298",
+        "specialty": "Hipertensión arterial",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "El ejercicio estructurado reduce la carga de fibrilación auricular, sin mejora adicional de calidad de vida",
+        "what_happened": "El ensayo multicéntrico NEXAF aleatorizó a 295 adultos poco activos con fibrilación auricular paroxística o persistente a un programa de ejercicio supervisado y digital durante 12 meses, además de la atención habitual, o a atención habitual. La carga media total de fibrilación auricular medida mediante monitores implantables fue del 3,9% con ejercicio y del 7,1% con atención habitual, con una diferencia ajustada de 3,4 puntos porcentuales. No hubo diferencia significativa entre grupos en la puntuación global de calidad de vida AFEQT.",
+        "why_relevant": "El estudio utiliza monitorización continua implantable y un desenlace objetivo de carga arrítmica, en lugar de limitarse a recurrencias sintomáticas. La intervención también mejoró el consumo pico de oxígeno. Sin embargo, la ausencia de beneficio adicional en calidad de vida limita la traducción directa de la reducción de carga arrítmica a beneficio percibido por el paciente; el resumen tampoco informa mortalidad, ictus ni hospitalizaciones.",
+        "practical_implication": "En pacientes sedentarios con fibrilación auricular no permanente, un programa de ejercicio mantenido puede incorporarse como complemento de la atención habitual para reducir la carga arrítmica. No debería presentarse como una intervención con beneficio demostrado sobre calidad de vida o eventos mayores.",
+        "source_title": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+        "journal": "BMJ (Clinical research ed.)",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1136/bmj-2026-091648",
+        "specialty": "Cardiopatías congénitas del adulto y cardiología del deporte",
+        "publication_date": "2026-12-02"
+      },
+      {
+        "title": "Alta prevalencia de miocardiopatía amiloide por transtiretina en insuficiencia cardíaca y hipertrofia ventricular izquierda",
+        "what_happened": "El estudio prospectivo multicéntrico griego RETTRACE cribó a pacientes de 50 años o más con insuficiencia cardíaca con fracción de eyección preservada o ligeramente reducida e hipertrofia ventricular izquierda, o con grosor parietal ventricular izquierdo de al menos 14 mm. Entre 221 pacientes con gammagrafía ósea evaluable y estudio completo de proteína monoclonal, 45, equivalentes al 20,4%, cumplieron criterios diagnósticos no invasivos de miocardiopatía amiloide por transtiretina. La mayor edad y el antecedente de cirugía por síndrome del túnel carpiano se asociaron con mayor probabilidad diagnóstica.",
+        "why_relevant": "Identifica un rendimiento diagnóstico potencialmente alto de una estrategia de detección dirigida en un fenotipo habitual de cardiología clínica, una enfermedad progresiva que puede pasar inadvertida y para la que el diagnóstico temprano tiene relevancia terapéutica. Es un estudio descriptivo, realizado en Grecia y en una población seleccionada; por tanto, la prevalencia no puede extrapolarse automáticamente a otros entornos ni demuestra el efecto del cribado sobre pronóstico.",
+        "practical_implication": "En pacientes mayores con hipertrofia ventricular izquierda e insuficiencia cardíaca con fracción de eyección preservada o ligeramente reducida, especialmente si existe antecedente de túnel carpiano, puede valorarse la investigación diagnóstica de amiloidosis por transtiretina con gammagrafía ósea y exclusión de proteína monoclonal.",
+        "source_title": "Prevalence of Transthyretin Amyloid Cardiomyopathy in Patients with Left Ventricular Hypertrophy in Greece: the RETTRACE Study.",
+        "journal": "Hellenic journal of cardiology : HJC = Hellenike kardiologike epitheorese",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.hjc.2026.11.003",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-02"
+      },
+      {
+        "title": "La carga de síndrome cardiovascular-reno-metabólico predice peores resultados tras TAVI",
+        "what_happened": "Un análisis retrospectivo de dos centros incluyó 5.834 pacientes sometidos a implante valvular aórtico transcatéter entre 2011 y 2024. El 90% cumplía criterios simplificados de síndrome cardiovascular-reno-metabólico, definidos por enfermedad cardiovascular aterosclerótica, enfermedad renal crónica y diabetes. La presencia de dos o tres de estas condiciones se asoció con mayor mortalidad a un año frente a la ausencia de condiciones, con hazard ratios de 1,40 y 1,88, respectivamente; una mayor carga también se relacionó con menor éxito del procedimiento.",
+        "why_relevant": "La cohorte es amplia y aborda un escenario frecuente en TAVI, donde la multimorbilidad determina el pronóstico más allá de la válvula. Los desenlaces incluyen mortalidad y éxito procedimental. No obstante, el diseño retrospectivo, la definición simplificada del síndrome y la posible confusión residual impiden interpretar la asociación como evidencia de que modificar esta clasificación mejore resultados.",
+        "practical_implication": "La evaluación pre-TAVI debería integrar de manera explícita la coexistencia de aterosclerosis, enfermedad renal crónica y diabetes para apoyar la discusión pronóstica y la planificación multidisciplinar. La clasificación no sustituye la valoración clínica individual ni establece intervenciones específicas.",
+        "source_title": "Prevalence and influence of cardiovascular kidney metabolic syndrome on outcomes after transcatheter aortic valve implantation.",
+        "journal": "European journal of heart failure",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/ejhf/xuag075",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La carga alostática previa al cáncer se asocia con eventos cardiovasculares mayores después del diagnóstico",
+        "what_happened": "Un estudio retrospectivo nacional del sistema de salud de Veterans Affairs evaluó a 198.199 personas con cáncer. La carga alostática prediagnóstica se calculó a partir de 12 biomarcadores cardiovasculares, metabólicos e inflamatorios. Durante cinco años, la incidencia acumulada de infarto de miocardio, insuficiencia cardíaca, ictus o muerte cardiovascular fue del 13,9%. Frente a una puntuación de cero, una puntuación de carga alostática de al menos 9 se asoció con mayor riesgo de eventos cardiovasculares mayores, con hazard ratio ajustado de 2,43.",
+        "why_relevant": "El estudio aporta una señal pronóstica intensa en una cohorte muy grande y con desenlaces cardiovasculares clínicos, incluidos muerte cardiovascular e insuficiencia cardíaca. Puede ayudar a reconocer vulnerabilidad cardiovascular antes de iniciar o durante la atención oncológica. Su carácter observacional, la composición mayoritariamente masculina de la cohorte y la ausencia de evaluación de una intervención basada en esta puntuación limitan su aplicación directa.",
+        "practical_implication": "La estratificación cardiovascular en pacientes con cáncer puede beneficiarse de una valoración integrada de comorbilidad metabólica, inflamatoria y cardiovascular. Antes de adoptar la carga alostática como herramienta asistencial, se requiere validación en poblaciones más diversas y evidencia de que su uso modifica resultados.",
+        "source_title": "Allostatic Load and Major Adverse Cardiovascular Events in Patients With Cancer: A Veterans Affairs Study.",
+        "journal": "Journal of the American Heart Association",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1161/JAHA.126.050751",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-11-27"
+      },
+      {
+        "title": "La calcificación auricular izquierda tras ablación de fibrilación auricular se asocia con hospitalización posterior por insuficiencia cardíaca",
+        "what_happened": "En una cohorte de 231 pacientes sometidos a ablación por radiofrecuencia de fibrilación auricular y a tomografía computarizada de seguimiento, la calcificación auricular izquierda apareció en el 30,7% tras una mediana de 6,7 años. Un diámetro auricular izquierdo mayor de 50 mm, la ablación extrapulmonar y las ablaciones repetidas fueron predictores independientes. Mediante análisis dependiente del tiempo, la calcificación se asoció independientemente con mayor riesgo posterior de hospitalización por insuficiencia cardíaca, tras ajustar por recurrencia arrítmica, edad, fracción de eyección y dilatación auricular grave.",
+        "why_relevant": "El estudio aborda una posible secuela estructural tardía de la ablación y emplea métodos destinados a evitar sesgo de tiempo inmortal. Vincula un hallazgo de imagen con un desenlace clínicamente relevante, la hospitalización por insuficiencia cardíaca. La cohorte es pequeña, observacional y seleccionada por disponibilidad de tomografía, por lo que la calcificación debe interpretarse como marcador de enfermedad auricular avanzada y no como causa demostrada de insuficiencia cardíaca.",
+        "practical_implication": "En pacientes con aurícula izquierda muy dilatada, ablación extensa o procedimientos repetidos, el seguimiento debe mantener atención a la evolución clínica de insuficiencia cardíaca. La detección de calcificación auricular no establece por sí sola una indicación de tratamiento específico.",
+        "source_title": "Left Atrial Calcification After Atrial Fibrillation Ablation is Associated With Subsequent Heart Failure Hospitalization.",
+        "journal": "Journal of arrhythmia",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/joa3.70534",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "El inicio de estatinas se asocia con menor riesgo de fragilidad o muerte en veteranos mayores",
+        "what_happened": "En una cohorte de 987.301 veteranos estadounidenses de 67 años o más, inicialmente sin estatinas y sin fragilidad basal, 290.729 iniciaron estatinas. Tras ponderación por puntuación de propensión, el inicio de estatinas se asoció con menor riesgo del desenlace compuesto de fragilidad incidente o muerte frente a no iniciarlas, con hazard ratio de 0,76 e intervalo de confianza del 95% de 0,75 a 0,76. La asociación fue similar en participantes con prefragilidad basal.",
+        "why_relevant": "El tamaño de la cohorte y la relevancia funcional del desenlace amplían la discusión sobre el beneficio potencial de las estatinas en adultos mayores, más allá de los eventos ateroscleróticos. Sin embargo, se trata de una asociación observacional pese al ajuste por propensión; la población fue predominantemente masculina y no demuestra que las estatinas prevengan causalmente la fragilidad.",
+        "practical_implication": "La preocupación por fragilidad futura, por sí sola, no debería utilizarse para retirar una estatina con indicación cardiovascular. La decisión de inicio o continuación debe seguir basándose en el riesgo cardiovascular, esperanza de vida, tolerancia, objetivos del paciente y potencial de interacciones.",
+        "source_title": "Statins and survival free of incident frailty among older US veterans.",
+        "journal": "European heart journal",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/eurheartj/ehag451",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "Los trastornos hipertensivos del embarazo se asocian con calcificación valvular aórtica en la mediana edad",
+        "what_happened": "En un estudio transversal poblacional sueco de 12.402 mujeres de 50 a 64 años, 766 habían tenido trastornos hipertensivos del embarazo. La calcificación de la válvula aórtica fue más frecuente en mujeres con este antecedente que en aquellas con embarazos normotensivos, 8,2% frente a 4,9%, con odds ratio ajustada de 1,42. No se observó una asociación estadísticamente significativa con dilatación aórtica torácica mayor de 4 cm.",
+        "why_relevant": "Aporta un posible vínculo entre una complicación obstétrica frecuente y enfermedad valvular aórtica subclínica posterior, complementando la evidencia de riesgo vascular a largo plazo tras trastornos hipertensivos del embarazo. La asociación es de magnitud modesta y limítrofe en precisión; además, el diseño transversal no permite establecer temporalidad causal ni indica que deba realizarse cribado ecocardiográfico sistemático.",
+        "practical_implication": "El antecedente de trastornos hipertensivos del embarazo puede reforzar la atención clínica a factores de riesgo cardiovascular y a la aparición de soplos o síntomas valvulares. Los datos no respaldan, por sí solos, el cribado universal de calcificación valvular o dilatación aórtica en esta población.",
+        "source_title": "Hypertensive Disorders of Pregnancy as Risk Factors for Aortic Valve Calcification and Thoracic Aortic Dilatation in Middle Age: A Swedish Cohort Study.",
+        "journal": "BJOG : an international journal of obstetrics and gynaecology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1111/1471-0528.70393",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-11-30"
+      },
+      {
+        "title": "La depresión se asocia con mayor incidencia de estenosis aórtica, especialmente en mujeres",
+        "what_happened": "Una cohorte prospectiva de UK Biobank analizó a 238.765 participantes sin estenosis aórtica ni condiciones predisponentes al inicio. Durante una mediana de 13,6 años, 1.848 participantes desarrollaron estenosis aórtica. La depresión se asoció con mayor riesgo de estenosis aórtica incidente, con hazard ratio de 1,37, y la asociación fue más intensa en mujeres. Los marcadores de inflamación sistémica evaluados explicaron parcialmente la asociación.",
+        "why_relevant": "El seguimiento prolongado, el gran tamaño muestral y el desenlace clínico de estenosis aórtica incidente ofrecen una observación novedosa sobre una posible dimensión psicosocial e inflamatoria de la enfermedad valvular degenerativa. La depresión puede coexistir con factores conductuales, metabólicos y asistenciales no completamente capturados; por tanto, el estudio demuestra asociación y no causalidad, y la mediación inflamatoria no identifica un mecanismo terapéutico probado.",
+        "practical_implication": "La depresión merece reconocimiento y tratamiento por sus propios efectos sobre salud y calidad de vida en pacientes cardiovasculares. Esta evidencia no justifica realizar cribado valvular específico por depresión ni asumir que su tratamiento prevenga la estenosis aórtica.",
+        "source_title": "Association between depression and the risk of aortic stenosis: A prospective UK biobank cohort study.",
+        "journal": "International journal of cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.ijcard.2026.135106",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-11-28"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-02",
     "generated_at": "2026-12-02T07:19:48.073917+00:00",
     "items": [
