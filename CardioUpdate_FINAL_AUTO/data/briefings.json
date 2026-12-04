@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T08:53:34.903321+00:00",
+    "items": [
+      {
+        "title": "La insuficiencia cardíaca en adultos con cardiopatía congénita se asocia con mortalidad elevada y menor mortalidad en centros especializados",
+        "what_happened": "Un estudio nacional francés identificó 2.637 adultos con cardiopatía congénita y una primera hospitalización observada por insuficiencia cardíaca entre 2016 y 2022. Estos pacientes fueron más jóvenes que aquellos con insuficiencia cardíaca sin cardiopatía congénita, pero presentaron una mortalidad intrahospitalaria del 25,8%. Tras el ajuste, la atención en centros con servicio dedicado a cardiopatías congénitas del adulto se asoció con menor mortalidad (odds ratio ajustada 0,69; IC 95% 0,55-0,86).",
+        "why_relevant": "Aporta evidencia poblacional de que la insuficiencia cardíaca en cardiopatías congénitas del adulto aparece precozmente y tiene un pronóstico grave, con exceso de mortalidad tras los primeros tres meses. La asociación favorable con atención especializada puede tener implicaciones organizativas y de derivación. Sin embargo, es un estudio observacional basado en registros de hospitalización; no puede demostrar que la atención especializada sea la causa de la menor mortalidad y el resumen no permite valorar la caracterización anatómica, funcional ni farmacológica de los pacientes.",
+        "practical_implication": "Los resultados respaldan la identificación temprana de progresión hacia insuficiencia cardíaca, el seguimiento estrecho tras el alta y la derivación o co-manejo en unidades especializadas de cardiopatías congénitas del adulto.",
+        "source_title": "Heart failure incidence and prognosis in adults with congenital heart disease: a French nationwide study.",
+        "journal": "European heart journal",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1093/eurheartj/ehag870",
+        "specialty": "Cardiopatías congénitas del adulto y cardiología del deporte",
+        "publication_date": "2026-12-03"
+      },
+      {
+        "title": "Teclistamab: los eventos cardiovasculares mayores se concentraron en pacientes con enfermedad cardiovascular previa",
+        "what_happened": "En una cohorte retrospectiva multicéntrica de 279 pacientes con mieloma múltiple en recaída o refractario tratados con teclistamab, 25 pacientes presentaron eventos cardiovasculares mayores durante una mediana de seguimiento de 20 meses. La incidencia acumulada a un año fue del 8,9% y los eventos ocurrieron a una mediana de 53 días. La enfermedad cardiovascular basal se asoció con mayor riesgo de eventos, y los eventos no fatales se asociaron con peor supervivencia global.",
+        "why_relevant": "Ofrece una estimación clínica contemporánea de toxicidad cardiovascular para una terapia emergente y señala a la enfermedad cardiovascular previa y al deterioro funcional como marcadores de vulnerabilidad. La asociación entre eventos cardiovasculares y mortalidad es clínicamente importante, aunque no establece que los eventos causen el peor pronóstico. El diseño retrospectivo, la definición amplia de eventos y el predominio de exacerbaciones de enfermedad cardiovascular preexistente limitan la atribución directa al fármaco.",
+        "practical_implication": "La evaluación cardiovascular basal y la vigilancia temprana tras iniciar teclistamab pueden ser especialmente pertinentes en pacientes con cardiopatía previa o estado funcional ECOG de 2 o más.",
+        "source_title": "Major Adverse Cardiovascular Events After Teclistamab in Relapsed Refractory Multiple Myeloma: A Multicenter Retrospective Study.",
+        "journal": "JACC. Advances",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.jacadv.2026.103595",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-03"
+      },
+      {
+        "title": "La presentación tardía del STEMI se asoció con mayor mortalidad hasta un año en un registro prospectivo de India",
+        "what_happened": "El registro prospectivo NORIN-AMI incluyó 6.139 pacientes consecutivos con infarto con elevación del ST; el 68,1% llegó más de 12 horas después del inicio de síntomas. Frente a la presentación precoz, la presentación entre 12 y 72 horas se asoció con mayor mortalidad intrahospitalaria, a 30 días y a un año; para esta última, la odds ratio ajustada fue 1,75 (IC 95% 1,46-2,09).",
+        "why_relevant": "Documenta una carga muy alta de demora prehospitalaria y una penalización pronóstica consistente, incluso tras ajuste y sin mediación significativa por shock cardiogénico. El desenlace de mortalidad a un año y el carácter prospectivo aumentan su relevancia para redes de infarto. Al ser un estudio observacional de una región concreta, no puede atribuir causalidad a la demora ni asumir que las magnitudes sean directamente generalizables a otros sistemas sanitarios.",
+        "practical_implication": "Los datos priorizan intervenciones de sistema dirigidas al reconocimiento de síntomas, uso de ambulancia, reducción de derivaciones intermedias y acceso precoz a centros con capacidad de intervención coronaria.",
+        "source_title": "Clinical Characteristics and Mortality Gradients in Late-Presenting STEMI.",
+        "journal": "JACC. Asia",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.jacasi.2026.09.016",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La adherencia completa al paquete farmacológico prehospitalario se asoció con menor mortalidad en STEMI confirmado",
+        "what_happened": "En un registro estatal australiano de 8.077 pacientes con sospecha de STEMI, la adherencia completa a un paquete de tratamientos indicado según elegibilidad —aspirina, heparina, analgesia, oxígeno en hipoxemia y nitroglicerina— ocurrió en el 43,2% de los STEMI confirmados. En este subgrupo se asoció con menor mortalidad a 30 días y a largo plazo; la hazard ratio ajustada para mortalidad a largo plazo fue 0,70 (IC 95% 0,58-0,86). En los diagnósticos que simulaban STEMI, la mayor exposición terapéutica se acompañó de más sangrado.",
+        "why_relevant": "Evalúa una dimensión modificable de calidad prehospitalaria más allá de los tiempos asistenciales y relaciona su cumplimiento con mortalidad. También muestra el coste potencial de tratar de forma completa a pacientes cuya sospecha inicial no se confirma. Al ser una cohorte retrospectiva, la asociación puede reflejar diferencias no medidas en gravedad, valoración clínica o calidad global del sistema, por lo que no demuestra el efecto causal del paquete.",
+        "practical_implication": "La adherencia a tratamientos prehospitalarios basados en indicación podría incorporarse como indicador de calidad, interpretada junto con la incertidumbre diagnóstica y la vigilancia del riesgo hemorrágico.",
+        "source_title": "Prehospital Pharmacologic Bundle Adherence and Outcomes in Suspected ST-Segment Elevation Myocardial Infarction.",
+        "journal": "JAMA network open",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2026.46692",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "Los anticoagulantes orales directos y la warfarina no mostraron diferencias detectables en una cohorte multicéntrica de trombo ventricular izquierdo",
+        "what_happened": "Una cohorte retrospectiva de 529 adultos con trombo ventricular izquierdo recién diagnosticado comparó 121 pacientes tratados con anticoagulantes orales directos, principalmente apixabán, frente a 408 tratados con warfarina. Al año no se detectaron diferencias estadísticamente significativas en resolución del trombo, mortalidad total, ictus o ataque isquémico transitorio, sangrado total ni sangrado mayor.",
+        "why_relevant": "Aborda una decisión terapéutica frecuente en una población en la que la evidencia comparativa sigue siendo limitada. Los desenlaces incluidos son relevantes para pacientes y la muestra es multicéntrica. No obstante, la asignación no fue aleatoria, existió un claro desequilibrio numérico entre grupos y el resumen no aporta estimaciones ajustadas de los efectos comparativos; por ello, la ausencia de diferencias detectadas no demuestra equivalencia ni intercambiabilidad definitiva.",
+        "practical_implication": "Los anticoagulantes orales directos pueden considerarse una alternativa razonable a la warfarina en pacientes seleccionados con trombo ventricular izquierdo, individualizando la decisión según etiología, riesgo embólico, sangrado, función renal, interacciones y posibilidad de seguimiento.",
+        "source_title": "Warfarin Versus Direct Oral Anticoagulants for Left Ventricular Thrombus: Clinical Outcomes From a Contemporary Multicenter Cohort.",
+        "journal": "Clinical cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/clc.70551",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La acreditación de centros de dolor torácico se asoció con menor mortalidad intrahospitalaria por embolia pulmonar aguda",
+        "what_happened": "Un análisis retrospectivo de 43.428 pacientes con embolia pulmonar aguda atendidos en 2.498 hospitales chinos comparó resultados antes y después de la acreditación como centro de dolor torácico. La mortalidad intrahospitalaria fue menor tras la acreditación, del 2,0% frente al 2,7%, junto con mejoras en procesos asistenciales, utilización diagnóstica y demoras del sistema.",
+        "why_relevant": "El tamaño de la cohorte y el desenlace de mortalidad sugieren que las vías organizadas para emergencias cardiovasculares podrían extender beneficios a la embolia pulmonar aguda. Sin embargo, la comparación pre-posacreditación es observacional y puede estar afectada por cambios temporales, selección de hospitales, diferencias de gravedad y otras mejoras concomitantes. El resumen no proporciona las estimaciones ajustadas completas para cuantificar con precisión el efecto independiente de la acreditación.",
+        "practical_implication": "La implementación de circuitos estructurados de diagnóstico, estratificación y tratamiento de la embolia pulmonar puede ser una estrategia de mejora asistencial, aunque requiere evaluación local y confirmación mediante estudios que reduzcan los sesgos temporales.",
+        "source_title": "Effectiveness of chest pain center accreditation on the in-hospital outcome of acute pulmonary embolism in China: findings from the Chinese cardiovascular association database.",
+        "journal": "Biomarker research",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1186/s40364-026-01052-5",
+        "specialty": "Circulación pulmonar y pericardio",
+        "publication_date": "2026-11-30"
+      },
+      {
+        "title": "La discontinuidad asistencial potencial atenuó la asociación favorable entre volumen hospitalario y resultados en cirugía cardíaca urgente",
+        "what_happened": "Un análisis estadounidense de 698.936 adultos sometidos a cirugía cardíaca no electiva encontró que los pacientes residentes fuera del estado del hospital tuvieron mayor mortalidad intrahospitalaria, con odds ratio ajustada de 1,13, además de más complicaciones cardiovasculares y lesión renal aguda. El aumento de volumen quirúrgico anual se asoció con menos eventos adversos mayores entre residentes, pero no entre no residentes.",
+        "why_relevant": "Sugiere que los beneficios asociados al alto volumen quirúrgico pueden depender de la continuidad de la atención y de la integración del paciente en una red asistencial. La enorme muestra y los desenlaces clínicos fortalecen la señal. Aun así, la residencia fuera del estado es solo un marcador indirecto de discontinuidad asistencial, y los datos administrativos no permiten evaluar complejidad anatómica, derivación, acceso posoperatorio ni otros determinantes sociales que puedan explicar parte de la asociación.",
+        "practical_implication": "La planificación de cirugía cardíaca urgente en centros alejados puede requerir reforzar la transferencia de información, la coordinación con el equipo habitual y el seguimiento tras el alta, particularmente en pacientes desplazados.",
+        "source_title": "Influence of state residency status on volume-outcome relationship in non-elective adult cardiac surgery.",
+        "journal": "PloS one",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pone.0363740",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-03"
+      },
+      {
+        "title": "Los modelos de aprendizaje automático para STEMI tratado con angioplastia mostraron buena discriminación, pero escasa validación externa",
+        "what_happened": "Una revisión sistemática y metanálisis de 30 estudios evaluó modelos de aprendizaje automático para predecir mortalidad y desenlaces angiográficos tras intervención coronaria percutánea primaria por STEMI. Para mortalidad intrahospitalaria o a 30 días, el área bajo la curva agrupada fue 0,877; los modelos superaron modestamente a GRACE y TIMI, pero no a CADILLAC. Solo cinco estudios comunicaron validación externa.",
+        "why_relevant": "Es la síntesis más directamente aplicable de IA para estratificación pronóstica en STEMI y cuantifica tanto su discriminación como la ganancia frente a escalas clínicas establecidas. Sin embargo, la heterogeneidad fue considerable para el desenlace principal, la validación externa fue infrecuente y no se evaluó si usar estos modelos mejora decisiones o resultados de pacientes. Por tanto, no justifica todavía una adopción autónoma en la práctica.",
+        "practical_implication": "Los modelos de IA pueden considerarse herramientas de investigación o apoyo exploratorio para estratificación de riesgo, pero requieren validación prospectiva externa, evaluación de calibración e impacto clínico antes de incorporarse a protocolos asistenciales.",
+        "source_title": "Machine Learning for Predicting Mortality and Angiographic Outcomes in STEMI Patients Undergoing Primary PCI: A Systematic Review and Meta-Analysis.",
+        "journal": "Clinical cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/clc.70552",
+        "specialty": "Inteligencia artificial en cardiología",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "El consenso AATS/STS actualiza el abordaje quirúrgico y transcatéter de la raíz aórtica pequeña",
+        "what_happened": "Un documento de consenso de la American Association for Thoracic Surgery y la Society of Thoracic Surgeons formuló 13 declaraciones sobre el manejo de la raíz y el anillo aórtico pequeños. El documento aborda definición y diagnóstico de desproporción prótesis-paciente, imagen, elección protésica, técnicas de ampliación o reemplazo de raíz, procedimientos transcatéter y reintervenciones.",
+        "why_relevant": "La desproporción prótesis-paciente puede afectar la hemodinámica protésica, la regresión de masa ventricular y los resultados a largo plazo, por lo que un marco de decisión para este escenario tiene repercusión clínica potencial. No obstante, se trata de consenso de expertos elaborado mediante revisión de la literatura y método Delphi, no de evidencia comparativa nueva. El resumen no detalla las recomendaciones individuales, su fuerza ni la calidad de la evidencia subyacente.",
+        "practical_implication": "La valoración preoperatoria de anillo y raíz aórticos pequeños puede integrar de forma explícita el riesgo de desproporción prótesis-paciente, la estrategia de ampliación de raíz, el tipo de prótesis y la factibilidad de alternativas transcatéter o de reintervención.",
+        "source_title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
+        "journal": "The Annals of thoracic surgery",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.athoracsur.2026.11.001",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-03"
+      },
+      {
+        "title": "La rehabilitación cardíaca amplía sus indicaciones, incluidas fibrilación auricular tras ablación y alto riesgo de cardiotoxicidad",
+        "what_happened": "La guía europea de rehabilitación cardíaca centrada en el paciente resume beneficios establecidos tras síndrome coronario agudo, cirugía de revascularización, insuficiencia cardíaca, reemplazo valvular aórtico y múltiples otras condiciones. Incorpora como nuevas indicaciones la fibrilación auricular, incluida la situación posterior a ablación con catéter, y los pacientes oncológicos con alto riesgo de cardiotoxicidad, ambas con recomendación IIa y nivel de evidencia B1.",
+        "why_relevant": "La rehabilitación cardíaca es una intervención multidisciplinaria con beneficios documentados en mortalidad cardiovascular e infarto tras síndrome coronario agudo o cirugía de bypass, y en hospitalización, capacidad funcional y calidad de vida en insuficiencia cardíaca con fracción de eyección reducida. La ampliación a fibrilación auricular y cardiooncología puede mejorar el acceso a una intervención infrautilizada. El texto proporcionado es una síntesis de guía y no permite valorar los ensayos individuales, la magnitud de beneficio ni la aplicabilidad de las nuevas indicaciones.",
+        "practical_implication": "La derivación a rehabilitación cardíaca puede contemplarse de forma sistemática tras ablación de fibrilación auricular y en pacientes oncológicos con alto riesgo de cardiotoxicidad, con objetivos funcionales individualizados y evaluación mediante resultados comunicados por los pacientes.",
+        "source_title": "[Training-based, patient-centered cardiac rehabilitation : European Society of Cardiology guidelines 2026].",
+        "journal": "Herz",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s00059-026-05405-6",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-12-02"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-03",
     "generated_at": "2026-12-03T10:43:24.600269+00:00",
     "items": [
