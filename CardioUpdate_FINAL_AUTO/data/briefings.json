@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T18:18:35.004425+00:00",
+    "items": [
+      {
+        "title": "La discontinuación de aspirina a dosis baja se asocia con más eventos cardiovasculares en cardiopatía coronaria",
+        "what_happened": "En una cohorte regional de 44.790 adultos con cardiopatía coronaria incidente tratados con aspirina a dosis baja, la discontinuación, frente a una cobertura farmacológica de al menos el 80%, se asoció con mayor riesgo de muerte cardiovascular, infarto de miocardio o ictus isquémico. La diferencia de riesgo ajustada fue de 7,8% a 3 años y de 11,7% a 8 años. La asociación con mala adherencia parcial fue menor y sus intervalos de confianza para las diferencias absolutas incluyeron la ausencia de efecto.",
+        "why_relevant": "Aporta datos de práctica clínica a largo plazo sobre un tratamiento de prevención secundaria cuyo respaldo histórico procede en parte de ensayos de duración más corta. El desenlace compuesto incluye eventos clínicamente relevantes y el análisis empleó modelos estructurales marginales. No obstante, al ser un estudio observacional basado en dispensaciones, no puede demostrar que la suspensión de aspirina cause los eventos; pueden persistir confusión, cambios clínicos que motivaron la suspensión y discrepancias entre dispensación y consumo real. La asociación pareció atenuarse con edad avanzada y con mayor duración del tratamiento.",
+        "practical_implication": "La continuidad de la aspirina en prevención secundaria debería revisarse de forma individual, documentando las razones de cualquier interrupción y equilibrando el riesgo isquémico, hemorrágico y la expectativa de beneficio, especialmente en pacientes de edad muy avanzada o con tratamientos prolongados.",
+        "source_title": "Long-Term Low-Dose Aspirin Adherence and Cardiovascular Risk in Patients With Coronary Heart Disease.",
+        "journal": "JAMA network open",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2026.46798",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "El interferón alfa se asocia con menos eventos cardiovasculares que la hidroxiurea en policitemia vera",
+        "what_happened": "Un registro multicéntrico comparó interferón alfa e hidroxiurea iniciados durante el primer año tras el diagnóstico de policitemia vera. Tras emparejamiento por puntuación de propensión, 565 pacientes por grupo tratados con interferón presentaron menos eventos cardiovasculares mayores —muerte por cualquier causa, trombosis arterial o venosa, insuficiencia cardíaca o hipertensión pulmonar incidentes— que los tratados con hidroxiurea: 20,5% frente a 30,3%; hazard ratio 0,71, intervalo de confianza del 95% 0,56-0,90.",
+        "why_relevant": "La policitemia vera confiere un riesgo trombótico y cardiovascular sustancial, y el estudio evalúa desenlaces clínicos, no únicamente respuesta hematológica o molecular. La magnitud de la asociación y el ajuste mediante emparejamiento la hacen potencialmente relevante para la elección citoreductora. Sin embargo, el diseño retrospectivo no elimina la confusión por indicación ni otros sesgos; el resumen tampoco permite valorar la duración del seguimiento, el detalle de los componentes del desenlace ni la seguridad comparativa.",
+        "practical_implication": "La selección entre interferón alfa e hidroxiurea en policitemia vera puede incorporar el perfil cardiovascular y trombótico, aunque estos resultados requieren confirmación prospectiva antes de atribuir al interferón un beneficio cardiovascular causal.",
+        "source_title": "Impact of Interferon Therapy Versus Hydroxyurea on Cardiovascular Outcomes Among Patients With Polycythemia Vera.",
+        "journal": "European journal of haematology",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1111/ejh.70383",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "En diabetes, cargas bajas de calcio coronario pueden equivaler al riesgo de CAC muy elevado sin diabetes",
+        "what_happened": "En 6.772 participantes de MESA sin enfermedad cardiovascular clínica inicial, seguidos hasta 2021, el riesgo estandarizado a 10 años de enfermedad cardiovascular dura fue 11,1% en personas sin diabetes con calcio coronario de al menos 300 unidades Agatston. En las personas con diabetes, un calcio coronario de 46 unidades Agatston alcanzó un riesgo absoluto equivalente, con un intervalo de confianza amplio de 8 a 146; para cardiopatía coronaria dura, el umbral equivalente fue aproximadamente 104 unidades. Un calcio coronario de cero continuó identificando un subgrupo de riesgo comparativamente menor dentro de la diabetes.",
+        "why_relevant": "Cuantifica, en escala de riesgo absoluto y con seguimiento prolongado, cómo la diabetes modifica la interpretación clínica de la carga de calcio coronario. Puede refinar la estratificación en prevención primaria cuando se utiliza CAC. El estudio es observacional y deriva umbrales mediante modelización; por ello no demuestra que emplear estos puntos de corte para intensificar tratamiento mejore resultados. La imprecisión del umbral de 46 unidades también limita su aplicación rígida.",
+        "practical_implication": "Cuando se solicite CAC en una persona con diabetes, una puntuación moderada no debería interpretarse como riesgo bajo con los mismos criterios usados en población sin diabetes. La puntuación debe integrarse con el riesgo global y las indicaciones terapéuticas ya establecidas, sin sustituirlas.",
+        "source_title": "Coronary Calcium Risk Equivalence in Diabetes: The MESA Study.",
+        "journal": "JACC. Cardiovascular imaging",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.jcmg.2026.10.017",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-03"
+      },
+      {
+        "title": "La adherencia completa a un paquete farmacológico prehospitalario se asocia con menor mortalidad en STEMI confirmado",
+        "what_happened": "En un registro estatal australiano de 8.077 pacientes con sospecha de infarto con elevación del ST atendidos por paramédicos, la adherencia completa a un paquete condicionado por elegibilidad —aspirina, heparina, analgesia, oxígeno para hipoxemia y nitroglicerina— ocurrió en 43,2% de los STEMI confirmados. En este grupo se asoció con menor mortalidad a 30 días, odds ratio ajustada 0,71, y menor mortalidad a largo plazo, hazard ratio ajustada 0,70. El 35,6% de los casos inicialmente sospechosos resultó ser un diagnóstico simulador de STEMI, y el resumen informa más sangrado cuando el diagnóstico final no era STEMI.",
+        "why_relevant": "Evalúa resultados de pacientes y no solo tiempos asistenciales, y propone una métrica potencial de calidad para la atención prehospitalaria. La señal de beneficio debe interpretarse junto con el daño hemorrágico en diagnósticos alternativos, un aspecto especialmente pertinente dada la incertidumbre diagnóstica inicial. Como cohorte retrospectiva, la asociación puede reflejar diferencias en gravedad, elegibilidad o calidad global de la atención no completamente captadas por el ajuste.",
+        "practical_implication": "Los sistemas de emergencias pueden auditar la administración de tratamientos prehospitalarios según indicación individual, pero la mejora de adherencia debe acompañarse de protocolos diagnósticos y de seguridad que reduzcan el tratamiento innecesario de simuladores de STEMI.",
+        "source_title": "Prehospital Pharmacologic Bundle Adherence and Outcomes in Suspected ST-Segment Elevation Myocardial Infarction.",
+        "journal": "JAMA network open",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2026.46692",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La preservación de la raíz aórtica muestra durabilidad a medio plazo en disección aórtica tipo A con insuficiencia aórtica",
+        "what_happened": "Una serie de 1.333 pacientes operados por disección aórtica aguda tipo A con preservación de raíz comparó a quienes tenían insuficiencia aórtica moderada o grave preoperatoria con quienes tenían insuficiencia menor. La mortalidad global a 30 días fue 11,3%; aunque fue mayor sin ajustar en el grupo con insuficiencia aórtica significativa, esta no se asoció con mortalidad precoz tras el ajuste multivariable. La supervivencia a 10 años fue comparable entre grupos, mientras que la libertad de insuficiencia aórtica recurrente a 10 años fue de 88% frente a 97,1%. La insuficiencia aórtica leve residual intraoperatoria se asoció con recurrencia.",
+        "why_relevant": "Es una cohorte quirúrgica grande con seguimiento prolongado en una decisión anatómica compleja y con desenlaces clínicos y de durabilidad. Sugiere que la insuficiencia aórtica preoperatoria por sí sola no obliga necesariamente al reemplazo de raíz en pacientes seleccionados. La selección de la preservación excluía, entre otros factores, raíz muy dañada, senos dilatados o trastorno del tejido conectivo; por tanto, los resultados no son extrapolables a todos los pacientes con disección tipo A y no permiten comparación causal con reemplazo de raíz.",
+        "practical_implication": "La preservación de raíz puede considerarse una estrategia selectiva durante la reparación de disección tipo A, con especial atención a la competencia valvular residual y seguimiento ecocardiográfico más estrecho cuando persiste insuficiencia aórtica leve.",
+        "source_title": "Five-Year Durability of Aortic Root Preservation in Type A Aortic Dissection: A Single-Centre Experience in 1333 Patients.",
+        "journal": "Interdisciplinary cardiovascular and thoracic surgery",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/icvts/ivag249",
+        "specialty": "Aorta y enfermedad vascular periférica",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La fibrilación auricular posoperatoria tras bypass coronario identifica mayor riesgo de ictus y mortalidad a largo plazo",
+        "what_happened": "En una cohorte retrospectiva de 5.170 adultos sometidos a revascularización coronaria aislada, el 13% presentó fibrilación auricular posoperatoria de nueva aparición. Tras ponderación por probabilidad inversa basada en puntuación de propensión, se asoció con más ictus perioperatorio, odds ratio 2,59, ventilación mecánica prolongada y una estancia 2,4 días más larga. Durante una mediana de seguimiento de 12,8 años, también se asoció con mayor mortalidad por cualquier causa, hazard ratio 1,31.",
+        "why_relevant": "La fibrilación auricular posoperatoria suele considerarse transitoria, pero estos datos vinculan su aparición con complicaciones inmediatas y pronóstico a largo plazo. El tamaño muestral, el seguimiento y los desenlaces clínicos refuerzan la relevancia. No obstante, el diseño retrospectivo impide distinguir si la arritmia contribuye directamente al pronóstico o si actúa principalmente como marcador de mayor fragilidad, carga comórbida o complejidad quirúrgica.",
+        "practical_implication": "La aparición de fibrilación auricular tras bypass coronario justifica una evaluación estructurada del riesgo de ictus, recurrencia arrítmica y factores modificables, además de una planificación explícita del seguimiento tras el alta; el estudio no establece por sí mismo una estrategia concreta de anticoagulación.",
+        "source_title": "Postoperative Atrial Fibrillation and Long-Term Outcomes After Isolated Coronary Artery Bypass Grafting.",
+        "journal": "Interdisciplinary cardiovascular and thoracic surgery",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/icvts/ivag258",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "En mayores con cirugía mitral, la reparación no mostró superioridad de supervivencia frente al reemplazo bioprotésico",
+        "what_happened": "Un estudio retrospectivo comparó reparación mitral y reemplazo con bioprótesis en 559 pacientes de más de 65 años. Tras emparejamiento por 24 variables basales, se analizaron 154 pares. No se observó una diferencia estadísticamente significativa en supervivencia a medio y largo plazo entre reparación y reemplazo bioprotésico, hazard ratio 0,67; intervalo de confianza del 95% 0,40-1,12. Tampoco se comunicaron diferencias significativas en mortalidad precoz, reoperación u otros desenlaces secundarios, mientras que el uso de balón de contrapulsación intraaórtico fue mayor tras reemplazo.",
+        "why_relevant": "Aborda una decisión frecuente en cirugía mitral de pacientes mayores y cuestiona asumir que la reparación es siempre superior en este grupo. La comparación ajustada y los desenlaces de supervivencia son clínicamente pertinentes. Sin embargo, el intervalo de confianza es compatible tanto con beneficio relevante de reparación como con ausencia de beneficio, y el emparejamiento no corrige características anatómicas, experiencia quirúrgica u otros factores no medidos que pudieron determinar la técnica elegida.",
+        "practical_implication": "En pacientes mayores, la elección entre reparación y reemplazo bioprotésico debería individualizarse según anatomía reparable, comorbilidad, riesgo operatorio y preferencias, sin basarse solo en la edad ni en una presunción de superioridad de la reparación.",
+        "source_title": "Outcomes of Mitral Valve Replacement with Bioprosthetic Valve Versus Repair in the Elderly.",
+        "journal": "Clinical cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/clc.70549",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La resonancia cardíaca preimplante identifica marcadores asociados con respuesta a resincronización",
+        "what_happened": "Un metaanálisis de 13 estudios de cohortes, con 543 respondedores y 347 no respondedores a terapia de resincronización cardíaca, encontró que los respondedores presentaban, en promedio, 12,86% menos carga de cicatriz miocárdica. La presencia de realce tardío de gadolinio fue menos frecuente entre respondedores, sin heterogeneidad informada para ese análisis. Los volúmenes ventriculares izquierdos y la fracción de eyección basales fueron similares entre grupos.",
+        "why_relevant": "La falta de respuesta a resincronización sigue siendo un problema clínico relevante, y la carga de cicatriz y el realce tardío son marcadores potencialmente accionables para mejorar la selección o planificación del implante. La síntesis se basa exclusivamente en cohortes y el resumen no especifica definiciones homogéneas de respuesta ni demuestra que excluir o redirigir pacientes según resonancia mejore mortalidad, hospitalización o calidad de vida. Por ello, se trata de una asociación pronóstica, no de una estrategia validada de selección.",
+        "practical_implication": "La resonancia cardíaca preimplante puede aportar información complementaria sobre cicatriz en candidatos a resincronización, especialmente cuando existe incertidumbre sobre el beneficio esperado, pero no debería utilizarse como criterio aislado para negar una indicación establecida.",
+        "source_title": "Role of Cardiac Magnetic Resonance in Predicting Response to Cardiac Resynchronization Therapy: A Systematic Review and Meta-Analysis.",
+        "journal": "Clinical cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/clc.70521",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "Los pacientes con cáncer siguen estando insuficientemente representados en ensayos cardiovasculares",
+        "what_happened": "Una revisión sistemática y metaanálisis de 863 ensayos cardiovasculares aleatorizados, con 3.435.447 participantes, evaluó criterios de elegibilidad y notificación del cáncer. El 11,9% excluyó explícitamente a todos los pacientes con cáncer; el 50,2% no comunicó prevalencia de cáncer y utilizó restricciones inespecíficas de esperanza de vida o comorbilidad que podían afectar su inclusión. Solo el 5,2% informó alguna prevalencia de cáncer. La exclusión explícita fue más frecuente en ensayos de hipertensión y diabetes, y aumentó con los años de publicación.",
+        "why_relevant": "La coexistencia de cáncer y enfermedad cardiovascular es cada vez más frecuente; la exclusión o escasa caracterización de estos pacientes limita directamente la aplicabilidad de muchos ensayos que sustentan decisiones cardiológicas. La revisión es amplia y analiza prácticas de investigación, pero no compara tratamientos ni establece qué estrategias cardiovasculares son seguras o eficaces en cada tipo, estadio o tratamiento oncológico.",
+        "practical_implication": "Al aplicar evidencia de ensayos cardiovasculares a una persona con cáncer activo o antecedente oncológico relevante, se debería comprobar la elegibilidad original y reconocer explícitamente la incertidumbre de generalización. Los futuros ensayos deberían comunicar sistemáticamente la prevalencia y los criterios relacionados con cáncer.",
+        "source_title": "Representativeness of Patients With Cancer in Cardiovascular Trials: A Systematic Review and Meta-Analysis.",
+        "journal": "European journal of clinical investigation",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1111/eci.70286",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026"
+      },
+      {
+        "title": "El acompañamiento entre pares mejora el autocuidado durante la transición a cardiología congénita del adulto",
+        "what_happened": "Un ensayo piloto unicéntrico aleatorizó a 31 jóvenes de 18 a 26 años con cardiopatía congénita a seis meses de acompañamiento telefónico y por mensajes por pares, más educación, o a educación sola. La puntuación mediana de autocuidado Partners in Health aumentó de 76,0 a 86,5 en el grupo de intervención, sin cambio significativo en el control. La transferencia a atención de cardiopatías congénitas del adulto ocurrió en 44% frente a 20%, y la pérdida de seguimiento fue 6% frente a 27%, pero estas diferencias no alcanzaron significación estadística.",
+        "why_relevant": "La pérdida de seguimiento durante la transición a atención de adultos es una causa potencialmente modificable de malos resultados en cardiopatías congénitas. El diseño aleatorizado y la intervención factible aportan una señal útil para modelos asistenciales. La muestra fue muy pequeña, de un único centro, y los desenlaces de transferencia no fueron estadísticamente concluyentes; además, no se evaluaron eventos clínicos, hospitalizaciones ni resultados a largo plazo.",
+        "practical_implication": "Los programas de transición pueden incorporar o evaluar apoyo estructurado entre pares como complemento de la educación, particularmente para reforzar el autocuidado. Su adopción generalizada requiere estudios multicéntricos con suficientes participantes y desenlaces asistenciales y clínicos confirmatorios.",
+        "source_title": "Peer Coaching Adaptive Self-Management Interventions for Young Adults with Congenital Heart Disease (CHASM in ACHD) - A Pilot Randomized Controlled Trial.",
+        "journal": "Pediatric cardiology",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1007/s00246-026-04588-3",
+        "specialty": "Cardiopatías congénitas del adulto y cardiología del deporte",
+        "publication_date": "2026-12-04"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-05",
     "generated_at": "2026-12-05T18:26:06.080569+00:00",
     "items": [
