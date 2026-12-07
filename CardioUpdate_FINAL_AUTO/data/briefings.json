@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-07",
+    "generated_at": "2026-12-07T23:16:39.837022+00:00",
+    "items": [
+      {
+        "title": "La guía nacional italiana respalda la dieta mediterránea para la prevención cardiovascular",
+        "what_happened": "Un grupo multidisciplinario de sociedades científicas italianas y del Instituto Nacional de Salud elaboró 84 recomendaciones mediante revisión sistemática y metodología NUTRIGRADE. El resumen comunica evidencia de alta calidad para reducción de infarto de miocardio, ictus, fibrilación auricular y enfermedad arterial periférica, además de menor morbimortalidad cardiovascular, especialmente en personas de alto riesgo.",
+        "why_relevant": "Ofrece una síntesis orientada a la práctica de una intervención aplicable a gran escala y vinculada a desenlaces clínicos relevantes, no solo a biomarcadores. El resumen no detalla la fuerza de cada recomendación cardiovascular, los tamaños de efecto ni los criterios específicos para cada población; por ello, no permite jerarquizar recomendaciones dietéticas concretas ni sustituye la evaluación individual del riesgo.",
+        "practical_implication": "El clínico puede reforzar la prescripción estructurada de un patrón mediterráneo como parte de la prevención cardiovascular, particularmente en pacientes de alto riesgo, integrándolo con tratamiento farmacológico y control de factores de riesgo.",
+        "source_title": "2025 National Guidelines on the Mediterranean Diet: Executive Summary of a Joint Report by Italian Scientific Societies and the National Institute of Health Task Force on Clinical Practice Guidelines.",
+        "journal": "Nutrition reviews",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/nutrit/nuaf263",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La cardioprotección durante antraciclinas muestra beneficio agregado, con cautela para las comparaciones entre fármacos",
+        "what_happened": "Un metaanálisis pareado y en red de 35 estudios, incluidos 31 ensayos aleatorizados, evaluó inhibidores de la enzima convertidora de angiotensina, antagonistas del receptor de angiotensina, betabloqueantes, antagonistas mineralocorticoides, estatinas, inhibidores de SGLT2 y metformina en pacientes expuestos a antraciclinas. La terapia cardioprotectora se asoció globalmente con mejor preservación de la fracción de eyección ventricular izquierda y menor disfunción cardíaca relacionada con el tratamiento, insuficiencia cardíaca y mortalidad; no redujo significativamente las hospitalizaciones por insuficiencia cardíaca.",
+        "why_relevant": "Aborda una decisión frecuente en cardiooncología y reúne evidencia predominantemente aleatorizada. Sin embargo, el desenlace principal fue la fracción de eyección, un sustituto, y las jerarquías de la red deben interpretarse con prudencia. La aparente menor mortalidad con inhibidores de SGLT2 procede de estudios retrospectivos, sin ensayos específicos de antraciclinas, por lo que no demuestra superioridad causal de esta estrategia.",
+        "practical_implication": "La selección de cardioprotección debe individualizarse según el riesgo basal y el perfil clínico. El estudio respalda considerar especialmente IECA, betabloqueantes y estatinas en contextos apropiados, pero no justifica adoptar inhibidores de SGLT2 específicamente para prevención de cardiotoxicidad por antraciclinas sin más evidencia aleatorizada.",
+        "source_title": "Efficacy of Cardioprotective Drugs in Patients With Cancer Receiving Anthracyclines: A Pairwise Meta-Analysis and Network Meta-Analysis.",
+        "journal": "Journal of cardiovascular pharmacology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1097/fjc.0000000000001878",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La diabetes incrementa el riesgo de infarto a 15 años tanto con como sin enfermedad coronaria angiográfica",
+        "what_happened": "Una cohorte danesa de 167.774 pacientes sometidos a coronariografía evaluó el riesgo de infarto de miocardio durante hasta 15 años según diabetes y presencia de enfermedad coronaria. El riesgo absoluto a 15 años fue del 4,1% sin diabetes ni enfermedad coronaria, 5,8% con diabetes sin enfermedad coronaria, 14,5% con enfermedad coronaria sin diabetes y 19,4% cuando coexistían ambas. Tras ajuste, la diabetes se asoció con mayor riesgo de infarto tanto sin enfermedad coronaria como con ella.",
+        "why_relevant": "Aporta estimaciones de riesgo absoluto a largo plazo y un desenlace clínico relevante en una cohorte muy amplia. Muestra que la contribución absoluta de la diabetes es mayor cuando coexiste enfermedad coronaria. Al ser observacional y estar limitada a pacientes seleccionados para coronariografía, no demuestra que una intervención concreta modifique ese exceso de riesgo ni permite extrapolación directa a toda la población con diabetes.",
+        "practical_implication": "La presencia de diabetes debe reforzar la prevención intensiva incluso cuando no se identifique enfermedad coronaria obstructiva, y la coexistencia de diabetes y enfermedad coronaria identifica un grupo con riesgo absoluto particularmente alto que requiere control integral de factores de riesgo.",
+        "source_title": "Diabetes and Long-Term Myocardial Infarction Risk Across the Spectrum of Coronary Artery Disease: Fifteen-Year Follow-Up in the Western Denmark Heart Registry.",
+        "journal": "Diabetes, obesity & metabolism",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1111/dom.71656",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-06"
+      },
+      {
+        "title": "La fragilidad identifica peor pronóstico a uno y cinco años en el shock cardiogénico por infarto",
+        "what_happened": "Un estudio de la red TriNetX incluyó 7.209 adultos con infarto agudo de miocardio complicado con shock cardiogénico y clasificó la fragilidad con el índice modificado de cinco factores. Tras emparejamiento por propensión, se obtuvieron 457 pares. La fragilidad se asoció a mayor riesgo a un año de eventos cardiovasculares y cerebrovasculares mayores y de mortalidad total, con persistencia de las asociaciones a cinco años.",
+        "why_relevant": "La fragilidad se relacionó con desenlaces clínicos mayores en una población de muy alto riesgo, por lo que puede contribuir a la evaluación pronóstica y a conversaciones terapéuticas individualizadas. No obstante, la medición se basó en un índice derivado de datos de red y el diseño observacional, aun con emparejamiento, no elimina la confusión residual ni demuestra que modificar la fragilidad cambie el pronóstico.",
+        "practical_implication": "La valoración de fragilidad puede incorporarse tempranamente a la estratificación del shock cardiogénico asociado a infarto, junto con la gravedad hemodinámica, comorbilidad, objetivos del paciente y decisiones multidisciplinarias sobre soporte circulatorio y planificación de cuidados.",
+        "source_title": "Impact of Frailty on Long-Term Outcomes of Cardiogenic Shock Secondary to Acute Myocardial Infarction.",
+        "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/ccd.71051",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-04"
+      },
+      {
+        "title": "La residencia fuera del estado se asocia con mayor mortalidad tras cirugía cardíaca no electiva y atenúa el efecto de volumen",
+        "what_happened": "Un análisis de la Nationwide Readmissions Database estadounidense incluyó aproximadamente 698.936 adultos sometidos a cirugía cardíaca no electiva entre 2016 y 2022. Los pacientes no residentes en el estado del hospital tuvieron mayores probabilidades ajustadas de mortalidad intrahospitalaria, complicaciones cardiovasculares y lesión renal aguda. El aumento de volumen hospitalario se asoció con menos eventos adversos mayores entre residentes, pero no entre no residentes.",
+        "why_relevant": "El tamaño muestral y los desenlaces perioperatorios relevantes hacen visible una posible vulnerabilidad asociada a discontinuidad asistencial en cirugía urgente. Sin embargo, residencia fuera del estado es un marcador indirecto de múltiples factores sociales, clínicos y de derivación; el diseño administrativo observacional no permite atribuir causalidad a la distancia ni a la continuidad de cuidados.",
+        "practical_implication": "Los equipos quirúrgicos y de transición asistencial deberían identificar a pacientes derivados desde fuera de su red habitual y reforzar la coordinación preoperatoria, el intercambio de información y el seguimiento tras el alta. El hallazgo no debe usarse como criterio aislado para restringir derivaciones a centros especializados.",
+        "source_title": "Influence of state residency status on volume-outcome relationship in non-elective adult cardiac surgery.",
+        "journal": "PloS one",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pone.0363740",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-03"
+      },
+      {
+        "title": "Un modelo clínico tras STEMI podría ayudar a priorizar la ecocardiografía intrahospitalaria cuando los recursos son limitados",
+        "what_happened": "En una cohorte consecutiva de 1.245 pacientes con infarto con elevación del ST que recibieron ecocardiografía durante el ingreso, el 17,8% tuvo fracción de eyección ventricular izquierda inferior al 40%. El antecedente de infarto o insuficiencia cardíaca, mayor tiempo de isquemia, infarto anterior, mayor tamaño de infarto, shock o parada cardíaca y flujo TIMI 0/1 tras intervención coronaria se asociaron con disfunción sistólica. Un modelo con estas variables alcanzó un área bajo la curva de 0,7994.",
+        "why_relevant": "Plantea una herramienta pragmática para priorizar la detección de disfunción ventricular clínicamente importante tras STEMI, un grupo con mortalidad intrahospitalaria notablemente mayor. La validación descrita es solo dentro de la cohorte; el resumen no informa validación externa ni demuestra que diferir la ecocardiografía en pacientes de bajo riesgo sea seguro o mejore resultados.",
+        "practical_implication": "En entornos con capacidad ecocardiográfica limitada, las variables clínicas identificadas pueden orientar la prioridad y el momento del estudio. No respalda omitir la valoración ventricular indicada por guías o por la evolución clínica individual.",
+        "source_title": "Predictors of left ventricular systolic dysfunction following ST-segment myocardial infarction: triaging inpatient echocardiography.",
+        "journal": "Echo research and practice",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1186/s44156-026-00144-0",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La hiperglucemia de estrés se asocia con recurrencia de ictus tras AIT o ictus leve aterosclerótico",
+        "what_happened": "Un análisis post hoc del ensayo INSPIRES evaluó 4.515 pacientes chinos con ictus isquémico leve o AIT de alto riesgo atribuido a aterosclerosis. El cuartil superior de brecha glucémica y de la razón glucosa de ingreso/HbA1c se asoció con mayor riesgo de ictus recurrente a 90 días, con razones de riesgo ajustadas de 1,50 y 1,54, respectivamente.",
+        "why_relevant": "El desenlace es clínicamente importante y la cohorte procede de un ensayo multicéntrico, doble ciego y aleatorizado. Sin embargo, esta comparación de biomarcadores fue post hoc y observacional dentro del ensayo; muestra asociación pronóstica, no causalidad, y no demuestra que corregir de forma específica la hiperglucemia de estrés reduzca recurrencias.",
+        "practical_implication": "La glucemia de ingreso interpretada junto con HbA1c puede contribuir a reconocer pacientes con mayor riesgo vascular precoz tras un evento cerebrovascular aterosclerótico. No debe utilizarse por sí sola para modificar objetivos glucémicos o tratamientos sin evidencia intervencionista específica.",
+        "source_title": "Stress Hyperglycemia Predicts Recurrent Stroke in Patients With Acute Mild Ischemic Stroke or High-Risk TIA of Presumed Atherosclerotic Cause.",
+        "journal": "CNS neuroscience & therapeutics",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/cns.71292",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "Las terapias anti-HER2 generan señales farmacovigilantes cardiovasculares, especialmente los anticuerpos",
+        "what_happened": "Un estudio de farmacovigilancia en FAERS, CVARD y JADER identificó miles de notificaciones de eventos cardiovasculares y menos eventos cerebrovasculares asociados a terapias dirigidas contra HER2. No se detectó una señal positiva de desproporcionalidad para eventos cerebrovasculares. Las señales cardiovasculares fueron más evidentes con agentes basados en anticuerpos, con trastuzumab como principal contribuyente en FAERS y CVARD y pertuzumab con la señal más intensa en JADER. Los reportes se concentraron en disfunción ventricular, miocardiopatía, insuficiencia cardíaca y eventos relacionados.",
+        "why_relevant": "Refuerza la necesidad clínica de vigilancia cardiovascular durante terapias anti-HER2 y sugiere que el riesgo comunicado se concentra en toxicidad cardíaca más que cerebrovascular. Los sistemas de notificación espontánea no proporcionan incidencia, no controlan adecuadamente factores de confusión y no establecen causalidad ni comparaciones fiables de riesgo entre fármacos.",
+        "practical_implication": "La evaluación basal y el seguimiento cardiovascular deben mantenerse de acuerdo con el riesgo individual y los protocolos cardiooncológicos durante tratamiento anti-HER2. Las señales no justifican suspender ni preferir un agente sobre otro únicamente a partir de este análisis.",
+        "source_title": "Cardio-cerebral vascular adverse events associated with HER2-targeted therapies: pharmacovigilance study using FAERS, CVARD, and JADER.",
+        "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s00210-026-06131-w",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-03"
+      },
+      {
+        "title": "La lipoproteína(a) elevada se asocia con rasgos de placa coronaria de alto riesgo en angiografía por TC",
+        "what_happened": "Una revisión sistemática y metaanálisis de 11 estudios encontró que concentraciones elevadas de lipoproteína(a) se asociaron con remodelado positivo, placa de baja atenuación, signo del anillo de servilleta y calcificación moteada en angiografía coronaria por tomografía computarizada. Solo las asociaciones con placa de baja atenuación y remodelado positivo se mantuvieron robustas al retirar individualmente los estudios.",
+        "why_relevant": "Conecta un factor de riesgo aterogénico con fenotipos de placa considerados de alto riesgo y puede respaldar una valoración más completa del riesgo. La evidencia es asociativa y los rasgos de placa son desenlaces de imagen, no eventos clínicos demostrados; además, la relación con la gravedad de la estenosis fue heterogénea. Por tanto, no demuestra que reducir lipoproteína(a) modifique estos hallazgos ni los eventos cardiovasculares.",
+        "practical_implication": "La determinación de lipoproteína(a) puede contribuir a la estratificación del riesgo aterosclerótico. Los hallazgos de TC deben interpretarse junto con el riesgo global y no deben emplearse para inferir beneficio clínico de terapias hipolipemiantes dirigidas a lipoproteína(a) aún no probadas en desenlaces.",
+        "source_title": "The association between Lipoprotein A and high-risk plaque features on coronary CT angiography (CCTA): A systematic review and meta-analysis.",
+        "journal": "PloS one",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pone.0363546",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-01"
+      },
+      {
+        "title": "La actividad física en miocardiopatía hipertrófica se orienta hacia una prescripción individualizada, no a restricción universal",
+        "what_happened": "Una revisión sobre ejercicio en miocardiopatía hipertrófica describe un cambio desde la restricción generalizada hacia recomendaciones basadas en estratificación integral del riesgo y decisión compartida. El resumen señala que la actividad vigorosa mejora la capacidad funcional y no incrementó los eventos adversos en la mayoría de pacientes de bajo riesgo incluidos en la evidencia reciente.",
+        "why_relevant": "Aborda una cuestión con repercusión directa sobre síntomas, calidad de vida y participación deportiva. No obstante, el resumen no especifica los estudios, tamaños muestrales, duración del seguimiento, definición de bajo riesgo ni tasas de eventos; por ello, no permite cuantificar la seguridad de modalidades concretas ni extender la conclusión a pacientes con alto riesgo arrítmico.",
+        "practical_implication": "El cardiólogo debe evitar una prohibición indiscriminada de actividad física en miocardiopatía hipertrófica y realizar una prescripción individualizada tras estratificación de riesgo, con decisión compartida. La actividad competitiva o vigorosa requiere valoración específica y seguimiento según el perfil arrítmico, obstructivo y sintomático.",
+        "source_title": "Strategy for Exercise Restriction in Hypertrophic Cardiomyopathy.",
+        "journal": "Cardiology clinics",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.ccl.2026.08.007",
+        "specialty": "Cardiopatías congénitas del adulto y cardiología del deporte",
+        "publication_date": "2027"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-06",
     "generated_at": "2026-12-06T18:18:35.004425+00:00",
     "items": [
