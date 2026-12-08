@@ -1,5 +1,122 @@
 [
   {
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T21:36:30.920403+00:00",
+    "items": [
+      {
+        "title": "La ecocardiografía multiparamétrica mejora el cribado de hipertensión pulmonar confirmada por cateterismo",
+        "what_happened": "En la cohorte PVDOMICS, 868 participantes con ecocardiografía y cateterismo cardiaco derecho pareados fueron evaluados para hipertensión pulmonar definida por presión arterial pulmonar media >20 mmHg. La velocidad de insuficiencia tricuspídea (TRV) continua discriminó bien la hipertensión pulmonar, pero elevar el umbral de TRV de 2,8 a 2,9 m/s no mejoró significativamente la discriminación. Añadir dos parámetros ecocardiográficos derechos a TRV ≥2,8 m/s aumentó el área bajo la curva de 0,788 a 0,852-0,879; la fracción de cambio de área del ventrículo derecho figuró en los modelos de mejor rendimiento.",
+        "why_relevant": "Aporta validación cuantitativa, frente al patrón de referencia invasivo, para una recomendación clínicamente importante: la valoración ecocardiográfica no debería depender de un único umbral de TRV. El hallazgo puede modificar la interpretación de estudios con TRV limítrofe y es consistente entre subgrupos de la clasificación WSPH. Sin embargo, se trata de rendimiento diagnóstico en una cohorte fenotipada, no de un ensayo que demuestre que esta estrategia mejora síntomas, hospitalizaciones o supervivencia; el resumen tampoco permite valorar su aplicabilidad en poblaciones no seleccionadas.",
+        "practical_implication": "El clínico debería integrar TRV con medidas estructurales y funcionales del corazón derecho, en vez de aumentar aisladamente el umbral de TRV, cuando estime la probabilidad ecocardiográfica de hipertensión pulmonar y decida la necesidad de confirmación invasiva.",
+        "source_title": "Multiparametric Echocardiographic Screening for Pulmonary Hypertension in PVDOMICS.",
+        "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.echo.2026.11.020",
+        "specialty": "Circulación pulmonar y pericardio",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "Prasugrel se asoció con menos muerte y eventos isquémicos que ticagrelor tras infarto con shock cardiogénico en supervivientes al alta",
+        "what_happened": "Un análisis de la base nacional coreana de seguros incluyó pacientes de 75 años o menos dados de alta tras infarto agudo de miocardio complicado con shock cardiogénico y angioplastia, tratados con aspirina más prasugrel o ticagrelor. Tras emparejamiento por puntuación de propensión, se compararon 826 pacientes con prasugrel y 1.650 con ticagrelor. A un año, prasugrel se asoció con menor incidencia de MACCE, 4,0% frente a 6,2% (HR 0,64; IC 95% 0,43-0,95), principalmente por menor mortalidad total, 2,0% frente a 3,6% (HR 0,54; IC 95% 0,31-0,94). No hubo diferencias en reinfarto, ictus, revascularización repetida, rehospitalización por insuficiencia cardíaca ni hemorragia mayor con transfusión.",
+        "why_relevant": "Aborda una población de muy alto riesgo con evidencia comparativa escasa y comunica desenlaces relevantes para pacientes, incluida la mortalidad. La magnitud absoluta de los eventos fue modesta, pero el resultado podría influir en la selección del inhibidor P2Y12 al alta. La inferencia causal está limitada por ser un estudio observacional, pese al emparejamiento; además, solo incluyó supervivientes al alta, pacientes de hasta 75 años y excluyó antecedente de ictus, hemorragia gastrointestinal y anticoagulación oral.",
+        "practical_implication": "En supervivientes jóvenes o de mediana edad de infarto con shock cardiogénico tratados con angioplastia y sin contraindicaciones para prasugrel, el clínico puede considerar este resultado al individualizar la elección entre prasugrel y ticagrelor, sin interpretarlo como demostración definitiva de superioridad.",
+        "source_title": "Prasugrel Versus Ticagrelor in Patients Discharged Alive After Acute Myocardial Infarction Complicated by Cardiogenic Shock.",
+        "journal": "European heart journal. Cardiovascular pharmacotherapy",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/ehjcvp/pvag110",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-08"
+      },
+      {
+        "title": "La mayor adherencia a monitorización remota se asoció con mejor supervivencia en portadores de HeartMate 3",
+        "what_happened": "En un registro multicéntrico estadounidense de 1.242 pacientes con asistencia ventricular izquierda HeartMate 3, la comunicación de datos durante al menos 20 días mensuales se asoció con una supervivencia a dos años, desde un hito de tres meses, del 87,3%, frente al 85,5% con comunicación intermedia y al 79,1% con baja comunicación. Los pacientes con alta comunicación también presentaron mayor tiempo en rango terapéutico de INR y presión arterial media. La menor ventaja socioeconómica se asoció modestamente con menor participación, y el deterioro de la comunicación longitudinal identificó un subgrupo potencialmente vulnerable.",
+        "why_relevant": "Ofrece datos multicéntricos contemporáneos en una población compleja y relaciona la participación en monitorización remota con supervivencia y control de variables potencialmente modificables. También identifica una posible desigualdad de acceso o participación con interés organizativo. No demuestra que la monitorización remota cause mejor supervivencia: el diseño retrospectivo y la probable confusión por adherencia, estado funcional, apoyo social o gravedad residual impiden atribuir los resultados a la intervención.",
+        "practical_implication": "Los equipos de asistencia ventricular pueden vigilar la pérdida sostenida de comunicación como señal para contactar activamente al paciente y reforzar el seguimiento de INR, presión arterial y autocuidado, especialmente ante vulnerabilidad socioeconómica. La implantación debería acompañarse de evaluación prospectiva de efectividad.",
+        "source_title": "Remote Patient Monitoring and Its Association with Survival and Physiologic Outcomes in Patients Supported by Contemporary Left Ventricular Assist Devices.",
+        "journal": "The Journal of heart and lung transplantation : the official publication of the International Society for Heart Transplantation",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.healun.2026.11.025",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La combinación hipolipemiante precoz en síndrome coronario agudo muestra señales de beneficio, pero la evidencia de eventos sigue siendo escasa",
+        "what_happened": "Un metaanálisis en red de ensayos aleatorizados comparó estatinas de intensidad moderada-alta en monoterapia frente a combinaciones en adultos con síndrome coronario agudo. Las combinaciones de estatina de alta intensidad con alirocumab 75 mg cada dos semanas o con evolocumab 420 mg cada cuatro semanas mostraron perfiles favorables de reducción de LDL-colesterol. Los análisis directos agrupados sugirieron menor riesgo de infarto no fatal, ictus y MACE, sin reducción clara de mortalidad cardiovascular. Las señales de eventos fueron más favorables para estatina de alta intensidad con alirocumab y para estatina de intensidad moderada con ezetimiba; no se observó incremento global de acontecimientos adversos ni síntomas musculares.",
+        "why_relevant": "El estudio evalúa una decisión frecuente tras un síndrome coronario agudo: intensificar precozmente en vez de escalar de forma secuencial. La relevancia clínica reside en que incorpora eventos cardiovasculares además del LDL-colesterol. No obstante, el propio resumen advierte que los análisis directos combinaron regímenes heterogéneos y que la evidencia de eventos por régimen fue escasa; por tanto, la reducción de LDL no debe presentarse como prueba uniforme de beneficio clínico para todas las combinaciones.",
+        "practical_implication": "El clínico puede plantear una intensificación temprana y personalizada del tratamiento hipolipemiante tras un síndrome coronario agudo, especialmente cuando el riesgo residual y el LDL-colesterol esperado hagan improbable alcanzar objetivos con estatina sola. La elección de combinación debe basarse en la evidencia específica disponible, tolerancia, acceso y seguimiento lipídico.",
+        "source_title": "Network meta-analysis of the efficacy and safety of statin-based combination lipid-lowering strategies in ACS patients receiving moderate- to high-intensity statins.",
+        "journal": "PloS one",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pone.0363978",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La inteligencia artificial aplicada a ecocardiogramas rutinarios identificó muchos positivos para miocardiopatía hipertrófica con bajo rendimiento diagnóstico posterior",
+        "what_happened": "Un modelo externo de aprendizaje profundo se aplicó retrospectivamente a ecocardiogramas consecutivos de adultos en un único centro. De 6.124 pacientes elegibles, 5.864 fueron evaluables por la inteligencia artificial. Hubo 411 resultados positivos; 319 pacientes, equivalentes al 5,4% de los evaluables, no tenían diagnóstico previo documentado de miocardiopatía hipertrófica. Entre estos 319 pacientes, solo uno fue diagnosticado posteriormente de miocardiopatía hipertrófica y tres tuvieron sospecha de forma obstructiva con evaluación incompleta. La concordancia positiva fue menor para la forma apical, 68,8%, que para las formas no apicales, 92,1%. La estenosis aórtica moderada o grave y el reemplazo valvular aórtico previo fueron frecuentes entre los positivos sin miocardiopatía hipertrófica documentada.",
+        "why_relevant": "El estudio aporta una advertencia práctica para la incorporación clínica de IA: un resultado positivo aislado no estableció el diagnóstico y puede reflejar fenotipos alternativos, particularmente enfermedad valvular aórtica. Es especialmente relevante porque evalúa uso consecutivo en práctica real, no solo validación técnica. Está limitado por su diseño retrospectivo, unicéntrico, exclusión de estudios de baja calidad y ausencia de verificación diagnóstica prospectiva sistemática.",
+        "practical_implication": "El clínico no debería utilizar un resultado positivo de IA como diagnóstico de miocardiopatía hipertrófica. Debería revisarlo en el contexto de la morfología, el grosor parietal, la obstrucción, la enfermedad valvular coexistente y, cuando proceda, completar la evaluación con imagen y valoración especializada.",
+        "source_title": "Artificial intelligence screening of consecutive routine echocardiographic examinations: the AI-SCREEN-HCM study.",
+        "journal": "European heart journal. Cardiovascular Imaging",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/ehjci/jeag333",
+        "specialty": "Inteligencia artificial en cardiología",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "El fenomapeo basado en grafos identificó subgrupos con asociaciones opuestas entre cilostazol y aspirina respecto al ictus",
+        "what_happened": "Un estudio retrospectivo de historias clínicas electrónicas de tres hospitales coreanos analizó 16.620 pacientes con diabetes tipo 2 que recibían monoterapia prolongada con aspirina o cilostazol. Un modelo de grafos identificó fenotipos clínicos y se evaluó una cohorte de validación emparejada de 5.254 pacientes. En el subgrupo predicho como de alto beneficio con cilostazol, este se asoció con menor riesgo de ictus frente a aspirina (HR 0,70; IC 95% 0,53-0,94); en el subgrupo predicho como de alto beneficio con aspirina, cilostazol se asoció con mayor riesgo (HR 1,53; IC 95% 1,08-2,18).",
+        "why_relevant": "Sugiere que la heterogeneidad clínica podría ser útil para evitar una estrategia antiagregante uniforme en pacientes con diabetes. El trabajo incluyó validación interna separada y un desenlace clínico relevante. Sin embargo, las asociaciones no prueban un efecto diferencial causal de los fármacos: la asignación no fue aleatoria, los grupos derivan de una red de centros y el resumen no permite valorar plenamente el control de sesgos residuales, la definición de los fenotipos ni la generalización fuera de esa población.",
+        "practical_implication": "El resultado no justifica aún seleccionar cilostazol o aspirina mediante este algoritmo en la práctica habitual. Puede orientar futuros estudios prospectivos de estratificación terapéutica y recuerda la necesidad de individualizar la antiagregación según perfil isquémico, hemorrágico y comorbilidades.",
+        "source_title": "Graph-based phenomapping for individualized antiplatelet treatment stratification in type 2 diabetes using electronic health records.",
+        "journal": "Journal of the American Medical Informatics Association : JAMIA",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1093/jamia/ocag195",
+        "specialty": "Inteligencia artificial en cardiología",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La revisión internacional de guías refuerza la rehabilitación cardíaca multimodal y los modelos domiciliarios o virtuales",
+        "what_happened": "Una revisión sistemática identificó 16 guías internacionales de rehabilitación cardíaca publicadas entre 2013 y 2025. Las guías recomendaron de forma consistente rehabilitación para cardiopatía isquémica, insuficiencia cardíaca, valvulopatías y pacientes después de procedimientos como cirugía de revascularización o intervención coronaria percutánea; algunas también incluyeron trasplante y cardiopatía congénita. Los componentes comunes fueron inicio temprano, prueba de ejercicio estandarizada, educación nutricional y de estilos de vida, apoyo psicológico y entrenamiento aeróbico, de fuerza y flexibilidad. La mayoría avaló modalidades presenciales, domiciliarias y virtuales.",
+        "why_relevant": "Sintetiza recomendaciones aplicables a múltiples escenarios cardiovasculares y pone de relieve que las barreras de derivación, recursos, cobertura y conocimiento del paciente siguen limitando una intervención con beneficio establecido. Su novedad es principalmente organizativa y de implementación, no una demostración nueva de eficacia. La síntesis es narrativa y el resumen no informa una evaluación formal de la calidad metodológica de las guías ni compara resultados clínicos entre modelos de prestación.",
+        "practical_implication": "Los equipos asistenciales deberían incorporar una derivación sistemática y precoz a rehabilitación cardíaca tras los diagnósticos o procedimientos indicados, y ofrecer modalidades domiciliarias o virtuales cuando mejoren el acceso sin comprometer la valoración de seguridad individual.",
+        "source_title": "International guidelines on cardiac rehabilitation: a systematic review of indications, protocols, and barriers to implementation.",
+        "journal": "The Egyptian heart journal : (EHJ) : official bulletin of the Egyptian Society of Cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1186/s43044-026-00808-6",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La telerehabilitación cardiooncológica para supervivientes de cáncer de mama fue segura, pero no alcanzó objetivos de factibilidad",
+        "what_happened": "En un ensayo de factibilidad de un solo grupo, 20 supervivientes de cáncer de mama con riesgo cardiovascular recibieron una intervención de ejercicio de ocho semanas mediante teléfono inteligente y sensores. Ninguna participante alcanzó el objetivo preespecificado de completar al menos el 70% de las sesiones supervisadas; se realizaron una media de 0,8 sesiones supervisadas y 1,1 sesiones no supervisadas registradas por semana. No hubo acontecimientos adversos graves ni de grado 3 o superior relacionados con la intervención. La captación, la completitud de datos y la usabilidad de la aplicación tampoco alcanzaron los criterios preespecificados de factibilidad.",
+        "why_relevant": "El principal resultado es útil para la implementación: la seguridad y satisfacción entre quienes iniciaron el programa no compensaron problemas importantes de adherencia, reclutamiento y usabilidad. Las mejorías exploratorias de actividad física, distancia caminada, fatiga y calidad de vida no permiten demostrar eficacia por el tamaño muestral pequeño, la ausencia de grupo control y los datos emparejados limitados para algunas mediciones.",
+        "practical_implication": "Los programas de rehabilitación cardiooncológica remota no deberían adoptarse con este formato sin rediseño. Antes de un ensayo controlado, los equipos deberían mejorar las vías de captación, la accesibilidad tecnológica, la flexibilidad de las sesiones y el apoyo profesional, manteniendo la vigilancia de seguridad.",
+        "source_title": "Remotely Delivered Cardio-Oncology Rehabilitation for Survivors of Breast Cancer (REMOTE-COR-B): Single-Arm Feasibility Trial.",
+        "journal": "JMIR cancer",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.2196/101224",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-04"
+      },
+      {
+        "title": "La exposición intraoperatoria conjunta a presión arterial media y presión venosa central se asoció con biomarcadores renales tras bypass coronario",
+        "what_happened": "En una cohorte prospectiva de 121 adultos sometidos a bypass coronario con circulación extracorpórea, el tiempo en una zona intraoperatoria de alto riesgo definida por rangos conjuntos de presión arterial media y presión venosa central se asoció con incrementos de NGAL urinario y de [TIMP2]×[IGFBP7]. Dieciocho pacientes, el 15%, desarrollaron lesión renal aguda definida por creatinina. En un análisis exploratorio, cada cinco minutos adicionales en la zona de alto riesgo se asoció con mayor probabilidad de lesión renal aguda a 48 horas (OR 1,070; IC 95% 1,016-1,128). La hipotensión aislada no se asoció con los biomarcadores.",
+        "why_relevant": "Propone que la evaluación hemodinámica intraoperatoria basada en la combinación de presión arterial media y presión venosa central puede ser más informativa que la hipotensión aislada para detectar exposición asociada a estrés o lesión tubular. El estudio es prospectivo y mide una complicación clínicamente relevante de forma exploratoria, pero los biomarcadores son desenlaces sustitutos y la asociación observacional no demuestra que modificar esos rangos prevenga lesión renal aguda, diálisis, estancia hospitalaria o mortalidad.",
+        "practical_implication": "Durante cirugía de revascularización con bomba, el equipo puede considerar simultáneamente presión arterial media y congestión venosa, en lugar de centrarse solo en hipotensión. No obstante, el estudio no establece objetivos hemodinámicos terapéuticos ni justifica cambios protocolizados sin validación intervencionista.",
+        "source_title": "Quantifying the dynamic changes of urinary biomarkers and their association with haemodynamic risk states during cardiac surgery: the Hemodynamics and Renal Biomarkers in the Operating Room (HARBOR) prospective cohort study.",
+        "journal": "British journal of anaesthesia",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.bja.2026.11.011",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-03"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-07",
     "generated_at": "2026-12-07T23:16:39.837022+00:00",
     "items": [
