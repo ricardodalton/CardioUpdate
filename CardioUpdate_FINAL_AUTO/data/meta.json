@@ -11,12 +11,12 @@
   "related_evidence_max_sources": 0,
   "edition_start": "2026-11-28",
   "edition_end": "2026-12-04",
-  "candidate_pool": 11336,
+  "candidate_pool": 10763,
   "publication_mode": "weekly_saturday",
-  "candidate_updated_at": "2026-12-08T21:35:20.248139+00:00",
-  "new_candidates": 267,
+  "candidate_updated_at": "2026-12-10T00:22:15.163572+00:00",
+  "new_candidates": 331,
   "candidate_cycle_start": "2026-12-05",
   "candidate_cycle_end": "2026-12-11",
-  "candidate_cycle_count": 940,
+  "candidate_cycle_count": 1267,
   "individual_analysis_enabled": false
 }
