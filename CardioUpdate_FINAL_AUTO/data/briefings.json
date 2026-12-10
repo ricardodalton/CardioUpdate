@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T03:01:54.414521+00:00",
+    "items": [
+      {
+        "title": "Los iSGLT2 se asocian con menor progresión a estenosis aórtica grave",
+        "what_happened": "En una cohorte retrospectiva unicéntrica de 1.662 pacientes con estenosis aórtica leve o moderada, el uso continuado de inhibidores de SGLT2 se asoció, tras ponderación por probabilidad inversa de tratamiento, con menor progresión a estenosis grave durante un seguimiento medio aproximado de 47 meses (24,6% frente a 56,9%; HR ajustado 0,422; IC 95% 0,328-0,544). La mortalidad por cualquier causa fue similar entre grupos.",
+        "why_relevant": "El hallazgo plantea una posible estrategia farmacológica para una enfermedad sin tratamiento médico establecido que haya demostrado frenar su progresión. Sin embargo, no demuestra eficacia causal ni justifica prescribir iSGLT2 específicamente para la estenosis aórtica: el diseño retrospectivo unicéntrico puede conservar confusión residual pese a la ponderación, y no se observó diferencia de mortalidad.",
+        "practical_implication": "El clínico puede considerar este resultado como hipótesis generadora y mantener los iSGLT2 según sus indicaciones establecidas, pero no debe modificar por ahora la vigilancia ecocardiográfica ni indicar el fármaco con el objetivo de retrasar una intervención valvular. Se requieren ensayos aleatorizados prospectivos.",
+        "source_title": "Sodium-Glucose Cotransporter-2 Inhibitors and Progression of Aortic Stenosis: A Propensity-Weighted Analysis.",
+        "journal": "Journal of cardiovascular pharmacology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1097/fjc.0000000000001913",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-08"
+      },
+      {
+        "title": "La hipertensión pulmonar grave y la clase funcional avanzada identifican embarazos de muy alto riesgo",
+        "what_happened": "Una serie retrospectiva de 113 embarazadas con hipertensión pulmonar encontró que una presión sistólica estimada de arteria pulmonar de al menos 70 mmHg y la clase funcional NYHA III-IV se asociaron independientemente con desenlaces maternos adversos. La clase NYHA III-IV también se asoció con desenlaces neonatales adversos. La mortalidad materna global fue de 1,77%, y alcanzó 5,4% en el grupo con hipertensión pulmonar grave.",
+        "why_relevant": "Aporta datos clínicamente directos sobre morbimortalidad materna y neonatal en una población de riesgo extremo, y refuerza la relevancia de la situación funcional además de la gravedad hemodinámica estimada. La interpretación está limitada por el diseño retrospectivo, el tamaño muestral, la heterogeneidad etiológica y la estimación ecocardiográfica de la presión pulmonar; el resumen no permite evaluar de forma completa el ajuste por tratamiento o la selección anestésica.",
+        "practical_implication": "La atención debe concentrarse en equipos multidisciplinares expertos, con estratificación precoz basada en clase funcional y gravedad de la hipertensión pulmonar. La preferencia anestésica comunicada por los autores deriva de experiencia observacional y no establece superioridad causal de anestesia neuroaxial o general.",
+        "source_title": "Pregnancy outcomes of 113 patients with pregnancy complicated with pulmonary hypertension.",
+        "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1080/14767058.2026.2758983",
+        "specialty": "Circulación pulmonar y pericardio",
+        "publication_date": "2026-12-08"
+      },
+      {
+        "title": "Ningún biomarcador aislado respalda decisiones de escalada en shock cardiogénico",
+        "what_happened": "Una revisión sistemática y metaanálisis de 113 informes, 73 cohortes independientes y 31.231 participantes evaluó biomarcadores pronósticos en shock cardiogénico. Lactato basal o previo a intervención, lactato medido en un momento definido, aclaramiento de lactato y cociente neutrófilos-linfocitos mostraron discriminación modesta para mortalidad, con AUROC agrupadas entre 0,692 y 0,742. Todos los informes presentaron alto riesgo global de sesgo.",
+        "why_relevant": "El estudio responde a una cuestión frecuente en unidades de críticos: si un biomarcador aislado puede guiar escalada terapéutica o pronóstico. La síntesis indica que no existe evidencia suficiente para ello. La conclusión negativa es especialmente útil porque incluye múltiples biomarcadores y examina la influencia del momento de medición, aunque la evidencia subyacente es heterogénea y de alto riesgo de sesgo.",
+        "practical_implication": "El lactato puede seguir utilizándose como parte de la evaluación seriada del shock, pero no debe emplearse de forma aislada para decidir escalada de soporte mecánico, limitación terapéutica o pronóstico individual. La evaluación debe integrar hemodinámica, perfusión, evolución clínica y respuesta al tratamiento.",
+        "source_title": "Prognostic accuracy of circulating biomarkers in cardiogenic shock: a systematic review and meta-analysis.",
+        "journal": "Open heart",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1136/openhrt-2026-004703",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-08"
+      },
+      {
+        "title": "La presión de perfusión orgánica precoz se asocia con lesión renal aguda en shock cardiogénico",
+        "what_happened": "En una cohorte retrospectiva unicéntrica de 1.290 pacientes con shock cardiogénico, una presión de perfusión orgánica baja durante las primeras seis horas, calculada como presión arterial media menos presión venosa central, se asoció con mayor riesgo de lesión renal aguda incidente a siete días. El cuartil más bajo presentó un riesgo ajustado superior al cuartil más alto (sHR 5,07; IC 95% 3,43-7,48).",
+        "why_relevant": "El trabajo incorpora la congestión venosa al considerar la perfusión renal y muestra que la asociación persistió incluso con presión arterial media de al menos 65 mmHg. Puede enriquecer la valoración hemodinámica inicial en shock. No obstante, la mejoría de discriminación sobre un modelo clínico fue pequeña, y el estudio no demuestra que elevar esta variable mejore la función renal o la supervivencia.",
+        "practical_implication": "El clínico puede valorar conjuntamente presión arterial media y presión venosa central, especialmente ante riesgo de lesión renal aguda, en lugar de basarse solo en una meta de presión arterial media. La presión de perfusión orgánica no debe adoptarse todavía como objetivo terapéutico sin validación externa y estudios prospectivos de intervención.",
+        "source_title": "Early organ perfusion pressure and 7-day incident acute kidney injury in patients with cardiogenic shock: A 6-hour landmark competing-risk study.",
+        "journal": "PloS one",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pone.0364361",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La pericardiectomía se asocia con menor morbilidad, sin ventaja de mortalidad demostrada, en pericarditis constrictiva",
+        "what_happened": "Un estudio longitudinal prospectivo de un centro terciario incluyó 174 pacientes con pericarditis constrictiva durante 15 años. El 72% recibió tratamiento quirúrgico, principalmente pericardiectomía total. El manejo quirúrgico se asoció con mejoría sintomática y menor incidencia de ascitis e hipertensión pulmonar frente al manejo médico, mientras que la mortalidad fue comparable entre grupos.",
+        "why_relevant": "Aporta información centrada en síntomas y complicaciones clínicamente relevantes de una enfermedad infrecuente. Sugiere que el principal beneficio de la pericardiectomía puede ser reducir morbilidad más que mejorar supervivencia. La comparación no aleatorizada impide atribuir causalidad, ya que la selección quirúrgica y las diferencias basales pueden explicar parte de los resultados; el resumen no proporciona estimaciones ajustadas.",
+        "practical_implication": "La pericardiectomía debe seguir considerándose en pacientes seleccionados con constricción clínicamente significativa, tras evaluación anatómica, funcional y de riesgo operatorio. Estos datos no permiten prometer un beneficio de supervivencia ni establecer el momento óptimo de cirugía.",
+        "source_title": "Exploring Constrictive Pericarditis: A Prospective Longitudinal Study of Cases Over 15 Years in a Tertiary Center.",
+        "journal": "Health science reports",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1002/hsr2.73492",
+        "specialty": "Circulación pulmonar y pericardio",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La lipoproteína(a) elevada identifica riesgo residual pese a tratamiento con inhibidores de PCSK9",
+        "what_happened": "En un estudio observacional prospectivo unicéntrico de 463 pacientes tratados con inhibidores de PCSK9, 77 pacientes presentaron un evento cardiovascular durante un seguimiento medio de 5 ± 3 años. La lipoproteína(a) elevada se asoció independientemente con eventos cardiovasculares pese a una reducción y consecución de objetivos de LDL-colesterol comparables entre quienes tuvieron eventos y quienes no los tuvieron (OR 2,149; IC 95% 1,188-3,888).",
+        "why_relevant": "El estudio apoya que la lipoproteína(a) puede identificar riesgo residual en pacientes de alto riesgo incluso cuando el LDL-colesterol está bien controlado con iPCSK9. Los desenlaces fueron cardiovasculares clínicos, no solo analíticos. Sin embargo, al ser una cohorte observacional de un único centro, la asociación no prueba que reducir lipoproteína(a) disminuya eventos ni define un umbral terapéutico.",
+        "practical_implication": "La determinación de lipoproteína(a) puede ayudar a caracterizar el riesgo residual en pacientes de alto riesgo tratados con iPCSK9 y reforzar el control integral de factores modificables. No debe inferirse que exista actualmente un tratamiento hipolipemiante dirigido a lipoproteína(a) con beneficio clínico demostrado en esta población.",
+        "source_title": "The hidden target: high lipoprotein (a) beyond PCSK9i therapy.",
+        "journal": "Internal and emergency medicine",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s11739-026-04621-6",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-04"
+      },
+      {
+        "title": "El bloqueo interauricular avanzado predice fibrilación auricular en miocardiopatía hipertrófica",
+        "what_happened": "Una cohorte retrospectiva de 788 pacientes con miocardiopatía hipertrófica, seguidos entre 2000 y 2024 y sin fibrilación auricular basal, registró fibrilación auricular en 263 pacientes (33,4%). El bloqueo interauricular avanzado en el electrocardiograma se identificó como predictor independiente de fibrilación auricular en el análisis multivariable.",
+        "why_relevant": "El hallazgo propone un marcador electrocardiográfico simple y disponible para reconocer mayor riesgo de fibrilación auricular en miocardiopatía hipertrófica, una arritmia con implicaciones para ictus, insuficiencia cardíaca y seguimiento. El resumen no aporta el tamaño del efecto, sus intervalos de confianza ni detalles completos del ajuste, lo que limita la valoración de su precisión y de su valor incremental sobre variables como el tamaño auricular.",
+        "practical_implication": "La valoración sistemática de la onda P y del bloqueo interauricular puede complementar la estratificación clínica habitual y apoyar una vigilancia de arritmias más atenta en pacientes seleccionados. El marcador no establece por sí solo indicaciones de anticoagulación ni de tratamiento preventivo de fibrilación auricular.",
+        "source_title": "Advanced interatrial block predicts atrial fibrillation in patients with hypertrophic cardiomyopathy: a 24-year cohort study.",
+        "journal": "Acta cardiologica",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1080/00015385.2026.2766657",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-09"
+      },
+      {
+        "title": "La finalización de rehabilitación cardíaca sigue siendo menor en pacientes hispanos",
+        "what_happened": "Una cohorte retrospectiva de un programa de rehabilitación cardíaca fase II en Miami, entre 2012 y 2022, encontró que la etnia hispana se asoció con menores probabilidades ajustadas de completar el programa frente a pacientes no hispanos (OR ajustada 0,33; IC 95% 0,20-0,54), incluso en una ciudad de mayoría hispana y en un programa descrito como cultural y lingüísticamente adaptado.",
+        "why_relevant": "La rehabilitación cardíaca es una intervención de prevención secundaria con beneficio establecido, por lo que una disparidad marcada de finalización tiene relevancia asistencial directa. El análisis identifica una brecha, pero no determina sus causas ni demuestra que la etnia sea un mecanismo causal; pueden intervenir factores sociales, laborales, de transporte, cobertura y comorbilidad no recogidos.",
+        "practical_implication": "Los programas deben auditar sistemáticamente la finalización por grupos sociodemográficos e implementar estrategias para detectar y mitigar barreras locales. El resultado apoya intervenciones organizativas y de acceso, pero no permite seleccionar una solución específica sin evaluar los determinantes de abandono en cada entorno.",
+        "source_title": "Disparities in Cardiac Rehabilitation Completion Among Hispanic Participants in a Hispanic-Majority City.",
+        "journal": "Journal of racial and ethnic health disparities",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s40615-026-03306-2",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-04"
+      },
+      {
+        "title": "El tejido adiposo mediastínico se asocia con peor función ventricular tras antraciclinas en adultos jóvenes",
+        "what_happened": "En una cohorte prospectiva de 52 adolescentes y adultos jóvenes con sarcoma tratados con dosis altas de antraciclinas, el área y la densidad del tejido adiposo mediastínico aumentaron tras quimioterapia y persistieron al año. Valores basales mayores se asociaron inversamente con la fracción de eyección ventricular izquierda y con el strain longitudinal global al año.",
+        "why_relevant": "El estudio aprovecha tomografías computarizadas obtenidas de forma rutinaria y propone un posible marcador de vulnerabilidad a cardiotoxicidad por antraciclinas. Su relevancia es exploratoria: el tamaño muestral es reducido, los desenlaces son medidas ecocardiográficas sustitutas y las asociaciones no prueban que el tejido adiposo mediastínico cause cardiotoxicidad ni que cambie el pronóstico clínico.",
+        "practical_implication": "El tejido adiposo mediastínico puede considerarse una señal de investigación para futuras herramientas de estratificación de riesgo, pero no debe modificar por sí solo la selección de quimioterapia, la cardioprotección ni la frecuencia de vigilancia. Se requieren cohortes mayores con eventos clínicos y validación externa.",
+        "source_title": "Association of Mediastinal Adipose Tissue with Anthracycline Cardiotoxicity in Adolescents and Young Adults With Cancer.",
+        "journal": "Journal of adolescent and young adult oncology",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1177/21565333261509966",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La estimulación del área de la rama izquierda muestra mejoría ecocardiográfica en receptores de resincronización, con evidencia aún limitada",
+        "what_happened": "Una cohorte retrospectiva unicéntrica de 81 pacientes con estimulación del área de la rama izquierda observó, entre 34 receptores de terapia de resincronización con mediciones pareadas, acortamiento del QRS y aumento medio de la fracción de eyección ventricular izquierda de 32,3% a 40,8%. Entre pacientes estimulados sin resincronización no se detectó un cambio medio significativo de fracción de eyección. Se registraron complicaciones relacionadas con el dispositivo en el 11,1% durante un año.",
+        "why_relevant": "Los resultados aportan datos de práctica habitual sobre una modalidad de estimulación fisiológica cada vez más utilizada, con señal de mejoría eléctrica y ecocardiográfica en receptores de resincronización. No obstante, el estudio es pequeño, retrospectivo, sin grupo comparador y centrado principalmente en desenlaces sustitutos; no permite inferir efecto sobre hospitalización, supervivencia o calidad de vida.",
+        "practical_implication": "La estimulación del área de la rama izquierda puede seguir empleándose según experiencia del centro, indicación individual y criterios técnicos de captura, pero este estudio no demuestra superioridad frente a resincronización biventricular convencional. La discusión con el paciente debe incluir la incertidumbre sobre desenlaces clínicos y las complicaciones del sistema.",
+        "source_title": "Left Bundle Branch Area Pacing in Routine Practice: A Single-Center Retrospective Cohort Study.",
+        "journal": "Cureus",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.7759/cureus.120721",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-12-05"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-08",
     "generated_at": "2026-12-08T21:36:30.920403+00:00",
     "items": [
