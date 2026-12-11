@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T05:49:57.206022+00:00",
+    "items": [
+      {
+        "title": "El calcio coronario en TC de tórax no sincronizada como oportunidad de estratificación aterosclerótica en pacientes con cáncer",
+        "what_happened": "Una revisión propone el reporte sistemático de calcio coronario (CAC) en las TC de tórax no sincronizadas realizadas habitualmente para estadificación, planificación terapéutica o vigilancia oncológica. Resume métodos visuales, semicuantitativos, equivalentes a Agatston y automatizados, e indica que la evidencia específica en oncología asocia el CAC con eventos coronarios y ateroscleróticos posteriores.",
+        "why_relevant": "Puede mejorar la identificación de aterosclerosis coronaria subclínica sin solicitar una prueba adicional ni añadir radiación, lo que podría facilitar prevención cardiovascular individualizada en supervivientes de cáncer. Sin embargo, la evidencia disponible es predominantemente observacional; las mediciones en TC no sincronizada no son directamente intercambiables con la cuantificación dedicada sincronizada, y no se han validado prospectivamente vías de manejo guiadas por CAC. El CAC tampoco evalúa el conjunto de toxicidades cardiovasculares relacionadas con el cáncer y sus tratamientos.",
+        "practical_implication": "El cardiólogo puede considerar el CAC incidental descrito en una TC torácica como un elemento para revisar riesgo aterosclerótico y optimizar prevención según el contexto clínico. No debe utilizarlo como medida global de riesgo cardiooncológico ni como fundamento único para decisiones terapéuticas hasta disponer de validación prospectiva de estrategias guiadas por este hallazgo.",
+        "source_title": "Systematic reporting of Coronary Artery Calcium (CAC) scoring on non-gated chest CT in cancer patients: a current missing opportunity for improved atherosclerotic cardiovascular risk assessment.",
+        "journal": "Radiology and oncology",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.2478/raon-2026-0067",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-09"
+      },
+      {
+        "title": "Actualización terapéutica de la miocardiopatía hipertrófica: lugar de los inhibidores de miosina y tratamiento individualizado",
+        "what_happened": "Una revisión actualizada de tratamiento médico de la miocardiopatía hipertrófica destaca la continuidad del papel de betabloqueantes y antagonistas del calcio, e incorpora los inhibidores de miosina cardíaca como una estrategia novedosa para aliviar síntomas, especialmente en la miocardiopatía hipertrófica obstructiva. También identifica como líneas emergentes los inhibidores de SGLT2, sacubitrilo/valsartán y ninerafaxstat.",
+        "why_relevant": "La revisión sitúa a los inhibidores de miosina dentro de una estrategia que puede modificar el control sintomático de pacientes seleccionados con obstrucción, un problema de elevada repercusión funcional. No obstante, el resumen no proporciona los estudios, tamaños de efecto, desenlaces clínicos ni criterios de selección que sustenten cada alternativa, por lo que no permite cuantificar el beneficio ni establecer la posición comparativa de los tratamientos emergentes. Los beneficios de las terapias señaladas como emergentes no deben interpretarse como eficacia clínica demostrada a partir de este resumen.",
+        "practical_implication": "El manejo debe individualizarse según presencia de obstrucción, síntomas, fibrilación auricular e insuficiencia cardíaca, manteniendo las terapias convencionales cuando estén indicadas y valorando los inhibidores de miosina en los escenarios clínicos y bajo los controles establecidos. Las opciones emergentes requieren una valoración crítica de su evidencia específica antes de incorporarlas a la práctica.",
+        "source_title": "The Role of Medical Therapy in Hypertrophic Cardiomyopathy: An Updated Review.",
+        "journal": "Cardiology clinics",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.ccl.2026.08.005",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2027"
+      },
+      {
+        "title": "Fenocopias de miocardiopatía hipertrófica: refuerzo de las vías diagnósticas diferenciales",
+        "what_happened": "Una revisión sintetiza las entidades que pueden producir un fenotipo hipertrófico semejante a la miocardiopatía hipertrófica, entre ellas amiloidosis, enfermedades de Fabry, Pompe y Danon, sarcoidosis, trastornos mitocondriales, hipertrofia fisiológica del deportista, cardiopatía hipertensiva y estenosis aórtica. Describe rasgos clínicos, hallazgos de imagen multimodal y señales de alarma para distinguirlas.",
+        "why_relevant": "Distinguir una fenocopia de una miocardiopatía hipertrófica sarcomérica puede modificar de forma sustancial la evaluación etiológica, el consejo familiar y el tratamiento dirigido a la causa. La relevancia es principalmente diagnóstica: el resumen no informa sobre precisión diagnóstica, rendimiento incremental de cada modalidad ni desenlaces derivados de aplicar la vía propuesta, por lo que no permite jerarquizar pruebas ni estimar su impacto pronóstico.",
+        "practical_implication": "Ante hipertrofia ventricular no explicada, el clínico debe buscar activamente datos clínicos e imágenes discordantes con una miocardiopatía hipertrófica primaria y considerar causas infiltrativas, metabólicas, sistémicas, valvulares, hipertensivas o fisiológicas. La confirmación etiológica debe guiarse por el fenotipo individual y no por el grosor parietal aislado.",
+        "source_title": "The Evolving Landscape of Hypertrophic Cardiomyopathy: Phenocopies and Diagnostic Pathways in Hypertrophic Cardiomyopathy.",
+        "journal": "Cardiology clinics",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.ccl.2026.08.004",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2027"
+      },
+      {
+        "title": "Doppler de arteria oftálmica posparto tras trastornos hipertensivos del embarazo: señal fisiopatológica sin utilidad diagnóstica establecida",
+        "what_happened": "Una revisión sistemática identificó tres estudios sobre Doppler de arteria oftálmica entre el parto y los seis meses posteriores a trastornos hipertensivos del embarazo. Dos estudios comparativos, con 131 mujeres con preeclampsia, mostraron menor índice de resistencia y de pulsatilidad, y mayor velocidad telediastólica frente a comparadoras normotensas. Los autores consideran las estimaciones agrupadas solo ilustrativas, pues cada una procede de dos estudios.",
+        "why_relevant": "El trabajo sugiere que la hiperperfusión orbitaria puede persistir varias semanas tras la preeclampsia, pero no demuestra que el Doppler identifique maladaptación cardiovascular persistente ni que prediga eventos o modifique el manejo. Ningún estudio comunicó exactitud diagnóstica basada en umbrales y los estudios comparativos no registraron el tratamiento antihipertensivo al realizar la prueba; la vasodilatación inducida por fármacos podría explicar los hallazgos. El escaso número de estudios impide una síntesis cuantitativa fiable.",
+        "practical_implication": "El Doppler de arteria oftálmica no debe incorporarse como prueba de estratificación cardiovascular posparto fuera de investigación. El seguimiento de mujeres con trastornos hipertensivos del embarazo debe continuar basándose en evaluación clínica y control de la presión arterial, mientras se esperan cohortes prospectivas con comparadoras contemporáneas y registro del tratamiento antihipertensivo.",
+        "source_title": "Ophthalmic artery Doppler in the postpartum period after hypertensive disorders of pregnancy: a systematic review.",
+        "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1080/14767058.2026.2773898",
+        "specialty": "Hipertensión arterial",
+        "publication_date": "2026-12-07"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-10",
     "generated_at": "2026-12-10T03:01:54.414521+00:00",
     "items": [
