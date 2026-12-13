@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T04:23:42.172739+00:00",
+    "items": [
+      {
+        "title": "El beneficio cardiovascular de cinco años de pravastatina se mantuvo durante casi tres décadas en prevención primaria masculina",
+        "what_happened": "El seguimiento remoto del ensayo West of Scotland Coronary Prevention Study incluyó a 6567 de 6595 hombres originalmente aleatorizados a pravastatina 40 mg o placebo durante una media de 4,9 años. Con una mediana de seguimiento de 25,9 años, la asignación inicial a pravastatina se asoció con menos infarto de miocardio recurrente (razón de tasas 0,80; IC 95%: 0,70-0,93) y menor mortalidad cardiovascular (0,84; IC 95%: 0,75-0,94). La mortalidad total no fue significativamente menor, aunque el tiempo medio de supervivencia restringido fue 0,41 años mayor.",
+        "why_relevant": "Aporta evidencia aleatorizada de un efecto legado cardiovascular a muy largo plazo tras una exposición relativamente breve a estatinas, con reducción de eventos y mortalidad cardiovascular, desenlaces directamente relevantes para pacientes. La interpretación se limita a hombres escoceses de 45 a 64 años con LDL-C basal muy elevado y sin infarto previo; además, el 77% de los supervivientes de ambos grupos recibía estatinas a los 20 años, lo que puede atenuar las diferencias posteriores. El resumen no permite valorar la aplicabilidad a mujeres ni a poblaciones contemporáneas con tratamiento hipolipemiante más intensivo.",
+        "practical_implication": "La evidencia respalda reforzar la indicación y la adherencia temprana a estatinas en prevención primaria de hombres con LDL-C elevado y riesgo cardiovascular alto. No justifica extrapolar cuantitativamente el beneficio observado a todas las poblaciones de prevención primaria.",
+        "source_title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+        "journal": "JAMA",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1001/jama.2026.22665",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-09"
+      },
+      {
+        "title": "La hipertensión pulmonar grave y la clase funcional III-IV identificaron embarazo de muy alto riesgo",
+        "what_happened": "En una cohorte retrospectiva de 113 embarazadas con hipertensión pulmonar, una presión sistólica pulmonar ecocardiográfica de al menos 70 mmHg y la clase funcional NYHA III-IV se asociaron independientemente con desenlaces maternos adversos, con odds ratios de 4,045 y 4,634, respectivamente. La clase NYHA III-IV también se asoció con desenlaces neonatales adversos. La mortalidad materna global fue 1,77%, y alcanzó 5,4% en el grupo con hipertensión pulmonar grave.",
+        "why_relevant": "Ofrece datos clínicamente útiles para estratificar el riesgo materno y neonatal en una situación de elevada complejidad, con desenlaces graves, ingresos en UCI, parto prematuro y mortalidad. La gravedad hemodinámica y funcional se relacionó con peor pronóstico, pero el estudio es retrospectivo, de un único centro y clasifica la gravedad mediante estimación ecocardiográfica de la presión pulmonar. Por ello, no demuestra que la estrategia anestésica o el tipo de parto causen mejores resultados.",
+        "practical_implication": "Las gestantes con hipertensión pulmonar grave o NYHA III-IV requieren valoración precoz y seguimiento en equipos multidisciplinares expertos. La elección entre anestesia neuroaxial y general no debe basarse únicamente en esta cohorte observacional.",
+        "source_title": "Pregnancy outcomes of 113 patients with pregnancy complicated with pulmonary hypertension.",
+        "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1080/14767058.2026.2758983",
+        "specialty": "Circulación pulmonar y pericardio",
+        "publication_date": "2026-12-08"
+      },
+      {
+        "title": "Las diferencias por sexo tras TAVI fueron consistentes entre Japón y Francia, con más complicaciones vasculares en mujeres",
+        "what_happened": "El registro retrospectivo multicéntrico TOTO-TAVI analizó 6193 procedimientos TAVI realizados entre 2016 y 2024 en Japón y Francia. Las mujeres, de mayor edad y con anillos y accesos vasculares más pequeños, presentaron más sangrado (3,5% frente a 2,1%) y complicaciones vasculares (2,9% frente a 2,0%), pero menos implante de marcapasos nuevo (12,0% frente a 15,1%) que los hombres. El sexo femenino no se asoció independientemente con desajuste prótesis-paciente grave ni con marcapasos nuevo en el análisis multivariable.",
+        "why_relevant": "La cohorte es grande y aporta información directamente aplicable a la planificación del acceso y a la prevención de complicaciones perioperatorias. El hallazgo de mayor vulnerabilidad vascular en mujeres se mantuvo en dos contextos geográficos con anatomías y patrones de válvulas diferentes. Sin embargo, se trata de un registro retrospectivo, los grupos tenían diferencias basales importantes y el resumen solo comunica resultados a corto plazo; no permite inferir efectos sobre supervivencia o calidad de vida.",
+        "practical_implication": "La planificación pre-TAVI debe incorporar de forma especialmente rigurosa el tamaño del acceso vascular y el riesgo hemorrágico en mujeres. El sexo por sí solo no debe utilizarse para anticipar desajuste prótesis-paciente grave ni para indicar marcapasos.",
+        "source_title": "Sex-specific procedural characteristics and outcomes after transcatheter aortic valve implantation in Japan and France: insights from the TOTO-TAVI registry.",
+        "journal": "Cardiovascular intervention and therapeutics",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s12928-026-01373-0",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-11"
+      },
+      {
+        "title": "Un protocolo perioperatorio escalonado se asoció con menos terapia de reemplazo renal tras implante de asistencia ventricular izquierda",
+        "what_happened": "En una cohorte retrospectiva de 135 receptores de asistencia ventricular izquierda, la introducción de un protocolo que combinó análisis preoperatorio de volemia, soporte con Impella 5.5 en shock cardiogénico SCAI D/E y menor umbral para asistencia temporal del ventrículo derecho se asoció con una reducción de terapia de reemplazo renal postoperatoria del 34,1% al 10,6%. También disminuyó la duración de la hipotensión intraoperatoria, sin diferencias significativas en estancia en UCI ni hospitalaria.",
+        "why_relevant": "La terapia de reemplazo renal tras asistencia ventricular izquierda conlleva elevada morbimortalidad, por lo que la magnitud absoluta de la asociación resulta potencialmente relevante para la práctica perioperatoria. No obstante, el estudio es pequeño, retrospectivo, de antes y después de la implementación, y evalúa un paquete de intervenciones; no permite identificar qué componente explica el efecto ni excluir cambios temporales en selección o cuidados.",
+        "practical_implication": "Los programas de asistencia ventricular pueden considerar protocolos estructurados de optimización de volemia y evaluación temprana del soporte biventricular en pacientes de alto riesgo. La adopción generalizada del paquete requiere validación prospectiva y no debe interpretarse como prueba de eficacia individual de Impella, del análisis de volemia o del soporte derecho temporal.",
+        "source_title": "A Multitiered Strategy to Reduce the Incidence of Postoperative Renal Replacement Therapy After Left Ventricular Assist Device Implantation.",
+        "journal": "ASAIO journal (American Society for Artificial Internal Organs : 1992)",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1097/mat.0000000000002943",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-11"
+      },
+      {
+        "title": "La pericardiectomía en pericarditis constrictiva se asoció con mejoría sintomática, sin diferencia de mortalidad",
+        "what_happened": "Un estudio prospectivo longitudinal de 174 pacientes con pericarditis constrictiva seguidos durante 15 años comunicó que el 72% recibió principalmente pericardiectomía total. El tratamiento quirúrgico se asoció con mejoría significativa de síntomas y menor incidencia de hipertensión pulmonar y ascitis respecto al manejo médico, mientras que la mortalidad fue comparable entre ambos grupos.",
+        "why_relevant": "Aborda una entidad poco frecuente pero potencialmente invalidante y diferencia con claridad un posible beneficio de morbilidad de un beneficio de supervivencia no demostrado. Los síntomas, la ascitis y la hipertensión pulmonar son desenlaces relevantes para la decisión terapéutica. La comparación no fue aleatorizada, por lo que las diferencias de selección clínica entre pacientes operados y no operados pueden explicar parte de los resultados; el resumen no proporciona estimaciones de efecto ni seguimiento diferenciado por estrategia.",
+        "practical_implication": "La pericardiectomía debe valorarse como estrategia dirigida principalmente a aliviar congestión y limitación funcional en pacientes seleccionados con constricción. La información disponible no permite prometer una reducción de mortalidad frente al tratamiento médico.",
+        "source_title": "Exploring Constrictive Pericarditis: A Prospective Longitudinal Study of Cases Over 15 Years in a Tertiary Center.",
+        "journal": "Health science reports",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1002/hsr2.73492",
+        "specialty": "Circulación pulmonar y pericardio",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "La combinación precoz de estatina con alirocumab o ezetimiba mostró señales de beneficio en síndrome coronario agudo, pero con evidencia de eventos escasa",
+        "what_happened": "Un metaanálisis en red de ensayos aleatorizados en adultos con síndrome coronario agudo tratados con estatinas de moderada o alta intensidad comparó monoterapia frente a combinaciones hipolipemiantes. Las combinaciones de estatina de alta intensidad con alirocumab 75 mg cada dos semanas o evolocumab 420 mg cada cuatro semanas mostraron perfiles favorables de reducción de LDL-C. Los análisis directos agrupados sugirieron menor riesgo de infarto no fatal, ictus y eventos cardiovasculares mayores, sin una reducción clara de mortalidad cardiovascular.",
+        "why_relevant": "La intensificación temprana tras un síndrome coronario agudo podría modificar la práctica si consigue mejorar eventos clínicos, y el análisis distingue señales específicas para alirocumab y estatina de intensidad moderada con ezetimiba. Sin embargo, el propio resumen advierte que los análisis de eventos combinaron regímenes heterogéneos, que la evidencia de eventos por pauta fue escasa y que no debe asumirse un efecto uniforme de clase. Los descensos de LDL-C son desenlaces sustitutos y no prueban por sí solos beneficio clínico.",
+        "practical_implication": "La intensificación hipolipemiante debe seguir orientándose al riesgo residual y a los objetivos de LDL-C, sin interpretar este análisis como demostración de reducción de mortalidad con cualquier combinación. Se requieren ensayos con potencia suficiente para eventos clínicos por estrategia concreta.",
+        "source_title": "Network meta-analysis of the efficacy and safety of statin-based combination lipid-lowering strategies in ACS patients receiving moderate- to high-intensity statins.",
+        "journal": "PloS one",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pone.0363978",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-07"
+      },
+      {
+        "title": "Las fracturas osteoporóticas mayores tras trasplante renal se asociaron con hospitalización por insuficiencia cardíaca y peor pronóstico",
+        "what_happened": "En una cohorte retrospectiva de 1262 receptores adultos de trasplante renal, 151 presentaron una fractura osteoporótica mayor durante una mediana de seguimiento de 88,7 meses. Tras la fractura aumentaron la muerte con injerto funcionante, la pérdida de injerto y la hospitalización por insuficiencia cardíaca aguda; para esta última se comunicó una razón de riesgos de 4,229. La mayoría de los episodios de insuficiencia cardíaca correspondieron a fracción de eyección preservada.",
+        "why_relevant": "Identifica una complicación frecuente y potencialmente modificable en receptores de trasplante renal que se asocia con hospitalización por insuficiencia cardíaca, pérdida de injerto y muerte. El análisis trató las fracturas como variable dependiente del tiempo e incorporó análisis de emparejamiento por propensión, lo que fortalece la asociación. Aun así, es una cohorte retrospectiva unicéntrica y la fragilidad, la edad, la pérdida muscular y otras comorbilidades pueden explicar parcialmente la relación; no demuestra que prevenir una fractura reduzca la insuficiencia cardíaca.",
+        "practical_implication": "Tras una fractura osteoporótica mayor en un receptor de trasplante renal se justifica una vigilancia estrecha de congestión e insuficiencia cardíaca, además de una evaluación integral de salud ósea, fragilidad y riesgo de caídas. La prevención de fracturas debe considerarse parte de la atención global, sin atribuirle todavía un beneficio cardiovascular causal demostrado.",
+        "source_title": "Association of fractures with death, graft loss, and heart failure after living-donor kidney transplantation.",
+        "journal": "PloS one",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pone.0364387",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-08"
+      },
+      {
+        "title": "Los marcadores tumorales CA 125 y CEA no añadieron pronóstico independiente al NT-proBNP en disfunción ventricular sin cáncer",
+        "what_happened": "Un análisis retrospectivo de 2207 pacientes sin neoplasia documentada y con fracción de eyección ventricular izquierda inferior al 50% evaluó CEA, CA 19-9, CA 125 y PSA junto con NT-proBNP y troponina ultrasensible. CA 125 y CEA se correlacionaron con biomarcadores de estrés hemodinámico, pero no aportaron información pronóstica independiente tras considerar NT-proBNP y edad. Las elevaciones muy marcadas o crecientes se consideraron motivo para evaluación dirigida.",
+        "why_relevant": "El estudio ayuda a evitar interpretar elevaciones leves de marcadores usados en oncología como evidencia de cáncer oculto en pacientes con insuficiencia cardíaca. Su principal aportación es diagnóstica y de uso racional de pruebas, al mostrar que la información pronóstica se atenúa frente a NT-proBNP y edad. La naturaleza retrospectiva, la selección de pacientes sometidos a coronariografía y la ausencia de detalles sobre seguimiento y causas de muerte en el resumen limitan la generalización.",
+        "practical_implication": "En pacientes con disfunción ventricular sin cáncer conocido, elevaciones moderadas de CA 125 o CEA deben contextualizarse con la carga de insuficiencia cardíaca y NT-proBNP, en lugar de desencadenar automáticamente una búsqueda oncológica indiscriminada. Las concentraciones marcadamente elevadas o en ascenso sí justifican investigación clínica dirigida.",
+        "source_title": "Circulating Tumor Markers in Non-Cancer Patients with Heart Failure and Reduced Ejection Fraction: Association with Cardiac Biomarkers and Mortality.",
+        "journal": "European journal of heart failure",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1093/ejhf/xuag363",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-12"
+      },
+      {
+        "title": "El calcio coronario en TC torácica no sincronizada representa una oportunidad de prevención cardiovascular en oncología, aún sin validación prospectiva",
+        "what_happened": "Una revisión sintetizó la evidencia sobre la notificación sistemática de calcio coronario en TC torácicas no sincronizadas realizadas para estadificación, planificación o seguimiento oncológico. Describe métodos visuales, semicuantitativos, equivalentes a Agatston y automatizados mediante inteligencia artificial, y señala que el calcio coronario se asocia con eventos coronarios y ateroscleróticos posteriores en poblaciones oncológicas.",
+        "why_relevant": "Las TC torácicas ya obtenidas en oncología podrían identificar aterosclerosis coronaria sin radiación ni adquisición adicional, con potencial para mejorar la prevención en supervivientes de cáncer. No obstante, la revisión recalca que la evidencia específica en oncología es predominantemente observacional, que la variabilidad de adquisición limita la equivalencia con el score de calcio dedicado y que las vías asistenciales guiadas por este hallazgo requieren validación prospectiva. Por tanto, no demuestra que informar o tratar según calcio incidental mejore eventos.",
+        "practical_implication": "La notificación estructurada de calcio coronario incidental puede facilitar la identificación de pacientes candidatos a evaluación preventiva cardiovascular individualizada. No debe sustituir la valoración global del riesgo cardiooncológico ni emplearse como marcador de todas las toxicidades cardiovasculares del cáncer o de sus tratamientos.",
+        "source_title": "Systematic reporting of Coronary Artery Calcium (CAC) scoring on non-gated chest CT in cancer patients: a current missing opportunity for improved atherosclerotic cardiovascular risk assessment.",
+        "journal": "Radiology and oncology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.2478/raon-2026-0067",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-09"
+      },
+      {
+        "title": "Inclisirán redujo de forma sostenida el LDL-C en una cohorte real de muy alto riesgo, sin datos de eventos clínicos",
+        "what_happened": "Una cohorte prospectiva unicéntrica de 109 pacientes con riesgo cardiovascular muy alto y control insuficiente de LDL-C con tratamiento de base recibió inclisirán. El LDL-C descendió un 57,9% tras la segunda dosis, un 57,6% tras la cuarta y un 59,2% tras la sexta, en los subconjuntos disponibles en cada medición. La respuesta fue mayor en quienes tenían LDL-C basal más alto y fue similar en pacientes con intolerancia a estatinas y en quienes las toleraban.",
+        "why_relevant": "Aporta datos de efectividad en práctica clínica que son concordantes con una reducción intensa y sostenida de LDL-C, incluidos pacientes con intolerancia a estatinas. Sin embargo, la cohorte es pequeña, unicéntrica, sin grupo comparador y con tamaños decrecientes en las mediciones tardías. El desenlace principal es lipídico; el resumen no comunica infarto, ictus, hospitalización ni mortalidad, por lo que no permite atribuir beneficio cardiovascular clínico a inclisirán en esta población.",
+        "practical_implication": "Inclisirán puede considerarse una opción para reducir LDL-C en pacientes de muy alto riesgo que permanecen fuera de objetivo con el tratamiento disponible o no toleran estatinas. La decisión debe basarse en el objetivo lipídico y en la evidencia disponible, sin presentar la reducción de LDL-C observada en esta cohorte como beneficio demostrado sobre eventos.",
+        "source_title": "PCSK9 silencing in real-world practice: who benefits most from inclisiran? Predictors of LDL-C and Lp(a): response in 109 very-high-risk patients.",
+        "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s00210-026-06172-1",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-10"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-12",
     "generated_at": "2026-12-12T05:54:24.512871+00:00",
     "items": [
