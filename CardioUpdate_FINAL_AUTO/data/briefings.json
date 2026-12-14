@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-14",
+    "generated_at": "2026-12-14T03:52:02.823188+00:00",
+    "items": [
+      {
+        "title": "La estrategia de presión arterial media individualizada en cirugía cardíaca no demostró beneficio y aumentó el sangrado",
+        "what_happened": "El ensayo aleatorizado multicéntrico OPTIPAM asignó a 172 adultos sometidos a cirugía cardíaca electiva con circulación extracorpórea a una presión arterial media individualizada, dentro de ±10% del valor basal preoperatorio durante la cirugía y las primeras 24 horas, o al objetivo estándar de al menos 65 mmHg. El estudio se interrumpió precozmente por el comité de seguridad debido a más complicaciones hemorrágicas en el grupo individualizado. La presión arterial media intraoperatoria fue mayor con la estrategia individualizada (80,6 frente a 75,6 mmHg), pero no pudo determinarse si reducía muerte, lesión renal aguda o complicaciones neurológicas a 7 días.",
+        "why_relevant": "Aporta una señal directa de seguridad procedente de un ensayo aleatorizado sobre una práctica potencialmente modificable en el perioperatorio cardíaco. La interrupción temprana, el tamaño muestral reducido y la imposibilidad de establecer el efecto sobre el desenlace clínico compuesto limitan cualquier conclusión de eficacia; sin embargo, el exceso de sangrado desaconseja asumir que elevar la presión arterial hacia el basal es inocuo.",
+        "practical_implication": "El equipo perioperatorio debería mantener los objetivos convencionales de presión arterial media salvo indicaciones individualizadas bien justificadas y evitar adoptar objetivos cercanos al basal como estrategia rutinaria de protección renal o neurológica. La decisión debe ponderar especialmente la exposición a vasopresores y el riesgo hemorrágico.",
+        "source_title": "Individualized Mean Arterial Pressure during Cardiac Surgery: The OPTIPAM Randomized Clinical Trial.",
+        "journal": "Anesthesiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1097/aln.0000000000006471",
+        "specialty": "Hipertensión arterial",
+        "publication_date": "2026-12-14"
+      },
+      {
+        "title": "La interrupción transitoria de aficamten en miocardiopatía hipertrófica obstructiva no mostró un rebote clínico diferenciado",
+        "what_happened": "Un análisis de los participantes de SEQUOIA-HCM y de la reiniciación en FOREST-HCM evaluó la suspensión de aficamten tras 24 semanas de tratamiento en 282 pacientes con miocardiopatía hipertrófica obstructiva sintomática. Tras cuatro semanas de lavado, los gradientes en reposo y con Valsalva y la clase funcional NYHA fueron similares a los basales. En quienes habían recibido aficamten, la puntuación KCCQ-CSS disminuyó moderadamente y el NT-proBNP aumentó respecto al basal; tres eventos cardíacos reflejaron recurrencia de síntomas. La reiniciación se asoció con mejorías similares a las observadas antes de la interrupción.",
+        "why_relevant": "El estudio aborda una situación frecuente en la práctica, como la necesidad de suspender temporalmente un inhibidor de miosina. La ausencia de una señal de rebote clínico a corto plazo, bajo vigilancia estrecha de un ensayo, es útil para la planificación terapéutica. Su interpretación se limita a una interrupción de cuatro semanas, a participantes seleccionados de ensayos clínicos y a un análisis de extensión; el resumen no permite valorar la seguridad de suspensiones más prolongadas o en contextos asistenciales menos monitorizados.",
+        "practical_implication": "El especialista puede considerar que una interrupción breve, con seguimiento clínico y ecocardiográfico apropiado, no obligatoriamente produce un fenómeno de rebote. Debe anticiparse la posible reaparición de síntomas obstructivos y planificarse la reiniciación según el protocolo y la situación clínica.",
+        "source_title": "Outcomes Following Temporary Interruption and Reinitiation of Aficamten in Patients with Obstructive Hypertrophic Cardiomyopathy.",
+        "journal": "The American journal of cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.amjcard.2026.12.022",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-12"
+      },
+      {
+        "title": "La penetrancia de miocardiopatía en portadores familiares de variantes truncantes de TTN fue sustancial desde los 30 años",
+        "what_happened": "Un estudio transversal de 131 personas de 54 familias con una variante patogénica o probablemente patogénica de TTN encontró penetrancia de miocardiopatía a partir de los 30 años del 55% en portadores de variantes probablemente patogénicas y del 50% en portadores de variantes patogénicas, frente al 6% en familiares no portadores. Predominó la miocardiopatía dilatada. La penetrancia fue mayor en varones, familiares de primer grado y personas con antecedentes de una posible etiología secundaria de miocardiopatía dilatada; la edad de diagnóstico osciló entre 19 y 77 años.",
+        "why_relevant": "Los resultados respaldan la utilidad clínica de un enfoque de cribado familiar guiado inicialmente por genética, incluso cuando la variante se clasifica como probablemente patogénica. La aplicabilidad está limitada por el tamaño muestral, el diseño transversal, la procedencia de un único centro y la posible influencia de causas secundarias; por tanto, no define por sí solo intervalos ni edades óptimas de seguimiento, especialmente en menores.",
+        "practical_implication": "La evaluación de familiares de portadores de variantes truncantes de TTN debería integrar el resultado genético con sexo, grado de parentesco, edad y posibles desencadenantes o causas secundarias. Los familiares portadores requieren vigilancia clínica estructurada, sin asumir que una clasificación de probable patogenicidad implica riesgo despreciable.",
+        "source_title": "Penetrance of cardiomyopathies in families with (likely) pathogenic titin variants.",
+        "journal": "Netherlands heart journal : monthly journal of the Netherlands Society of Cardiology and the Netherlands Heart Foundation",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1007/s12471-026-02100-3",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-11"
+      },
+      {
+        "title": "La descompensación sistémica identificó mayor mortalidad precoz que la destrucción anatómica aislada en endocarditis infecciosa quirúrgica",
+        "what_happened": "Un análisis secundario de dos cohortes públicas GIROC incluyó 4.285 pacientes en la cohorte de desarrollo y 930 en una segunda cohorte, todos intervenidos por endocarditis infecciosa. La mortalidad precoz fue mayor con descompensación aislada —insuficiencia cardíaca, shock, intubación preoperatoria o balón de contrapulsación— que con destrucción anatómica aislada —absceso, fístula, pseudoaneurisma o perforación valvular—. Los riesgos relativos ajustados fueron 1,67 y 2,99 en las dos cohortes, respectivamente. La descompensación avanzada se asoció con un riesgo aún mayor frente a la ausencia de descompensación registrada.",
+        "why_relevant": "El tamaño de las cohortes y la replicación en una segunda base apoyan que la gravedad fisiológica preoperatoria aporta información pronóstica relevante en pacientes quirúrgicos con endocarditis. No obstante, se trata de un análisis observacional, disponible como prepublicación, y la agrupación propuesta no mejoró de forma concluyente la predicción más allá de sus componentes clínicos individuales.",
+        "practical_implication": "La valoración de endocarditis candidata a cirugía debería describir y priorizar explícitamente la descompensación hemodinámica y respiratoria, además de la extensión anatómica. Los hallazgos no demuestran que una estrategia terapéutica concreta reduzca este exceso de riesgo, pero refuerzan la necesidad de evaluación precoz por un equipo multidisciplinario.",
+        "source_title": "Clinical profiles of anatomic destruction and systemic decompensation in surgical infective endocarditis Secondary analysis of two public GIROC cohorts",
+        "journal": "",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.21203/rs.3.rs-11584877/v1",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-11"
+      },
+      {
+        "title": "La insuficiencia tricuspídea mantuvo una elevada carga de hospitalización y una tasa muy baja de intervención en España",
+        "what_happened": "Un estudio poblacional español de altas hospitalarias entre 2016 y 2022 identificó 232.621 hospitalizaciones relacionadas con insuficiencia tricuspídea. Solo 696 pacientes en la región analizada y 6.200 en el resto de España recibieron una intervención; la gran mayoría fueron procedimientos quirúrgicos. La adopción de intervenciones transcatéter fue baja y mostró heterogeneidad regional, claramente inferior a la observada con TAVI como referencia de implantación tecnológica.",
+        "why_relevant": "La magnitud nacional de la cohorte documenta una brecha asistencial potencialmente relevante en una valvulopatía asociada con carga hospitalaria considerable. El trabajo es descriptivo y basado en registros administrativos: no permite determinar gravedad ecocardiográfica, indicación individual, síntomas, mortalidad ni si las diferencias de intervención son inapropiadas. El resumen tampoco proporciona el estimador completo del análisis multivariable.",
+        "practical_implication": "Los programas de valvulopatías deberían revisar los circuitos de detección, derivación y evaluación multidisciplinaria de la insuficiencia tricuspídea, particularmente ante disparidades territoriales. Los datos no justifican intervenir más indiscriminadamente, sino asegurar una evaluación oportuna de candidatos potenciales a reparación o reemplazo.",
+        "source_title": "Burden and management patterns in tricuspid regurgitation: a comparative nationwide population-based study.",
+        "journal": "Acta cardiologica",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1080/00015385.2026.2776271",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-12"
+      },
+      {
+        "title": "La revisión de prevención secundaria del ictus reafirma el objetivo de LDL-C inferior a 70 mg/dL como el único sustentado por un ensayo específico",
+        "what_happened": "Una revisión sobre reducción lipídica tras ictus isquémico señala que las estatinas siguen siendo la base terapéutica y que ezetimiba e inhibidores de PCSK9 aportan reducción adicional de LDL-C y beneficio cardiovascular cuando no se alcanzan objetivos. Según la revisión, un LDL-C inferior a 70 mg/dL es el único objetivo respaldado por un ensayo aleatorizado específico de desenlaces tras ictus. Inclisiran e inhibición oral de PCSK9 amplían las opciones, pero sus datos de desenlaces permanecen pendientes.",
+        "why_relevant": "Resume una cuestión de alta frecuencia y relevancia pronóstica en prevención vascular secundaria, distinguiendo opciones con evidencia de desenlaces de las que solo tienen reducción lipídica demostrada. Es una revisión, no un estudio nuevo de eficacia comparativa, y el resumen no aporta métodos de búsqueda ni estimaciones cuantitativas de los ensayos; por ello no permite inferir superioridad entre estrategias ni nuevos objetivos universales más bajos.",
+        "practical_implication": "La intensificación con ezetimiba o inhibición de PCSK9 debe considerarse cuando las estatinas no permiten alcanzar el objetivo o no se toleran, dentro de una estrategia individualizada de prevención secundaria. No debería atribuirse a inclisiran ni a terapias dirigidas a apoC-III o lipoproteína(a) un beneficio clínico postictus que el resumen indica aún incierto o pendiente.",
+        "source_title": "Lipid lowering in secondary prevention of ischemic stroke.",
+        "journal": "Current opinion in neurology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1097/wco.0000000000001542",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-10"
+      },
+      {
+        "title": "La evidencia contemporánea sobre colchicina en enfermedad coronaria sigue siendo inconsistente",
+        "what_happened": "Una revisión de ensayos contemporáneos de colchicina en enfermedad coronaria resume que LoDoCo2 y COLCOT comunicaron reducción de eventos cardiovasculares mayores en enfermedad coronaria crónica y tras infarto de miocardio, respectivamente. En contraste, COPS no mostró reducción estadísticamente significativa de su desenlace primario y CLEAR-SYNERGY no comunicó beneficio cardiovascular significativo.",
+        "why_relevant": "La discrepancia entre ensayos es clínicamente importante porque impide trasladar de forma acrítica resultados positivos a todos los pacientes con enfermedad coronaria. La revisión identifica incertidumbre de generalización y posibles subgrupos de interés, pero no aporta en el resumen estimaciones de efecto, criterios de selección, evaluación de seguridad ni un metaanálisis; por tanto, no establece qué pacientes se benefician netamente.",
+        "practical_implication": "La colchicina no debería considerarse un complemento uniforme de la prevención secundaria coronaria basándose solo en ensayos positivos aislados. Su utilización requiere valorar la evidencia discordante, las contraindicaciones y la incertidumbre sobre los subgrupos que podrían obtener beneficio clínico.",
+        "source_title": "Colchicine in Coronary Artery Disease: From Promising Trials to Uncertain Clinical Practice.",
+        "journal": "Cureus",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.7759/cureus.120866",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-08"
+      },
+      {
+        "title": "La seguridad alimentaria y la asistencia alimentaria se asociaron con menor riesgo cardiovascular en mujeres posmenopáusicas",
+        "what_happened": "Una emulación retrospectiva de ensayo objetivo en 41.227 mujeres posmenopáusicas de la cohorte observacional Women's Health Initiative, libres de enfermedad cardiovascular al inicio analítico, evaluó seguridad alimentaria y asistencia alimentaria. Durante aproximadamente 24 años se registraron 6.037 eventos cardiovasculares. Tras ponderación por probabilidad inversa de tratamiento, la seguridad alimentaria se asoció con menor riesgo cardiovascular, con un hazard ratio de 0,65 (IC 95% 0,47-0,89), y la asistencia alimentaria con un hazard ratio de 0,47 (IC 95% 0,46-0,48).",
+        "why_relevant": "El gran tamaño muestral, el seguimiento prolongado y los desenlaces cardiovasculares y de mortalidad hacen visible un determinante social relevante para la prevención en mujeres mayores. Aun usando ponderación estadística, el diseño observacional no elimina confusión residual, sesgos de selección o cambios en exposición y covariables durante el seguimiento; las asociaciones no prueban que la asistencia alimentaria cause la reducción de eventos.",
+        "practical_implication": "La evaluación cardiovascular preventiva puede incorporar la inseguridad alimentaria como factor social que condiciona dieta, adherencia y riesgo. Las intervenciones de apoyo nutricional y la coordinación con recursos comunitarios son razonables desde la atención integral, sin presentar este estudio como prueba de eficacia causal de un programa específico.",
+        "source_title": "Associations of food security and food assistance with cardiovascular morbidity and mortality among postmenopausal women from the women's health initiative.",
+        "journal": "Journal of epidemiology and community health",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1136/jech-2026-226762",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-12"
+      },
+      {
+        "title": "La alternancia mensual entre aspirina y clopidogrel mejoró síntomas gastrointestinales y adherencia, pero no demostró seguridad cardiovascular",
+        "what_happened": "Un estudio retrospectivo no aleatorizado comparó en 160 pacientes mayores con enfermedad coronaria estable la alternancia mensual de aspirina con clopidogrel frente a doble antiagregación continua durante seis meses. El grupo con alternancia presentó menor empeoramiento de síntomas gastrointestinales, menos eventos gastrointestinales totales y mayor puntuación de adherencia. Se produjeron tres eventos cardiovasculares mayores en cada grupo, pero los propios autores señalan que el estudio carecía de potencia para establecer no inferioridad cardiovascular.",
+        "why_relevant": "El trabajo examina un problema práctico frecuente, la intolerancia gastrointestinal que conduce a abandono del tratamiento antiagregante. Sin embargo, la pauta evaluada no es doble antiagregación convencional continua, la asignación no fue aleatorizada, la muestra y el seguimiento son escasos y el desenlace cardiovascular fue demasiado infrecuente para evaluar seguridad. La mejoría de síntomas y adherencia no equivale a eficacia isquémica demostrada.",
+        "practical_implication": "La alternancia mensual de aspirina y clopidogrel no debe sustituir a los esquemas antiagregantes establecidos para indicaciones que requieren doble antiagregación. Ante intolerancia gastrointestinal, el clínico debería revisar la indicación y duración de la antiagregación, las causas tratables y las alternativas con evidencia antes de modificar el régimen.",
+        "source_title": "The effect of alternating use of enteric-coated aspirin and clopidogrel on gastrointestinal symptoms and patient compliance in elderly patients with coronary heart disease.",
+        "journal": "Pakistan journal of pharmaceutical sciences",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.36721/PJPS/2026.40.17106.1",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2027"
+      },
+      {
+        "title": "Las guías internacionales amplían el papel de la angiografía por tomografía computarizada coronaria desde la angina hacia la prevención",
+        "what_happened": "Una revisión comparó recomendaciones de sociedades de Norteamérica, Europa, Reino Unido, Australia, China y Japón sobre angiografía por tomografía computarizada coronaria. Describe una convergencia creciente hacia su uso como estrategia de primera línea en pacientes apropiados, no solo para el diagnóstico de dolor torácico estable, sino también para caracterizar aterosclerosis, estratificar riesgo e informar el tratamiento preventivo.",
+        "why_relevant": "La síntesis refleja un cambio de enfoque clínico desde la evaluación centrada en angina hacia la identificación anatómica de enfermedad aterosclerótica para orientar prevención. No aporta resultados nuevos de pacientes ni cuantifica rendimiento diagnóstico, eventos, daño por radiación, costes o consecuencias terapéuticas; además, las recomendaciones difieren entre jurisdicciones. Por ello, no demuestra que ampliar el uso de la técnica mejore por sí mismo el pronóstico.",
+        "practical_implication": "La angiografía por tomografía computarizada coronaria puede considerarse dentro de las vías diagnósticas y de estratificación de riesgo en pacientes seleccionados, vinculando los hallazgos de placa a intervenciones preventivas basadas en evidencia. La elección debe conservar una selección clínica adecuada y considerar disponibilidad, calidad de imagen y recomendaciones locales.",
+        "source_title": "From Angina to Prevention: The Global Evolution of Guidelines for Coronary CT Angiography.",
+        "journal": "JACC. Cardiovascular imaging",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.jcmg.2026.09.021",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-10"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-13",
     "generated_at": "2026-12-13T04:23:42.172739+00:00",
     "items": [
