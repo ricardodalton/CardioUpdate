@@ -1,5 +1,122 @@
 [
   {
+    "date": "2026-12-16",
+    "generated_at": "2026-12-16T04:38:52.260988+00:00",
+    "items": [
+      {
+        "title": "Actualización de la guía AHA/ACC 2026 para el manejo de la miocardiopatía hipertrófica",
+        "what_happened": "La guía conjunta AHA/ACC/AMSSM/HRS/PACES/SCMR de 2026 actualizó las recomendaciones para el manejo de la miocardiopatía hipertrófica, incorporando una búsqueda sistemática de la literatura publicada hasta mayo de 2023.",
+        "why_relevant": "Una guía multidisciplinaria puede afectar la evaluación diagnóstica, la estratificación de riesgo y el tratamiento de una enfermedad asociada con insuficiencia cardíaca, fibrilación auricular y muerte súbita. Sin embargo, el resumen no especifica cuáles recomendaciones cambiaron, sus clases o niveles de evidencia, por lo que no permite identificar modificaciones concretas de la práctica.",
+        "practical_implication": "El clínico debería revisar el documento completo antes de modificar protocolos de evaluación, prevención de muerte súbita o tratamiento de la miocardiopatía hipertrófica.",
+        "source_title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+        "journal": "Circulation",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1161/cir.0000000000001499",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-14"
+      },
+      {
+        "title": "La minitoracotomía en la reoperación mitral se asoció con menor mortalidad a 30 días que la esternotomía media",
+        "what_happened": "Un metaanálisis de 15 estudios comparativos y 4.601 pacientes sometidos a cirugía mitral tras esternotomía previa encontró que la minitoracotomía se asoció con menor mortalidad a 30 días que la esternotomía media (OR 0,55; IC 95% 0,38-0,78). También se asoció con estancias hospitalaria y en UCI más cortas, menor insuficiencia renal y menor duración de ventilación mecánica. No se observaron diferencias significativas en ictus, infección, tiempos operatorios ni tiempos de pinzamiento o circulación extracorpórea.",
+        "why_relevant": "La mortalidad temprana y la insuficiencia renal son desenlaces relevantes en una población de alto riesgo, por lo que los hallazgos pueden influir en la planificación de la reintervención mitral. No obstante, los propios autores califican de baja la calidad metodológica de los estudios incluidos; el resumen no permite establecer el grado de confusión por selección de pacientes o experiencia del centro. Además, el incremento de transfusión comunicado para la minitoracotomía exige una interpretación cuidadosa del balance riesgo-beneficio.",
+        "practical_implication": "La minitoracotomía puede considerarse una alternativa viable en centros con experiencia para pacientes seleccionados que requieren reoperación mitral, pero no demuestra por sí sola superioridad causal frente a la esternotomía.",
+        "source_title": "Comparison of Minimally Invasive Thoracotomy versus Median Sternotomy Technique for Redo Mitral Valve Surgery: A Systematic Review and Meta-Analysis with Grading of Recommendations Assessment, Development, and Evaluation-based Certainty of Evidence.",
+        "journal": "Annals of African medicine",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.4103/aam.aam_1178_26",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-13"
+      },
+      {
+        "title": "En adultos con cardiopatía congénita y aterosclerosis, los eventos cardiovasculares fueron más frecuentes pese a menos factores de riesgo convencionales",
+        "what_happened": "Un análisis de datos administrativos alemanes comparó adultos con cardiopatía congénita y enfermedad aterosclerótica con controles emparejados por edad, sexo y utilización ambulatoria. Los adultos con cardiopatía congénita tuvieron menor prevalencia de obesidad, tabaquismo y diabetes, pero presentaron más eventos cardiovasculares mayores que los controles (65,1% frente a 59,6%) y a edades más tempranas; la diferencia estuvo impulsada principalmente por ictus. El infarto de miocardio no aumentó.",
+        "why_relevant": "El estudio plantea que la valoración convencional del riesgo aterosclerótico puede infravalorar mecanismos específicos de ictus en adultos con cardiopatía congénita. El desenlace compuesto y el tamaño de la cohorte aportan relevancia clínica, pero se trata de una población seleccionada con enfermedad aterosclerótica ya codificada en datos de reclamaciones; el diseño observacional no identifica mecanismos ni demuestra que una estrategia preventiva concreta reduzca eventos.",
+        "practical_implication": "En adultos con cardiopatía congénita y aterosclerosis, el clínico debería valorar el riesgo vascular, especialmente el riesgo de ictus, sin asumir que una carga menor de factores convencionales implica menor riesgo residual.",
+        "source_title": "Reversing the Lens: A mismatch between cardiovascular risk and clinical events in adults with congenital heart disease and atherosclerosis.",
+        "journal": "International journal of cardiology",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.ijcard.2026.135148",
+        "specialty": "Cardiopatías congénitas del adulto y cardiología del deporte",
+        "publication_date": "2026-12-15"
+      },
+      {
+        "title": "Tras CABG, la doble antiagregación basada en ticagrelor no redujo MACE en SCA y aumentó el sangrado mayor",
+        "what_happened": "Una revisión de la evidencia sobre antiagregación tras cirugía de revascularización coronaria resume que, en el ensayo TACSI, 12 meses de doble antiagregación basada en ticagrelor después de CABG por síndrome coronario agudo no redujeron los eventos cardiovasculares mayores y aumentaron el sangrado mayor. La revisión señala que la aspirina continúa siendo el tratamiento habitual y que la evidencia para intensificar la antiagregación en enfermedad coronaria estable es menos definida.",
+        "why_relevant": "El hallazgo afecta directamente la elección de tratamiento antitrombótico tras CABG por síndrome coronario agudo, al cuestionar un beneficio clínico neto de prolongar una estrategia más intensa. La limitación es que este artículo es una revisión y el resumen no aporta cifras del ensayo TACSI, sus definiciones de sangrado ni detalles de la población; por tanto, la aplicabilidad individual debe contrastarse con el ensayo original y las guías vigentes.",
+        "practical_implication": "La elección entre aspirina y doble antiagregación tras CABG debería individualizarse según indicación quirúrgica, riesgo isquémico y riesgo hemorrágico, evitando asumir que ticagrelor más aspirina mejora los desenlaces clínicos en todos los pacientes con síndrome coronario agudo.",
+        "source_title": "Antiplatelet Therapy Following CABG: Current Evidence and Clinical Considerations.",
+        "journal": "Cardiology in review",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1097/crd.0000000000001566",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-15"
+      },
+      {
+        "title": "La angio-TC coronaria mejoró el consenso terapéutico en SCASEST con bypass previo",
+        "what_happened": "En un análisis del estudio BYPASS-CTCA, 50 cardiólogos intervencionistas evaluaron 150 casos de síndrome coronario agudo sin elevación del ST en pacientes con CABG previo. Con la información clínica sola, la concordancia sobre la estrategia de manejo fue baja (κ=0,14; IC 95% 0,11-0,17). Tras revisar la angio-TC coronaria, la concordancia pasó a ser moderada (κ=0,53; IC 95% 0,48-0,58).",
+        "why_relevant": "La evaluación invasiva tras CABG puede ser técnicamente compleja y no siempre conduce a intervención; una prueba que mejora la selección y la concordancia clínica podría hacer más dirigida la angiografía invasiva. Sin embargo, este análisis mide decisiones de especialistas mediante viñetas y concordancia, no mortalidad, infarto, sangrado ni resultados centrados en pacientes. El resumen tampoco proporciona el tamaño del efecto sobre angiografías evitadas.",
+        "practical_implication": "La angio-TC coronaria puede considerarse como herramienta de apoyo para planificar la angiografía en pacientes seleccionados con SCASEST y CABG previo, pero todavía se requieren ensayos prospectivos que demuestren beneficio en desenlaces clínicos.",
+        "source_title": "Computed tomography coronary angiography to facilitate clinical decision-making and selective invasive angiography in patients with prior bypass grafting presenting with acute coronary syndromes.",
+        "journal": "Heart (British Cardiac Society)",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1136/heartjnl-2025-326961",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-14"
+      },
+      {
+        "title": "La mayoría de los adultos estadounidenses con diabetes sin ASCVD declarada permaneció por encima de las metas lipídicas de 2026",
+        "what_happened": "Un análisis transversal seriado de NHANES, con 3.045 adultos de 40 a 75 años con diabetes y sin enfermedad cardiovascular aterosclerótica autodeclarada, estimó que el cumplimiento de objetivos de LDL-C aumentó de 9,2% en 1999-2006 a 22,8% en 2021-2023. El uso de fármacos hipolipemiantes aumentó de 36,7% a 54,8%, pero se estimó que 17,2 millones de adultos permanecían por encima del objetivo de LDL-C en el periodo más reciente.",
+        "why_relevant": "Cuantifica una brecha persistente y potencialmente amplia en prevención primaria de alto riesgo, pese a una mayor utilización de tratamiento. Su relevancia es poblacional y de mejora asistencial, no de eficacia terapéutica: aplica retrospectivamente metas de 2026, depende de enfermedad cardiovascular autodeclarada y, por su diseño transversal, no permite atribuir causalmente las tendencias a una intervención ni valorar eventos clínicos.",
+        "practical_implication": "Los equipos clínicos deberían reforzar la identificación de personas con diabetes y riesgo adicional que no alcanzan objetivos lipídicos, verificando adherencia, intensidad terapéutica y causas de ausencia de tratamiento antes de intensificarlo.",
+        "source_title": "Trends in Attainment of 2026 Lipid Goals Among US Adults With Diabetes and No Self-Reported ASCVD, 1999-2023.",
+        "journal": "Diabetes, obesity & metabolism",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1111/dom.71671",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-14"
+      },
+      {
+        "title": "La angio-TC coronaria sobreestimó con frecuencia la gravedad de la estenosis frente a la angiografía invasiva en candidatos a artroplastia",
+        "what_happened": "En una cohorte retrospectiva de candidatos a artroplastia de cadera o rodilla, 779 pacientes tuvieron registros vinculados de angio-TC coronaria y angiografía invasiva. La diferencia mediana entre la máxima estenosis por ambas técnicas fue de 19 puntos porcentuales. Entre quienes no tuvieron enfermedad coronaria significativa en la angiografía, 89,6% habían presentado una estenosis de al menos 70% en la angio-TC. De 784 pacientes sometidos a angiografía, 150 recibieron PCI y la incidencia de eventos cardiovasculares mayores a 90 días fue de 0,64%.",
+        "why_relevant": "La discrepancia puede conducir a angiografía, PCI y retraso de una cirugía no cardíaca electiva; por ello tiene implicaciones para evitar una cascada diagnóstica e intervencionista potencialmente innecesaria. Sin embargo, se trata de una cohorte retrospectiva sometida a un protocolo institucional y seleccionada para angiografía tras evaluación cardiológica. No permite determinar la exactitud diagnóstica en todos los candidatos quirúrgicos ni si una estrategia diferente mejora desenlaces perioperatorios.",
+        "practical_implication": "Ante una angio-TC con estenosis grave en la evaluación preoperatoria, la decisión de angiografía o revascularización debería integrar síntomas, riesgo clínico y objetivo de la prueba, sin basarse únicamente en el porcentaje de estenosis informado por tomografía.",
+        "source_title": "Discordance Between Coronary CT and Invasive Angiography Before Hip or Knee Arthroplasty.",
+        "journal": "Orthopaedic surgery",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1111/os.70484",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-14"
+      },
+      {
+        "title": "La lesión miocárdica tras una segunda dosis de refuerzo mRNA-1273 fue leve y transitoria en una cohorte de trabajadores",
+        "what_happened": "En una cohorte prospectiva de 498 trabajadores hospitalarios monitorizados tras una segunda dosis de refuerzo de mRNA-1273, 12 participantes presentaron lesión miocárdica definida por elevación de troponina T de alta sensibilidad: 2,4% global y 3,8% entre las mujeres; no se registraron casos en los hombres. Las elevaciones fueron leves, alcanzaron su máximo a las 48-72 horas y aproximadamente la mitad se normalizó antes de las 72 horas. No se observaron eventos cardiovasculares mayores durante 30 días.",
+        "why_relevant": "El estudio aporta vigilancia activa con medición seriada de troponina y describe una señal de lesión subclínica, pero no demuestra miocarditis clínica ni daño miocárdico persistente. La cohorte fue pequeña, joven y formada por trabajadores; el seguimiento fue de solo 30 días. La ausencia de eventos y el carácter de biomarcador impiden inferir repercusión pronóstica o modificar por sí solos las recomendaciones de vacunación.",
+        "practical_implication": "Ante síntomas compatibles tras vacunación, la evaluación clínica debe guiarse por síntomas, ECG, biomarcadores e imagen según corresponda; estos datos no justifican el cribado sistemático de troponina en personas asintomáticas.",
+        "source_title": "Transient myocardial injury after second mRNA-1273 booster vaccination: a prospective cohort study.",
+        "journal": "Vaccine",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.vaccine.2026.129442",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-10"
+      },
+      {
+        "title": "La farmacovigilancia detectó una señal de miocarditis/pericarditis con antraciclinas e inhibidores de PD-1, pero no demuestra toxicidad por exposición concomitante",
+        "what_happened": "Un análisis de 48 trimestres de la base espontánea FDA FAERS/AEMS identificó 4.136 notificaciones que mencionaban antraciclinas e inhibidores de PD-1. Hubo una señal de desproporcionalidad para miocarditis/pericarditis en 224 notificaciones (Ω=1,424; límite inferior de credibilidad del 95%, 1,229; OR de interacción ajustado 1,59; IC 95% 1,33-1,91), sin señal estable para insuficiencia cardíaca o miocardiopatía. Solo 86 notificaciones tenían fechas completas; 81 documentaban periodos de tratamiento solapados, pero únicamente 14 eventos ocurrieron durante dicho solapamiento.",
+        "why_relevant": "La miocarditis asociada a inmunoterapia puede ser grave y la señal plantea una posible interacción clínicamente importante con exposición a antraciclinas. No obstante, las notificaciones espontáneas no proporcionan incidencia, no controlan adecuadamente la confusión y no establecen causalidad. La falta de fechas en la mayoría de los reportes y el hecho de que muchos eventos ocurrieran después de finalizar el solapamiento terapéutico limitan de forma sustancial la interpretación.",
+        "practical_implication": "En pacientes expuestos a ambas clases terapéuticas, la vigilancia cardiovascular debe basarse en la evaluación cardiooncológica individual y en los protocolos de inmunotoxicidad; la señal requiere confirmación en cohortes longitudinales con fechas de tratamiento y eventos validadas.",
+        "source_title": "Does co-reporting reflect co-exposure? Temporal support for anthracycline-PD-1 inhibitor myocarditis/pericarditis signals in FDA spontaneous reports, 2014-2026.",
+        "journal": "International journal of cardiology",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1016/j.ijcard.2026.135144",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-15"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "ai"
+  },
+  {
     "date": "2026-12-15",
     "generated_at": "2026-12-15T07:05:24.428385+00:00",
     "items": [
