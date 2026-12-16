@@ -1,5 +1,13 @@
 [
   {
+    "id": "aha-acc-hcm-2026",
+    "title": "Guía AHA/ACC 2026 sobre miocardiopatía hipertrófica",
+    "area": "Miocardiopatías y miocarditis",
+    "date": "2026-12-14",
+    "summary": "Reafirma y reemplaza la guía de 2024 sin cambiar las recomendaciones formales. Se actualizó el mensaje clave n.º 6 para incluir los inhibidores de la miosina cardíaca aprobados recientemente.",
+    "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-hypertrophic-cardiomyopathy"
+  },
+  {
     "id": "esc-hf-2026",
     "title": "2026 ESC Guidelines for the management of heart failure",
     "area": "Insuficiencia cardíaca",
