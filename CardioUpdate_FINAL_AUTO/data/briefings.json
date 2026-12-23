@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T16:52:14.519482+00:00",
+    "items": [
+      {
+        "title": "Effect of ivabradine on exercise capacity in heart failure patients with reduced ejection fraction: a multicentre randomised controlled trial.",
+        "what_happened": "Se detectó una publicación reciente en Open heart durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Effect of ivabradine on exercise capacity in heart failure patients with reduced ejection fraction: a multicentre randomised controlled trial.",
+        "journal": "Open heart",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1136/openhrt-2026-004612",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-12-21"
+      },
+      {
+        "title": "Percutaneous Coronary Intervention Versus Conservative Management for Spontaneous Coronary Artery Dissection: A Systematic Review of Treatment Selection, Procedural Complications, and Clinical Outcomes",
+        "what_happened": "Se detectó una publicación reciente en Cureus durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Percutaneous Coronary Intervention Versus Conservative Management for Spontaneous Coronary Artery Dissection: A Systematic Review of Treatment Selection, Procedural Complications, and Clinical Outcomes",
+        "journal": "Cureus",
+        "source_database": "Europe PMC",
+        "url": "https://europepmc.org/article/PMC/PMC13890389",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-22"
+      },
+      {
+        "title": "Evaluating Digital Interventions for Physical Activity in Cardiovascular Disease: Systematic Review, Network Meta-Analysis, and Exploratory Component Network Meta-Analysis of Behavior Change Techniques.",
+        "what_happened": "Se detectó una publicación reciente en Journal of medical Internet research durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Evaluating Digital Interventions for Physical Activity in Cardiovascular Disease: Systematic Review, Network Meta-Analysis, and Exploratory Component Network Meta-Analysis of Behavior Change Techniques.",
+        "journal": "Journal of medical Internet research",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.2196/105113",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-22"
+      },
+      {
+        "title": "Personalized Blood Pressure Targets Based on Brain Autoregulation Versus Standard Targets After Cardiac Arrest: Systematic Review of Survival and Neurological Prognosis",
+        "what_happened": "Se detectó una publicación reciente en Cureus durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Personalized Blood Pressure Targets Based on Brain Autoregulation Versus Standard Targets After Cardiac Arrest: Systematic Review of Survival and Neurological Prognosis",
+        "journal": "Cureus",
+        "source_database": "Europe PMC",
+        "url": "https://europepmc.org/article/PMC/PMC13893017",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-22"
+      },
+      {
+        "title": "Angiography-derived versus wire-based physiological guidance for intermediate coronary stenoses: a systematic review and meta-analysis of randomized trials",
+        "what_happened": "Se detectó una publicación reciente en Frontiers in cardiovascular medicine durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Angiography-derived versus wire-based physiological guidance for intermediate coronary stenoses: a systematic review and meta-analysis of randomized trials",
+        "journal": "Frontiers in cardiovascular medicine",
+        "source_database": "Europe PMC",
+        "url": "https://europepmc.org/article/PMC/PMC13889760",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-22"
+      },
+      {
+        "title": "Association of left ventriculo-arterial coupling and myocardial work efficiency with 30-day mortality in septic shock: a secondary analysis of a prospective study.",
+        "what_happened": "Se detectó una publicación reciente en Anaesthesia and intensive care durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Association of left ventriculo-arterial coupling and myocardial work efficiency with 30-day mortality in septic shock: a secondary analysis of a prospective study.",
+        "journal": "Anaesthesia and intensive care",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1177/0310057x261511955",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-22"
+      },
+      {
+        "title": "Bicuspid aortic valve morphology and mortality after transcatheter aortic valve replacement: adjusted survival and cause-specific analysis of a prospective Asian cohort.",
+        "what_happened": "Se detectó una publicación reciente en Open heart durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Bicuspid aortic valve morphology and mortality after transcatheter aortic valve replacement: adjusted survival and cause-specific analysis of a prospective Asian cohort.",
+        "journal": "Open heart",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1136/openhrt-2026-004478",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-21"
+      },
+      {
+        "title": "Endothelial Activation and Stress Index and Adverse Outcomes After Successful Percutaneous Coronary Intervention for Chronic Total Occlusion: A Cohort Study.",
+        "what_happened": "Se detectó una publicación reciente en The Kaohsiung journal of medical sciences durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Endothelial Activation and Stress Index and Adverse Outcomes After Successful Percutaneous Coronary Intervention for Chronic Total Occlusion: A Cohort Study.",
+        "journal": "The Kaohsiung journal of medical sciences",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/kjm2.70336",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-20"
+      },
+      {
+        "title": "Seasonal trends in cardiovascular magnetic resonance phenotypes in acute myocarditis: a retrospective analysis of clinical outcomes and imaging biomarkers.",
+        "what_happened": "Se detectó una publicación reciente en Open heart durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Seasonal trends in cardiovascular magnetic resonance phenotypes in acute myocarditis: a retrospective analysis of clinical outcomes and imaging biomarkers.",
+        "journal": "Open heart",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1136/openhrt-2026-004355",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-21"
+      },
+      {
+        "title": "Sex-Specific Long-Term Outcomes After Mitral Valve Surgery.",
+        "what_happened": "Se detectó una publicación reciente en Journal of the American Heart Association durante la vigilancia bibliográfica diaria de CardioUpdate.",
+        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
+        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "source_title": "Sex-Specific Long-Term Outcomes After Mitral Valve Surgery.",
+        "journal": "Journal of the American Heart Association",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1161/jaha.126.050130",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-20"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "bibliographic_fallback"
+  },
+  {
     "date": "2026-12-22",
     "generated_at": "2026-12-22T17:11:49.399164+00:00",
     "items": [
