@@ -1,25 +1,12 @@
 [
   {
     "date": "2026-12-26",
-    "generated_at": "2026-12-26T15:54:27.936811+00:00",
+    "generated_at": "2026-12-26T20:07:14.638285+00:00",
     "items": [
       {
-        "title": "Nurse-Led Remote Hypertension Monitoring and Medication Titration (HYPERCARE): Protocol for a Randomized Controlled Trial.",
-        "what_happened": "Se detectó una publicación reciente en JMIR research protocols durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
-        "source_title": "Nurse-Led Remote Hypertension Monitoring and Medication Titration (HYPERCARE): Protocol for a Randomized Controlled Trial.",
-        "journal": "JMIR research protocols",
-        "source_database": "Europe PMC",
-        "url": "https://doi.org/10.2196/101106",
-        "specialty": "Prevención cardiovascular y aterosclerosis",
-        "publication_date": "2026-12-23"
-      },
-      {
         "title": "Duration of dual antiplatelet therapy after acute myocardial infarction: a randomised open-label phase 4 clinical trial.",
-        "what_happened": "Se detectó una publicación reciente en Heart (British Cardiac Society) durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "summary": "Antecedentes Los metaanálisis de los ensayos han sugerido una mayor duración del tratamiento antiplaquetario dual con aspirina y un antagonista de los receptores P2Y 12 puede ser nocivo con un exceso de hemorragia mayor y muerte por cualquier causa. Métodos En un ensayo internacional abierto abierto aleatorizado controlado, los pacientes con infarto agudo de miocardio de 49 centros en Escocia, Inglaterra y Nueva Zelanda fueron aleatorizados 1:1 a 3 ó 12 meses de tratamiento antiplaquetario doble. Resultados Entre abril de 2018 y abril de 2022, 5052 pacientes con infarto agudo de miocardio (edad media 63 (SD 11) años, 73% varones) fueron aleatorizados a una mediana de 2 (rango 0-93) días después del infarto de miocardio. Registro de ensayo NCT03252249.",
+        "summary_source": "abstract_es",
         "source_title": "Duration of dual antiplatelet therapy after acute myocardial infarction: a randomised open-label phase 4 clinical trial.",
         "journal": "Heart (British Cardiac Society)",
         "source_database": "Europe PMC",
@@ -29,9 +16,8 @@
       },
       {
         "title": "Concentration-QTc Modeling Indicates the ANGPTL3-Targeting GalNAc-siRNA AZD1705 Does Not Prolong the QT Interval.",
-        "what_happened": "Se detectó una publicación reciente en CPT: pharmacometrics & systems pharmacology durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "summary": "AZD1705 es un ARN interferente pequeño conjugado con GalNAc (siRNA) desarrollado para reducir la producción hepática de proteína similar a la angiopoyetina 3 (ANGPTL3). Los participantes con dislipidemia recibieron dosis subcutáneas únicas de AZD1705 (15,50,150,300 o 600 mg), incluyendo cohortes japonesas y chinas de 300 mg, o placebo. La pendiente estimada fue de 0,011 ms/nmol/L (IC 95%: -0.011, 0.033). Con la media geométrica más alta Cmax (236,43 nmol/L, 600 mg), el modelo predictado de QTcF fue de 2,56 ms (IC 90%: -2.11, 7.23). AZD1705 no prolongó el QTc a exposiciones clínicamente relevantes, añadiendo a la evidencia creciente de que los fármacos de GalNAc-siRNA no causan prolongación clínicamente significativa del QT.",
+        "summary_source": "abstract_es",
         "source_title": "Concentration-QTc Modeling Indicates the ANGPTL3-Targeting GalNAc-siRNA AZD1705 Does Not Prolong the QT Interval.",
         "journal": "CPT: pharmacometrics & systems pharmacology",
         "source_database": "PubMed",
@@ -40,10 +26,20 @@
         "publication_date": "2027"
       },
       {
+        "title": "Abatacept and ruxolitinib for immune checkpoint inhibitor-associated myocarditis: A systematic review and single-arm proportional meta-analysis.",
+        "summary": "ObjetivoCaracterizar la experiencia clínica publicada con abatacept y/o ruxolitinib para la miocarditis asociada al inhibidor del punto de control inmunitario (ICI), cuantificar la mortalidad y recuperación cardiaca reportada, y describir las manifestaciones cardíacas y neuromusculares mayores.Fuentes de los datosPubMed/MEDLINE, Embase, CENTRAL y LILACS fueron buscados desde el inicio hasta el 4 de mayo de 2026, para los reportes de adultos con cáncer y miocarditis asociada al ICI diagnosticada de origen tratados con abatacept, ruxolitinib o ambos. La recuperación cardíaca duradera definida de revisión se produjo en el 63,0% (17/27; IC 95%, 43,8%-78,8%).Como la evidencia es incontrolada, heterogénea y vulnerable a la confusión por sesgo de indicación y publicación, estos hallazgos describen la experiencia clínica reportada pero no establecen eficacia del tratamiento ni beneficio comparativo.",
+        "summary_source": "abstract_es",
+        "source_title": "Abatacept and ruxolitinib for immune checkpoint inhibitor-associated myocarditis: A systematic review and single-arm proportional meta-analysis.",
+        "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1177/10781552261520186",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-26"
+      },
+      {
         "title": "Mitigating postoperative neurocognitive dysfunction through hypobaric cardiopulmonary bypass: A pilot study☆.",
-        "what_happened": "Se detectó una publicación reciente en The journal of extra-corporeal technology durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "summary": "Antecedentes La disfunción neurocognitiva postoperatoria (EPOC) es una complicación bien reconocida de la cirugía cardiaca, asociada con el declive funcional. Resultados IL-6 (81 ± 15 vs. 127 ± 32 pg/ml, p = 0,02), S-100β (5,3 ± 3,1 vs. 7,53 ± 4,2, p = 0,04), y CK-MB (3,95 ± 2,2 vs. 11,5 ± 4,6 ng/ml, p = 0,003) los niveles fueron significativamente más bajos al final del CPB en el grupo hipobárico. Conclusión Estos resultados preliminares demostraron que el CPB hipobárico puede ayudar a reducir la carga del GME, los biomarcadores inflamatorios y los recuentos del MES, con menor alteración en las puntuaciones del CAM-IMU.",
+        "summary_source": "abstract_es",
         "source_title": "Mitigating postoperative neurocognitive dysfunction through hypobaric cardiopulmonary bypass: A pilot study☆.",
         "journal": "The journal of extra-corporeal technology",
         "source_database": "Europe PMC",
@@ -53,9 +49,8 @@
       },
       {
         "title": "Early Evolocumab After Thrombolysis in Atherosclerotic Stroke: A Randomized Phase IIa Trial.",
-        "what_happened": "Se detectó una publicación reciente en Annals of clinical and translational neurology durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "summary": "Objetivo Evaluar el evolocumab administrado en 24 h tras la trombolisis intravenosa en pacientes con ictus isquémico aterosclerótico de arteria grande y explorar señales farmacodinámicas y mecánicas. Métodos En este ensayo de fase exploratoria IIa de un solo centro, aleatorizado, abierto, en punto terminal ciego, 132 pacientes fueron asignados por igual a evolocumab 420 mg por vía subcutánea más atención estándar o atención estándar sola. Resultados El deterioro neurológico temprano se produjo en 6 de 66 pacientes (9,1%) que recibieron evolocumab y 15 de 66 controles (22,7%; relación de riesgo, 0,400; intervalo de confianza 95%, 0,165-0,967; p no ajustado = 0,032). Los resultados primarios ajustados no significativos y hallazgos mecánicos exploratorios requieren confirmación en ensayos más amplios.",
+        "summary_source": "abstract_es",
         "source_title": "Early Evolocumab After Thrombolysis in Atherosclerotic Stroke: A Randomized Phase IIa Trial.",
         "journal": "Annals of clinical and translational neurology",
         "source_database": "Europe PMC",
@@ -65,9 +60,8 @@
       },
       {
         "title": "Effects of Exergame Intervention on Arterial Stiffness in Adults With Metabolic Syndrome: Pilot Randomized Trial.",
-        "what_happened": "Se detectó una publicación reciente en JMIR serious games durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "summary": "Antecedentes Aunque los exergames han mostrado beneficios para la promoción de la actividad física, la evidencia sobre sus efectos sobre la rigidez vascular, la aptitud cardiorrespiratoria (CRF) y la recuperación de la frecuencia cardíaca (RRC) en adultos con síndrome metabólico (SET) es limitada.Objetivo Este estudio tuvo como objetivo evaluar la viabilidad y los efectos preliminares de una intervención de 12 semanas de exergame sobre la rigidez arterial, FRC y RCH en adultos con STS. Los participantes fueron asignados aleatoriamente utilizando un método de aleatorización de bloques generado por computadora a un grupo exergame (n=21) o un grupo control (n=22). Dada su intensidad autoseleccionada, alta adherencia y potencial escalabilidad, el exergaming basado en el funcionamiento puede representar una estrategia factible para promover la salud cardiovascular en adultos con SET.",
+        "summary_source": "abstract_es",
         "source_title": "Effects of Exergame Intervention on Arterial Stiffness in Adults With Metabolic Syndrome: Pilot Randomized Trial.",
         "journal": "JMIR serious games",
         "source_database": "Europe PMC",
@@ -77,9 +71,8 @@
       },
       {
         "title": "Long-term effects of gastric bypass on energy and glucose homeostasis and related hormonal pathways: a pilot study from an 8-year observational follow-up of the surgical arm of an RCT.",
-        "what_happened": "Se detectó una publicación reciente en Endocrine durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "summary": "Background Roux-en-Y gastric bypass (RYGB) is an effective treatment for severe obesity and type 2 diabetes (T2D), but long-term endocrine adaptations and their relationship to glucometabolic outcomes remain not completely understood. Results Despite modest weight regain and a high rate of diabetes relapse (7 of 9), enhanced GLP-1, PYY, and cortisol responses to oral glucose persisted up to 8 years post-surgery. Neurohormonal adaptations, especially during an oral glucose challenge, are sustained up to 8 years after the intervention, but further research is needed to clarify their role in long-term metabolic regulation after RYGB. Clinicaltrials Gov registration NCT02729246, registered 2016-03-16.",
+        "summary_source": "abstract_original",
         "source_title": "Long-term effects of gastric bypass on energy and glucose homeostasis and related hormonal pathways: a pilot study from an 8-year observational follow-up of the surgical arm of an RCT.",
         "journal": "Endocrine",
         "source_database": "Europe PMC",
@@ -89,9 +82,8 @@
       },
       {
         "title": "Effect of ivabradine on exercise capacity in heart failure patients with reduced ejection fraction: a multicentre randomised controlled trial.",
-        "what_happened": "Se detectó una publicación reciente en Open heart durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "summary": "Background Ivabradine reduces heart rate (HR) and improves prognosis in heart failure (HF) with reduced ejection fraction (HFrEF); however its impact on exercise capacity is unclear. Methods In this multicentre, randomised controlled trial, 63 patients with HFrEF and an HR ≥75 bpm received ivabradine+standard HF therapy or standard HF therapy alone for 12 weeks. Results At week 12, the change in peak VO ₂ did not differ significantly between the groups (between-group difference, 0.71 mL/kg/min; 95% CI -0.88 to 2.31). Trial registration number Japan Registry of Clinical Trials (jRCTs 031200281).",
+        "summary_source": "abstract_original",
         "source_title": "Effect of ivabradine on exercise capacity in heart failure patients with reduced ejection fraction: a multicentre randomised controlled trial.",
         "journal": "Open heart",
         "source_database": "Europe PMC",
@@ -100,32 +92,31 @@
         "publication_date": "2026-12-21"
       },
       {
-        "title": "Percutaneous Coronary Intervention Versus Conservative Management for Spontaneous Coronary Artery Dissection: A Systematic Review of Treatment Selection, Procedural Complications, and Clinical Outcomes",
-        "what_happened": "Se detectó una publicación reciente en Cureus durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
-        "source_title": "Percutaneous Coronary Intervention Versus Conservative Management for Spontaneous Coronary Artery Dissection: A Systematic Review of Treatment Selection, Procedural Complications, and Clinical Outcomes",
-        "journal": "Cureus",
-        "source_database": "Europe PMC",
-        "url": "https://europepmc.org/article/PMC/PMC13890389",
-        "specialty": "Insuficiencia cardíaca",
-        "publication_date": "2026-12-22"
-      },
-      {
         "title": "Mavacamten Treatment in Patients with Obstructive Hypertrophic Cardiomyopathy: Real-World Evidence vs. Clinical Trials.",
-        "what_happened": "Se detectó una publicación reciente en ESC heart failure durante la vigilancia bibliográfica diaria de CardioUpdate.",
-        "why_relevant": "El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.",
-        "practical_implication": "Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.",
+        "summary": "Mavacamten ha mostrado resultados prometedores en el tratamiento de la cardiomiopatía hipertrófica obstructiva (MCHO). Se realizó una búsqueda exhaustiva de PubMed y Scopus. La presente investigación incluyó 15 estudios: 11 estudios en el mundo real y cuatro TC, con 1.062 pacientes tratados. Las investigaciones en el mundo real mostraron una reducción considerablemente mayor en el gradiente de LVOT provocado (-66,1 mmHg [-74,8; -57,4] vs. -48,0 mmHg [-53.0, -43,1]; p<0,001). La incidencia global de eventos adversos mayores fue comparable entre los grupos (8%[5%, 10%] vs. 8%[5%, 11%]; p=0,875). Los hallazgos demuestran que el valor clínico de Mavacamten va mucho más allá del escenario controlado de un ensayo.",
+        "summary_source": "abstract_es",
         "source_title": "Mavacamten Treatment in Patients with Obstructive Hypertrophic Cardiomyopathy: Real-World Evidence vs. Clinical Trials.",
         "journal": "ESC heart failure",
         "source_database": "PubMed",
         "url": "https://doi.org/10.1093/eschf/xvag277",
         "specialty": "Cardiooncología",
         "publication_date": "2026-12-21"
+      },
+      {
+        "title": "Evaluating Digital Interventions for Physical Activity in Cardiovascular Disease: Systematic Review, Network Meta-Analysis, and Exploratory Component Network Meta-Analysis of Behavior Change Techniques.",
+        "summary": "Antecedentes Aunque la actividad física (AP) es central para la prevención secundaria de enfermedades cardiovasculares (CVD), la mayoría de los pacientes permanecen insuficientemente activos. Métodos Se realizó una revisión sistemática, metaanálisis en red (NMA) y componente NMA (CNMA) de ensayos controlados aleatorizados (RCT) probando intervenciones digitales que incorporan BCT para promover la PA en adultos de 18 años de edad y mayores con ECV ateroscleróticas establecidas, en comparación con la atención habitual, rehabilitación basada en el centro, u otras intervenciones digitales (PROSPERO: CRD420261325826).",
+        "summary_source": "abstract_es",
+        "source_title": "Evaluating Digital Interventions for Physical Activity in Cardiovascular Disease: Systematic Review, Network Meta-Analysis, and Exploratory Component Network Meta-Analysis of Behavior Change Techniques.",
+        "journal": "Journal of medical Internet research",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.2196/105113",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-22"
       }
     ],
     "target_items": 10,
     "selection_policy": "clinical-cardiology-v1",
-    "selection_mode": "bibliographic_fallback"
+    "selection_mode": "bibliographic_fallback",
+    "summary_format": 2
   }
 ]
