@@ -84,7 +84,7 @@
   }
 })();
 </script>
-<script src="briefing-audio.js?v=1"></script>
+<script src="briefing-audio.js?v=2"></script>
 <style id="briefingAudioStyles">
 .briefAudio{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px;padding:14px;background:#f6f1ea;border:1px solid var(--line)}.briefAudio button{font:inherit;font-size:14px;font-weight:700;cursor:pointer;border:1px solid #17324a;border-radius:4px;padding:10px 12px;background:#fff;color:#17324a}.briefAudio button:first-child{background:#17324a;color:#fff}.briefAudio button:disabled{opacity:.45;cursor:default}.briefAudio button:focus-visible{outline:3px solid #d51f32;outline-offset:2px}.briefAudio p{flex-basis:100%;margin:2px 0 0!important;font-size:12px!important;color:#59656e}
 </style>
@@ -336,8 +336,12 @@ function renderBriefingHome(idx=0){
  const valid=(BRIEFINGS||[]).filter(x=>Array.isArray(x.items)&&x.items.length);
  if(!valid.length){window.CardioUpdateBriefingAudio?.stop();box.innerHTML=`<div class="ruleTitle"><h2>Briefing diario</h2><span></span><small>Actualización diaria</small></div><div class="empty">El briefing de hoy aún no está disponible.</div>`;return;}
  const b=valid[idx]||valid[0];
- const orderNote=b.selection_policy==='clinical-cardiology-v1' ? (b.selection_mode==='ai' ? '<p>Ordenadas de mayor a menor relevancia clínica, sin cupos fijos por especialidad.</p>' : '<p>Vigilancia bibliográfica automática: orden orientativo, pendiente de valoración clínica.</p>') : '';
- box.innerHTML=`<div class="ruleTitle"><h2>Briefing diario</h2><span></span><small>Cardiología clínica · Hasta 10 novedades</small></div><div class="briefArchive">${valid.map((x,i)=>`<button class="${x===b?'active':''}" onclick="renderBriefingHome(${i})">${esc(x.date)}</button>`).join('')}</div><div class="briefingDay"><h2>${esc(b.date)}</h2><div id="briefingAudio" class="briefAudio" role="group" aria-label="Escuchar el briefing"></div>${orderNote}${b.items.map((x,i)=>`<article class="briefItem"><h3>${i+1}. ${esc(x.title)}</h3><p class="briefingMeta">${[x.specialty,x.journal,x.publication_date].filter(Boolean).map(esc).join(' · ')}</p><p><strong>Hallazgo principal.</strong> ${esc(x.what_happened)}</p><p><strong>Por qué es relevante.</strong> ${esc(x.why_relevant)}</p><p><strong>Implicación práctica.</strong> ${esc(x.practical_implication)}</p><a href="${esc(x.url)}" target="_blank" rel="noopener">Fuente original ↗</a></article>`).join('')}</div>`;
+ const orderNote=b.selection_mode==='bibliographic_fallback'
+  ? '<p>Selección bibliográfica automática. Los extractos proceden del abstract; cuando no hay traducción disponible se muestran en su idioma original.</p>'
+  : '';
+ const briefSummary=x=>window.CardioUpdateBriefingAudio?.summaryFor(x) || x.summary || '';
+
+ box.innerHTML=`<div class="ruleTitle"><h2>Briefing diario</h2><span></span><small>Cardiología clínica · Hasta 10 novedades</small></div><div class="briefArchive">${valid.map((x,i)=>`<button class="${x===b?'active':''}" onclick="renderBriefingHome(${i})">${esc(x.date)}</button>`).join('')}</div><div class="briefingDay"><h2>${esc(b.date)}</h2><div id="briefingAudio" class="briefAudio" role="group" aria-label="Escuchar el briefing"></div>${orderNote}${b.items.map((x,i)=>`<article class="briefItem"><h3>${i+1}. ${esc(x.title)}</h3><p class="briefingMeta">${[x.specialty,x.journal,x.publication_date].filter(Boolean).map(esc).join(' · ')}</p>${briefSummary(x)?`<p class="briefSummary"${x.summary_source==="abstract_original"?' lang="en"':""}>${esc(briefSummary(x))}</p>`:""}<a href="${esc(x.url)}" target="_blank" rel="noopener">Fuente original ↗</a></article>`).join('')}</div>`;
  window.CardioUpdateBriefingAudio?.mount(b);
 }
 function renderWeeklyRemainder(){

@@ -21,6 +21,7 @@ class BriefingReliabilityTests(unittest.TestCase):
             "title": "Recent preventive cardiology study",
             "journalTitle": "Journal",
             "source_database": "PubMed",
+            "abstractText": "METHODS: We enrolled 100 adults. RESULTS: Hospitalizations decreased from 20% to 10%. CONCLUSIONS: Larger trials are required.",
         }]
 
     def test_invalid_ai_items_are_rejected(self):
@@ -30,10 +31,12 @@ class BriefingReliabilityTests(unittest.TestCase):
         self.assertEqual(briefing.parsed_ai_items([], self.pool), [])
 
     def test_fallback_keeps_verified_source_link(self):
-        items = briefing.fallback_items(self.pool)
+        items = briefing.fallback_items(self.pool, translate=False)
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]["url"], "https://pubmed.ncbi.nlm.nih.gov/123/")
-        self.assertIn("vigilancia bibliográfica", items[0]["what_happened"])
+        self.assertIn("Hospitalizations decreased from 20% to 10%.", items[0]["summary"])
+        self.assertEqual(items[0]["summary_source"], "abstract_original")
+        self.assertNotIn("what_happened", items[0])
 
 
 class ClinicalCardiologyBriefingTests(unittest.TestCase):
@@ -48,10 +51,7 @@ class ClinicalCardiologyBriefingTests(unittest.TestCase):
         }
 
     def item(self, index):
-        return {"source_n": index, "title": f"Novedad {index}",
-                "what_happened": "Hallazgo documentado.",
-                "why_relevant": "Relevancia y limitaciones.",
-                "practical_implication": "Interpretación clínica prudente."}
+        return {"source_n": index, "summary": "Hallazgo documentado. Relevancia y limitaciones. Interpretación clínica prudente."}
 
     def test_ten_articles_keep_editorial_order_and_verified_metadata(self):
         pool = [self.source(n) for n in range(12)]
@@ -69,7 +69,7 @@ class ClinicalCardiologyBriefingTests(unittest.TestCase):
         source["journalInfo"] = {"journal": {"title": "European Heart Journal"}}
         items = briefing.parsed_ai_items({"items": [self.item(0)]}, [source])
         self.assertEqual(items[0]["journal"], "European Heart Journal")
-        self.assertEqual(briefing.fallback_items([source])[0]["journal"], "European Heart Journal")
+        self.assertEqual(briefing.fallback_items([source], translate=False)[0]["journal"], "European Heart Journal")
 
     def test_prevention_terms_and_database_do_not_override_clinical_design(self):
         prevention = self.source(1, title="LDL cholesterol apoB lipoprotein(a) carotid plaque CAC score review", pubtypes=["Review"])
@@ -108,10 +108,46 @@ class ClinicalCardiologyBriefingTests(unittest.TestCase):
 
     def test_fallback_has_ten_unique_sources_and_no_invented_findings(self):
         pool = [self.source(n) for n in range(12)]
-        items = briefing.fallback_items([pool[0]] + pool)
+        items = briefing.fallback_items([pool[0]] + pool, translate=False)
         self.assertEqual(len(items), 10)
         self.assertEqual(len({x["url"] for x in items}), 10)
-        self.assertTrue(all("no sustituye" in x["why_relevant"] for x in items))
+        self.assertTrue(all(x["summary"] == pool[0]["abstractText"] for x in items))
+        self.assertTrue(all(x["summary_source"] == "abstract_original" for x in items))
+
+    def test_structured_abstract_prioritizes_findings_and_keeps_complete_sentences(self):
+        source = self.source(1)
+        source["abstractText"] = (
+            "BACKGROUND: We tested a treatment in heart failure. "
+            "METHODS: A total of 240 adults were randomized. "
+            "RESULTS: Hospitalization occurred in 15% versus 25% (HR 0.60, 95% CI 0.42–0.85). "
+            "CONCLUSIONS: The findings require independent confirmation."
+        )
+        result = briefing.fallback_items([source], translate=False)[0]
+        for phrase in ("240 adults", "15% versus 25%", "HR 0.60", "independent confirmation"):
+            self.assertIn(phrase, result["summary"])
+        self.assertNotIn("vigilancia bibliográfica", result["summary"])
+        self.assertNotIn("RESULTS:", result["summary"])
+        self.assertEqual(result["title"], source["title"])
+
+    def test_metadata_only_is_not_published_as_a_clinical_summary(self):
+        source = self.source(1)
+        source.pop("abstractText")
+        self.assertEqual(briefing.fallback_items([source], translate=False), [])
+        self.assertEqual(briefing.parsed_ai_items({"items": [self.item(0)]}, [source]), [])
+
+    def test_local_translation_is_used_and_labelled(self):
+        source = self.source(1)
+        with patch.object(briefing, "translate_extract", return_value="Resumen traducido."):
+            item = briefing.fallback_items([source])[0]
+        self.assertEqual(item["summary"], "Resumen traducido.")
+        self.assertEqual(item["summary_source"], "abstract_es")
+
+    def test_numeric_signature_preserves_precision(self):
+        self.assertEqual(briefing.number_signature("HR 0.60; 15%"), briefing.number_signature("HR 0,60; 15%"))
+        self.assertNotEqual(briefing.number_signature("HR 0.60; 15%"), briefing.number_signature("HR 0.60; 51%"))
+
+    def test_protocol_without_results_is_not_ranked_as_trial(self):
+        self.assertFalse(briefing.eligible_source(self.source(1, title="Heart failure: protocol for a randomized controlled trial")))
 
     def test_filter_rejects_old_noncardiac_preclinical_and_isolated_cases(self):
         self.assertTrue(briefing.eligible_source(self.source(0)))
@@ -163,6 +199,7 @@ class ClinicalCardiologyBriefingTests(unittest.TestCase):
             self.assertEqual(len(editions[0]["items"]), 10)
             self.assertEqual(editions[0]["selection_policy"], briefing.SELECTION_POLICY)
             self.assertEqual(editions[0]["selection_mode"], "ai")
+            self.assertEqual(editions[0]["summary_format"], briefing.SUMMARY_FORMAT)
             self.assertEqual(editions[1:], history)
 
 

@@ -1,6 +1,6 @@
 'use strict';
 const assert = require('node:assert/strict');
-const {splitText, buildSegments, createBriefingAudio} = require('../briefing-audio.js');
+const {splitText, buildSegments, createBriefingAudio, summaryFor} = require('../briefing-audio.js');
 
 const edition = {date: '2026-11-13', items: Array.from({length: 10}, (_, i) => ({
   title: `Título ${i + 1}.`, journal: 'Revista científica',
@@ -45,6 +45,33 @@ test('all ten items and their limitations are read in editorial order, without U
   assert(text.indexOf('Título 1.') < text.indexOf('Título 10.'));
   for (let i = 1; i <= 10; i++) for (const field of ['Título', 'Hallazgo', 'Limitaciones', 'Implicación']) assert(text.includes(`${field} ${i}.`));
   assert(!text.includes('doi.org'));
+});
+
+test('new paragraph replaces old labels and fallback boilerplate in audio and view', () => {
+  const item = {title:'Trial', summary:'A clinical summary with 10% versus 20%.', summary_source:'abstract_original',
+    what_happened:'Se detectó una publicación reciente en Journal durante la vigilancia bibliográfica.', why_relevant:'Texto antiguo'};
+  const segments = buildSegments({date:edition.date,items:[item]});
+  assert(segments.some(x => x.text === item.summary && x.lang === 'en-US'));
+  assert(!segments.some(x => /Hallazgo principal|Texto antiguo|Se detectó/.test(x.text)));
+  assert.equal(summaryFor({...item,summary:undefined}), '');
+  assert.equal(summaryFor(edition.items[0]), 'Hallazgo 1. Limitaciones 1. Implicación 1.');
+});
+
+test('briefing view renders exactly one escaped paragraph, original metadata and link', () => {
+  const fs = require('node:fs'), vm = require('node:vm'), path = require('node:path');
+  const html = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
+  const code = html.slice(html.indexOf('function renderBriefingHome(idx=0){'), html.indexOf('function renderWeeklyRemainder(){'));
+  const box = {innerHTML:''};
+  const item = {title:'Original title', journal:'Original journal', publication_date:'2026-12-26', specialty:'Cardiología',
+    url:'https://doi.org/verified', summary:'Resultados: 10% < 20%.', summary_source:'abstract_es'};
+  const context = {BRIEFINGS:[{date:'2026-12-26', selection_mode:'bibliographic_fallback', items:[item]}],
+    document:{getElementById:()=>box}, window:{CardioUpdateBriefingAudio:{summaryFor,mount:()=>{}}},
+    esc:value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;')};
+  vm.runInNewContext(code+'\nrenderBriefingHome();',context);
+  assert.equal((box.innerHTML.match(/class="briefSummary"/g)||[]).length,1);
+  assert(box.innerHTML.includes('Resultados: 10% &lt; 20%.'));
+  assert(box.innerHTML.includes('Original journal') && box.innerHTML.includes('https://doi.org/verified'));
+  assert(!/Hallazgo principal|Por qué es relevante|Implicación práctica/.test(box.innerHTML));
 });
 
 test('long passages use short segments without dropping or changing words', () => {

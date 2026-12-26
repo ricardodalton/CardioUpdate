@@ -59,10 +59,10 @@ jobs:
           CARDIOUPDATE_AI_MODEL: gpt-5.6-terra
         run: |
           set -e
-          if ! python -c 'import json,datetime; from zoneinfo import ZoneInfo; today=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat(); assert any(x.get("date")==today and x.get("items") for x in json.load(open("data/briefings.json")))'; then
+          if ! python -c 'import json,datetime; from zoneinfo import ZoneInfo; today=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat(); assert any(x.get("date")==today and x.get("items") and x.get("summary_format")==2 for x in json.load(open("data/briefings.json")))'; then
             python scripts/update_briefing.py
           fi
-          python -c 'import json,datetime; from zoneinfo import ZoneInfo; today=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat(); assert any(x.get("date")==today and x.get("items") for x in json.load(open("data/briefings.json")))'
+          python -c 'import json,datetime; from zoneinfo import ZoneInfo; today=datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat(); assert any(x.get("date")==today and x.get("items") and x.get("summary_format")==2 for x in json.load(open("data/briefings.json")))'
           python -m unittest discover -s tests -p 'test_update_briefing.py'
           mkdir -p /tmp/component
           cp data/briefings.json /tmp/component/

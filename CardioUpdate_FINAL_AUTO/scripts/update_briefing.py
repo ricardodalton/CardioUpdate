@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generate up to ten clinically ranked cardiology news items per day."""
 from __future__ import annotations
-import json, os, re
+import html, json, os, re
+from collections import Counter
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -17,6 +18,7 @@ HEADERS={'User-Agent':'CardioUpdate/1.0 (academic cardiovascular literature brie
 TARGET_ITEMS=10
 MAX_AI_CANDIDATES=60
 SELECTION_POLICY='clinical-cardiology-v1'
+SUMMARY_FORMAT=2
 # Independent searches give every area access to the editorial shortlist.
 # These are retrieval lanes, not publication quotas or specialty bonuses.
 SEARCH_DOMAINS=[
@@ -53,7 +55,7 @@ CARDIO_PATTERN=re.compile(
  r'pulmonary embol|pulmonary hypertens|peripheral arter|hfpef|hfref', re.I)
 
 def clean(value):
-    return re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',str(value or ''))).strip()
+    return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',str(value or '')))).strip()
 
 def journal_name(x):
     # Europe PMC core records nest the journal under journalInfo.journal;
@@ -83,7 +85,7 @@ def pubmed_search(q):
     for article in root.findall('.//PubmedArticle'):
         pmid=clean(''.join(article.findtext('./MedlineCitation/PMID') or ''))
         title=clean(''.join(article.find('./MedlineCitation/Article/ArticleTitle').itertext())) if article.find('./MedlineCitation/Article/ArticleTitle') is not None else ''
-        abstract=' '.join(clean(''.join(node.itertext())) for node in article.findall('./MedlineCitation/Article/Abstract/AbstractText'))
+        abstract=' '.join((clean(node.get('Label'))+': ' if node.get('Label') else '')+clean(''.join(node.itertext())) for node in article.findall('./MedlineCitation/Article/Abstract/AbstractText'))
         journal=clean(article.findtext('./MedlineCitation/Article/Journal/Title'))
         doi=''
         for identifier in article.findall('./PubmedData/ArticleIdList/ArticleId'):
@@ -119,6 +121,7 @@ def eligible_source(x):
     title=clean(x.get('title')); text=title+' '+clean(x.get('abstractText'))
     if not title or not url(x) or not CARDIO_PATTERN.search(text):return False
     if re.search(r'case reports?|editorial|comment',publication_types(x)):return False
+    if re.search(r'\b(?:study protocol|trial protocol|protocol for (?:a |an |the )?(?:randomi[sz]ed|clinical|controlled|prospective))\b',title,re.I) or 'clinical trial protocol' in publication_types(x):return False
     # Do not fill the clinical briefing with pediatric or preclinical studies.
     if re.search(r'\b(mice|mouse|rats?|murine|porcine|in vitro|pediatric|paediatric|children|neonatal|infants?)\b',title,re.I) and not re.search(r'\badults?\b',title,re.I):
         return False
@@ -183,11 +186,10 @@ def parsed_ai_items(data, pool):
         except (TypeError,ValueError,IndexError):continue
         link=url(x)
         if not link or key(x) in seen:continue
-        fields=('title','what_happened','why_relevant','practical_implication')
-        if not all(clean(z.get(field)) for field in fields):continue
+        summary=clean(z.get('summary'))
+        if not summary or not x.get('abstractText'):continue
         seen.add(key(x))
-        out.append({'title':clean(z.get('title')),'what_happened':clean(z.get('what_happened')),
-            'why_relevant':clean(z.get('why_relevant')),'practical_implication':clean(z.get('practical_implication')),
+        out.append({'title':clean(x.get('title')),'summary':summary,'summary_source':'ai',
             'source_title':clean(x.get('title')),'journal':journal_name(x),
             'source_database':x.get('source_database','Europe PMC'),'url':link,
             'specialty':source_specialty(x,clean(z.get('specialty'))),
@@ -209,8 +211,8 @@ Selecciona {TARGET_ITEMS} novedades científicas verificables cuando haya sufici
 Cubre TODAS las áreas de cardiología disponibles en EVIDENCIA: prevención y aterosclerosis, lípidos, hipertensión, insuficiencia cardíaca, arritmias, coronaria, valvulopatías, miocardiopatías, aorta y enfermedad vascular, circulación pulmonar, pericardio, congénitas del adulto, deporte y cardiooncología. IA solo cuando tenga relevancia cardiovascular clínica demostrable.
 ORDENA de mayor a menor RELEVANCIA CLÍNICA: primero potencial de modificar diagnóstico, tratamiento o pronóstico; después solidez del diseño y limitaciones que realmente puedan verificarse en el resumen, desenlaces relevantes para pacientes (mortalidad, hospitalización, síntomas o calidad de vida), magnitud y precisión de los efectos, y novedad respecto al conocimiento previo cuando esté documentada. No inventes comparaciones con estudios ausentes.
 Ninguna especialidad tiene bonificación automática: prevención NO debe desplazar a un estudio más relevante de otra área. No hay cupos fijos por especialidad; con mérito similar, favorece diversidad temática. No uses la frecuencia de palabras clave, el orden de EVIDENCIA ni el prestigio de la revista como sustitutos de la valoración crítica. Un ensayo aleatorizado no es automáticamente superior a cualquier estudio de otro diseño.
-No presentes biomarcadores o resultados sustitutos como beneficio clínico demostrado, asociaciones como causalidad, ni significación estadística como relevancia clínica. Explica en why_relevant qué justifica la prioridad y qué limita la interpretación. Excluye casos aislados, estudios puramente animales, pediátricos o sin relación cardiovascular directa. No confundas indexación con publicación ni repitas el mismo ensayo mediante publicaciones secundarias sin un hallazgo independiente importante.
-Redacta TODO en español y EN TERCERA PERSONA. Para cada noticia devuelve title, what_happened, why_relevant, practical_implication, specialty y source_n. specialty debe ser uno de estos nombres completos: {json.dumps([name for name,_ in SEARCH_DOMAINS],ensure_ascii=False)}.
+No presentes biomarcadores o resultados sustitutos como beneficio clínico demostrado, asociaciones como causalidad, ni significación estadística como relevancia clínica. Explica en el resumen qué justifica la prioridad y qué limita la interpretación. Excluye casos aislados, estudios puramente animales, pediátricos o sin relación cardiovascular directa. No confundas indexación con publicación ni repitas el mismo ensayo mediante publicaciones secundarias sin un hallazgo independiente importante.
+Redacta el resumen en español y EN TERCERA PERSONA. Para cada noticia devuelve summary, specialty y source_n. summary debe ser un único párrafo fluido de unas 60–90 palabras, sin etiquetas ni frases genéricas: objetivo clínico, diseño y población cuando consten, resultados principales (magnitud, comparador y cifras exactas disponibles) y relevancia o limitación clínica específica. No repitas el título ni describas la vigilancia bibliográfica. Si el abstract no contiene resultados, indícalo explícitamente; no selecciones artículos sin abstract. Conserva cifras, unidades y sentido de los resultados.  specialty debe ser uno de estos nombres completos: {json.dumps([name for name,_ in SEARCH_DOMAINS],ensure_ascii=False)}.
 source_n debe ser exactamente uno de los enteros provistos en EVIDENCIA. Usa exclusivamente los títulos, resúmenes y metadatos proporcionados; explicita cuando el resumen no permite evaluar un aspecto. No inventes datos, cifras, conclusiones ni fuentes. No repitas artículos. Devuelve JSON puro con clave items, ya ordenados por relevancia.'''
     for attempt in range(2):
         retry='\nReparación: la respuesta anterior no produjo noticias válidas. Devuelve items completos con source_n válido, hasta diez sin rellenar el cupo.' if attempt else ''
@@ -221,24 +223,85 @@ source_n debe ser exactamente uno de los enteros provistos en EVIDENCIA. Usa exc
         except Exception as exc:
             print(f'Intento de edición por IA {attempt+1} falló: {type(exc).__name__}')
             out=[]
+            if type(exc).__name__ in {'RateLimitError','AuthenticationError','PermissionDeniedError','NotFoundError'}:break
         if out:return out
     return out
 
-def fallback_items(pool, limit=TARGET_ITEMS):
-    """Publish a conservative metadata-only watchlist if AI output is unusable."""
+# Extract complete sentences from the source, not generated clinical claims.
+SECTION_RE=re.compile(r'(?<!\w)(BACKGROUND|INTRODUCTION|OBJECTIVES?|AIMS?|PURPOSE|METHODS?(?: AND RESULTS)?|DESIGN(?:, SETTING, AND PARTICIPANTS)?|MATERIALS AND METHODS|RESULTS?|FINDINGS|CONCLUSIONS?(?: AND RELEVANCE)?|INTERPRETATION)\s*:',re.I)
+SENTENCE_RE=re.compile(r'(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÜ¿(])')
+RESULT_RE=re.compile(r'\b(?:hazard ratio|risk ratio|odds ratio|confidence interval|mortality|hospitali[sz]ation|increased|decreased|reduced|higher|lower|improved|significant|associated|compared|versus|no difference|not differ|was observed|were observed)\b|\d\s*%|\b(?:HR|OR|RR|CI)\s*[=:]?',re.I)
+
+def abstract_extract(abstract, max_words=105):
+    text=clean(abstract)
+    if not text:return ''
+    segments=SECTION_RE.split(text)
+    rows=[]
+    def add(label, body):
+        for sentence in SENTENCE_RE.split(body.strip()):
+            sentence=sentence.strip()
+            if sentence:rows.append((label.upper(),sentence))
+    if len(segments)>1:
+        add('',segments[0])
+        for i in range(1,len(segments),2):
+            add(segments[i],segments[i+1])
+    else:add('',text)
+    if not rows:return ''
+    results=[i for i,(label,line) in enumerate(rows) if label in {'RESULT','RESULTS','FINDINGS','METHODS AND RESULTS'}]
+    if not results:results=[i for i,(_,line) in enumerate(rows) if RESULT_RE.search(line)]
+    # Prefer numeric results, then objective, methods and interpretation.
+    results.sort(key=lambda i:(not bool(re.search(r'\d',rows[i][1])),i))
+    aims=[i for i,(label,_) in enumerate(rows) if label.startswith(('OBJECTIVE','AIM','PURPOSE','BACKGROUND','INTRODUCTION'))]
+    methods=[i for i,(label,_) in enumerate(rows) if label.startswith(('METHOD','DESIGN','MATERIALS'))]
+    conclusions=[i for i,(label,_) in enumerate(rows) if label.startswith(('CONCLUSION','INTERPRETATION'))]
+    priorities=results[:1]+(aims[:1] or [0])+methods[:1]+(conclusions[:1] or [len(rows)-1])+results[1:3]
+    chosen=set(); words=0
+    for i in priorities:
+        if i in chosen:continue
+        count=len(rows[i][1].split())
+        if words+count<=max_words:
+            chosen.add(i);words+=count
+    # Avoid cutting an unusually long sentence or changing its numerical meaning.
+    if not chosen and results and len(rows[results[0]][1].split())<=150:chosen.add(results[0])
+    if not chosen:return ''
+    return ' '.join(rows[i][1] for i in sorted(chosen))
+
+def number_signature(text):
+    return Counter(n.replace(',','.') for n in re.findall(r'\d+(?:[.,]\d+)*',text))
+
+_TRANSLATION_UNAVAILABLE=False
+def translate_extract(text):
+    """Reuse the existing free, local EN→ES model; keep original if unsafe/unavailable."""
+    global _TRANSLATION_UNAVAILABLE
+    if not text or _TRANSLATION_UNAVAILABLE:return text
+    try:
+        from update_studies import translator
+        tok, model=translator()
+        batch=tok([text],return_tensors='pt',padding=True,truncation=False)
+        if batch['input_ids'].shape[-1]>400:return text
+        generated=model.generate(**batch,max_new_tokens=400,num_beams=2)
+        translated=clean(tok.batch_decode(generated,skip_special_tokens=True)[0])
+        if translated and number_signature(translated)==number_signature(text):return translated
+    except Exception as exc:
+        _TRANSLATION_UNAVAILABLE=True
+        print(f'Traducción local no disponible: {type(exc).__name__}')
+    return text
+
+def fallback_items(pool, limit=TARGET_ITEMS, translate=True):
+    """Use a short source-abstract extract rather than repeated generic boilerplate."""
     out=[];seen=set()
     for x in pool:
         link=url(x)
         if not link or key(x) in seen:continue
         title=clean(x.get('title'))
-        journal=journal_name(x) or 'la fuente indexada'
         if not title:continue
+        excerpt=abstract_extract(x.get('abstractText'))
+        if not excerpt:continue  # No invented results for metadata-only records.
+        summary=translate_extract(excerpt) if translate else excerpt
         seen.add(key(x))
         out.append({
-            'title':title,
-            'what_happened':f'Se detectó una publicación reciente en {journal} durante la vigilancia bibliográfica diaria de CardioUpdate.',
-            'why_relevant':'El trabajo coincide con las áreas cardiológicas priorizadas. Esta incorporación automática confirma su disponibilidad, pero no sustituye la evaluación del diseño, los resultados ni las limitaciones.',
-            'practical_implication':'Conviene revisar la fuente original antes de modificar conductas clínicas. Se presenta como señal bibliográfica para lectura y no como recomendación terapéutica.',
+            'title':title,'summary':summary,
+            'summary_source':'abstract_es' if summary!=excerpt else 'abstract_original',
             'source_title':title,'journal':journal_name(x),
             'source_database':x.get('source_database','Europe PMC'),'url':link,
             'specialty':source_specialty(x),'publication_date':clean(x.get('firstPublicationDate'))})
@@ -270,23 +333,26 @@ def main():
     # Do not recycle sources already shown in the active Saturday-Friday cycle.
     days_since_saturday=(today_obj.weekday()-5)%7
     week_start=today_obj-timedelta(days=days_since_saturday)
+    previous_today=next((x for x in hist if x.get('date')==today),None)
     hist=[x for x in hist if x.get('date')!=today and x.get('date','')>=week_start.isoformat() and x.get('date','')<=today]
     used_urls={clean(item.get('url')) for edition in hist for item in edition.get('items',[]) if item.get('url')}
     pool=shortlist([x for x in found.values() if eligible_source(x) and url(x) not in used_urls])
     if not pool:
         print('No existen fuentes cardiológicas nuevas y elegibles: se conserva el briefing anterior.')
         return
-    items=ai_items(pool) if os.getenv('OPENAI_API_KEY') else []
+    # A same-day format migration of an existing fallback does not retry a paid call.
+    skip_ai=previous_today and previous_today.get('selection_mode')=='bibliographic_fallback'
+    items=ai_items(pool) if os.getenv('OPENAI_API_KEY') and not skip_ai else []
     selection_mode='ai'
     if not items:
         items=fallback_items(pool)
         selection_mode='bibliographic_fallback'
-        print(f'La IA no generó noticias válidas; se publica una vigilancia bibliográfica conservadora de {len(items)} fuentes.')
+        print(f'La IA no generó noticias válidas; se publican extractos de abstracts de {len(items)} fuentes.')
     if not items:
         print('No existen fuentes nuevas con enlace válido: se conserva el briefing anterior.')
         return
     hist.insert(0,{'date':today,'generated_at':datetime.now(timezone.utc).isoformat(),'items':items,
-        'target_items':TARGET_ITEMS,'selection_policy':SELECTION_POLICY,'selection_mode':selection_mode})
+        'target_items':TARGET_ITEMS,'selection_policy':SELECTION_POLICY,'selection_mode':selection_mode,'summary_format':SUMMARY_FORMAT})
     hist.sort(key=lambda x:x.get('date',''),reverse=True)
     OUT.write_text(json.dumps(hist,ensure_ascii=False,indent=2),encoding='utf-8')
     print(f'CardioUpdate briefing {today}: {len(items)} noticias; {len(found)} referencias; PubMed y Europe PMC; {len(failures)} fallos de búsqueda.')

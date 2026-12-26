@@ -18,11 +18,19 @@
     return chunks;
   }
 
+  function summaryFor(item) {
+    if (typeof item.summary === 'string' && item.summary.trim()) return item.summary.trim();
+    // Old bibliography-only editions had the same placeholder on every item.
+    if (/^Se detectó una publicación reciente en /.test(item.what_happened || '')) return '';
+    return [item.what_happened, item.why_relevant, item.practical_implication]
+      .filter(value => typeof value === 'string' && value.trim()).join(' ');
+  }
+
   function buildSegments(edition) {
     const items = (edition && Array.isArray(edition.items)) ? edition.items : [];
     if (!items.length) return [];
     const segments = [];
-    const add = (text, item) => splitText(text).forEach(text => segments.push({text, item}));
+    const add = (text, item, lang = 'es-AR') => splitText(text).forEach(text => segments.push({text, item, lang}));
     const day = new Date(String(edition.date || '') + 'T12:00:00');
     const date = Number.isNaN(day.getTime()) ? '' : day.toLocaleDateString('es-AR', {
       day: 'numeric', month: 'long', year: 'numeric'
@@ -31,13 +39,8 @@
     items.forEach((item, i) => {
       add(`Noticia ${i + 1} de ${items.length}. ${item.title || ''}`, i + 1);
       if (item.journal) add(`Fuente: ${item.journal}.`, i + 1);
-      for (const [field, label] of [
-        ['what_happened', 'Hallazgo principal'],
-        ['why_relevant', 'Por qué es relevante'],
-        ['practical_implication', 'Implicación práctica']
-      ]) {
-        if (item[field]) add(`${label}. ${item[field]}`, i + 1);
-      }
+      const summary = summaryFor(item);
+      if (summary) add(summary, i + 1, item.summary_source === 'abstract_original' ? 'en-US' : 'es-AR');
     });
     return segments;
   }
@@ -60,7 +63,7 @@
       if (stop) stop.disabled = !supported || !state.running;
       const status = el('briefAudioStatus');
       if (status) status.textContent = state.message || (supported
-        ? 'Lectura en español con la voz del dispositivo.'
+        ? 'Lectura con la voz del dispositivo.'
         : 'La lectura en voz alta no está disponible en este navegador.');
     }
 
@@ -96,9 +99,12 @@
       const voices = typeof synth.getVoices === 'function' ? synth.getVoices() : [];
       const spanish = voice => /^es(?:[-_]|$)/i.test(voice.lang || '');
       const argentine = voice => /^es[-_]AR$/i.test(voice.lang || '');
-      const voice = voices.find(v => argentine(v) && v.localService) || voices.find(argentine) ||
-        voices.find(v => spanish(v) && v.localService) || voices.find(spanish);
-      utterance.lang = voice ? voice.lang : 'es-AR';
+      const english = voice => /^en(?:[-_]|$)/i.test(voice.lang || '');
+      const voice = segment.lang === 'en-US'
+        ? voices.find(v => english(v) && v.localService) || voices.find(english)
+        : voices.find(v => argentine(v) && v.localService) || voices.find(argentine) ||
+          voices.find(v => spanish(v) && v.localService) || voices.find(spanish);
+      utterance.lang = voice ? voice.lang : segment.lang;
       if (voice) utterance.voice = voice;
       utterance.rate = 1;
       state.utterance = utterance; // Retain the native object while it is speaking.
@@ -168,9 +174,9 @@
     }
 
     if (typeof env.addEventListener === 'function') env.addEventListener('pagehide', () => stop(''));
-    return {mount, play, pause, stop};
+    return {mount, play, pause, stop, summaryFor};
   }
 
-  if (typeof module !== 'undefined' && module.exports) module.exports = {splitText, buildSegments, createBriefingAudio};
+  if (typeof module !== 'undefined' && module.exports) module.exports = {splitText, buildSegments, createBriefingAudio, summaryFor};
   if (root && root.document) root.CardioUpdateBriefingAudio = createBriefingAudio(root);
 })(typeof window !== 'undefined' ? window : globalThis);
