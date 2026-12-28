@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T20:20:20.456923+00:00",
+    "items": [
+      {
+        "title": "Comorbidity patterns and outpatient healthcare utilization and expenditure in patients with dementia: an 11-year retrospective cohort study using association rule mining and regression analysis.",
+        "summary": "Identificar las reglas de asociación que vinculan hipertensión, diabetes y enfermedad cerebrovascular con la utilización de la atención ambulatoria en pacientes con demencia en un hospital terciario coreano, y estimar las asociaciones ajustadas con las visitas ambulatorias anuales (resultado primario) y los gastos.Este estudio retrospectivo incluyó 3.637 pacientes de ≥60 años con diagnóstico de demencia primaria en un hospital terciario único en 2012-2022, seguidos de la muerte intrahospitalaria o el 26 de enero de 2023. Las reglas de elevación más altas vinculaban la enfermedad cerebrovascular y la hipertensión con los cuartiles de visita superior y las combinaciones de comorbilidad con el segundo cuartil de gasto (reglas de combinación: 38-166 pacientes).",
+        "summary_source": "abstract_es",
+        "source_title": "Comorbidity patterns and outpatient healthcare utilization and expenditure in patients with dementia: an 11-year retrospective cohort study using association rule mining and regression analysis.",
+        "journal": "Journal of medical economics",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1080/13696998.2026.2771096",
+        "specialty": "Hipertensión arterial",
+        "publication_date": "2026-12-23"
+      },
+      {
+        "title": "Oral anticoagulants in patients with hypertrophic cardiomyopathy and atrial fibrillation: Efficacy and safety in a Japanese cohort.",
+        "summary": "Objetivos Evaluar la eficacia y seguridad de los anticoagulantes orales directos (DOACs) y warfarina en pacientes japoneses con miocardiopatía hipertrófica (MCH) y fibrilación auricular concomitante (AF). Resultados Antes de la coincidencia, los pacientes del grupo de warfarina eran más jóvenes pero tenían mayor prevalencia de FA persistente, insuficiencia cardiaca y diabetes mellitus. En el análisis específico del fenotipo, la incidencia de eventos embólicos fue mayor en el grupo con hipertrofia apical (APH) con aneurisma apical o obstrucción ventricular media (VMO) (APH/VMO; 1,01 por 100 personas-año), y no se produjeron eventos embólicos en el grupo de HCM en etapa final (S-HCM).",
+        "summary_source": "abstract_es",
+        "source_title": "Oral anticoagulants in patients with hypertrophic cardiomyopathy and atrial fibrillation: Efficacy and safety in a Japanese cohort.",
+        "journal": "International journal of clinical pharmacology and therapeutics",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.5414/cp205060",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-23"
+      },
+      {
+        "title": "Triglyceride-Glucose Index and Risk of Incident Myocardial Infarction: A Retrospective Cohort Study.",
+        "summary": "Antecedentes El índice de triglicéridos-glucosa (TyG) es un marcador sustituto de la resistencia a la insulina y un potencial predictor de la enfermedad cardiovascular. Los modelos de riesgos proporcionales de Cox estimaron los índices de riesgo (HR) y los intervalos de confianza (IC) del 95%, ajustando para la edad, sexo, índice de masa corporal, hipertensión, colesterol lipoproteína de baja densidad, estado de tabaquismo y uso de estatinas, con estratificación por diabetes. Resultados Durante un seguimiento medio de 4,5 años, la incidencia de IM aumentó entre los cuartiles de TyG del 2,1% al 2,8% (p = 0,020). Si TyG mejora la predicción del riesgo cardiovascular más allá de los factores de riesgo establecidos sigue siendo incierta y requiere evaluación adicional.",
+        "summary_source": "abstract_es",
+        "source_title": "Triglyceride-Glucose Index and Risk of Incident Myocardial Infarction: A Retrospective Cohort Study.",
+        "journal": "Journal of general and family medicine",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/jgf2.70215",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-22"
+      },
+      {
+        "title": "Duration of being breastfed during infancy and risks of adult-onset coronary artery disease and stroke: a prospective cohort study.",
+        "summary": "La evidencia sobre si el amamantamiento protege contra el desarrollo de enfermedades cardiovasculares de origen adulto es limitada e inconclusa. Las tasas de riesgo (HR) y los intervalos de confianza (IC) del 95% fueron estimadas por las regresiones de Cox estratificadas por sexo y ajustadas por factores sociales, de embarazo y de nacimiento. Cuando se analizaron como variables continuas, las duraciones de la lactancia predominante y cualquier otra forma de lactancia se asociaron inversamente con los riesgos de EAC y accidente cerebrovascular, aunque estas asociaciones fueron atenuadas después del ajuste para posibles confundadores. Por lo tanto, nuestros resultados sugieren que estas asociaciones son probablemente confundidas por otras exposiciones relacionadas con el embarazo y el nacimiento, que deben ser consideradas en estudios futuros.",
+        "summary_source": "abstract_es",
+        "source_title": "Duration of being breastfed during infancy and risks of adult-onset coronary artery disease and stroke: a prospective cohort study.",
+        "journal": "Journal of developmental origins of health and disease",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1017/s2040174426101081",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-22"
+      },
+      {
+        "title": "Prevention of heart failure in women: an expert consensus statement on sex-specific risk factors.",
+        "summary": "La enfermedad cardiovascular sigue siendo la principal causa de mortalidad en las mujeres, pero los factores de riesgo específicos del sexo no suelen incluirse en los modelos predictivos convencionales. Las intervenciones de estilo de vida como la dieta DASH y la rehabilitación basada en el ejercicio se destacan como esenciales para mantener la reserva cardíaca.",
+        "summary_source": "abstract_es",
+        "source_title": "Prevention of heart failure in women: an expert consensus statement on sex-specific risk factors.",
+        "journal": "European journal of heart failure",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1093/ejhf/xuag215",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026"
+      },
+      {
+        "title": "Family Experiences Following a Diagnosis of Trisomy 13: Communication, Decision-Making and Care Across the Prenatal and Postnatal Continuum.",
+        "summary": "El síndrome de Patau (trisomía 13) es un trastorno cromosómico dirigido por el cribado citogenético prenatal y la imagen fetal; sin embargo, persisten lagunas en la detección, comunicación y en el continuum del cuidado. Se realizó un estudio transversal, cuantitativo y cualitativo mediante cuestionarios administrados a los padres de niños con trisomía 13. De los 47 participantes, la edad materna media fue 34,3 ± 5,6 años. Sólo el 2,1% de los participantes conocían la trisomía 13 antes del diagnóstico. En esta cohorte se reportaron anomalías prenatales en algunos embarazos, mientras que muchos diagnósticos fueron confirmados después del nacimiento.",
+        "summary_source": "abstract_es",
+        "source_title": "Family Experiences Following a Diagnosis of Trisomy 13: Communication, Decision-Making and Care Across the Prenatal and Postnatal Continuum.",
+        "journal": "Child: care, health and development",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1111/cch.70384",
+        "specialty": "Cardiopatías congénitas del adulto y cardiología del deporte",
+        "publication_date": "2027"
+      },
+      {
+        "title": "Outcomes of Anterior Aortoventriculoplasty for Aortic Annular Enlargement during Aortic Valve Replacement in Adolescents and Adults.",
+        "summary": "Objetivos La aortoventriculoplastia anterior es una técnica eficaz para abordar un pequeño anillo aórtico o obstrucción multinivel del tracto de salida del ventrículo izquierdo en el momento de la sustitución de la válvula aórtica (RVA). Métodos Desde 2010-2025, 90 pacientes adolescentes y adultos (mediana de edad 50 años [rango 12-76 años]; 77% mujeres) se sometieron a una RVA con ampliación anular aórtica utilizando el procedimiento Konno-Rastan modificado (n=55; 61%) o Konno-Bentall (n=35; 39%) en nuestro centro. Casi todos los pacientes (n=81; 90%) tuvieron una intervención cardiovascular previa. Conclusiones La aortoventriculoplastia anterior se puede realizar con excelentes resultados y evita eficazmente el desajuste entre la prótesis y el paciente después de la RVA.",
+        "summary_source": "abstract_es",
+        "source_title": "Outcomes of Anterior Aortoventriculoplasty for Aortic Annular Enlargement during Aortic Valve Replacement in Adolescents and Adults.",
+        "journal": "The Journal of thoracic and cardiovascular surgery",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.jtcvs.2026.12.013",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-24"
+      },
+      {
+        "title": "Prognostic Value of CAD-RADS 2.0 by Coronary CTA for Prediction of Major Adverse Cardiovascular Events.",
+        "summary": "Antecedentes El Sistema de Información y Datos sobre Enfermedades Arterial Coronaria (CAD-RADS) versión 2.0, establecido en 2022, incorporó la carga de placa y la isquemia miocárdica junto con la clasificación de la estenosis.El valor pronóstico de los diferentes modelos para MACE se comparó con el índice C. Resultados Durante un período de seguimiento mediano de 65,3 meses, 416 de los 3580 pacientes (11,6%) experimentaron MACE. En esta cohorte, la integración de indicadores de imagen con factores de riesgo clínicos tradicionales mejoró la discriminación por MACE.",
+        "summary_source": "abstract_es",
+        "source_title": "Prognostic Value of CAD-RADS 2.0 by Coronary CTA for Prediction of Major Adverse Cardiovascular Events.",
+        "journal": "Current medical imaging",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.2174/0115734056527404261216125507",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-23"
+      },
+      {
+        "title": "Readmission Burden Beyond the First Readmission After Hospitalization for Acute Myocardial Infarction, Heart Failure, Coronary Artery Bypass Grafting, or Acute Myocarditis in the United States.",
+        "summary": "Se midieron los días de readmisión acumulativa en cama y los costos hospitalarios dentro de los 30, 90 y 180 días de hospitalización por infarto agudo de miocardio (IAM), insuficiencia cardiaca (IC), injerto de bypass coronario (CABG) o miocarditis aguda y se separó la primera readmisión de las readmisiones posteriores.Entre el 58% (CABG) y el 73% (HF) de los 180 días de readmisión en cama acumulados después del día 30, los análisis de sensibilidad fueron consistentes con los principales resultados.",
+        "summary_source": "abstract_es",
+        "source_title": "Readmission Burden Beyond the First Readmission After Hospitalization for Acute Myocardial Infarction, Heart Failure, Coronary Artery Bypass Grafting, or Acute Myocarditis in the United States.",
+        "journal": "Cardiology in review",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1097/crd.0000000000001604",
+        "specialty": "Enfermedad coronaria",
+        "publication_date": "2026-12-23"
+      },
+      {
+        "title": "Early real-world experience with sotatercept in high-risk pulmonary arterial hypertension: A case series from a resource-limited setting.",
+        "summary": "La hipertensión arterial pulmonar (HAP) se caracteriza por remodelamiento vascular pulmonar progresivo, fallo ventricular derecho y alta mortalidad a pesar de la terapia de combinación contemporánea. Tras el inicio, todos los pacientes demostraron una mejora consistente en la clase funcional de la Organización Mundial de la Salud, capacidad de ejercicio, niveles de péptido natriurético proencefálico N-terminal y puntuaciones de riesgo REVEAL Lite 2. Estos hallazgos proporcionan evidencia real que apoya los efectos clínicos y potenciales modificadores de la enfermedad del sotatercept en la HAP avanzada, particularmente en entornos con recursos limitados.",
+        "summary_source": "abstract_es",
+        "source_title": "Early real-world experience with sotatercept in high-risk pulmonary arterial hypertension: A case series from a resource-limited setting.",
+        "journal": "Lung India : official organ of Indian Chest Society",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.4103/lungindia.lungindia_585_26",
+        "specialty": "Cardiopatías congénitas del adulto y cardiología del deporte",
+        "publication_date": "2026-12-23"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "bibliographic_fallback",
+    "summary_format": 2
+  },
+  {
     "date": "2026-12-27",
     "generated_at": "2026-12-27T16:35:49.403643+00:00",
     "items": [

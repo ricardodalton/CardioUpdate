@@ -1,5 +1,481 @@
 [
   {
+    "title": "Post-Discharge Sodium-Glucose Cotransporter-2 Inhibitor Exposure and Clinical Outcomes After Hospitalization for Genitourinary Infection.",
+    "doi": "10.1002/phar.70236",
+    "pmid": "43243616",
+    "pmcid": "",
+    "url": "https://doi.org/10.1002/phar.70236",
+    "firstPublicationDate": "2027-01-01",
+    "firstIndexDate": "2026-12-27",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "IM",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Association Between Self-Reported Use of Complementary Medicines and Major Adverse Cardiovascular Events in Healthy Older Adults.",
+    "doi": "10.1002/phar.70233",
+    "pmid": "43243644",
+    "pmcid": "",
+    "url": "https://doi.org/10.1002/phar.70233",
+    "firstPublicationDate": "2027-01-01",
+    "firstIndexDate": "2026-12-27",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "IM",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "A rule-out prediction model for suspected deep vein thrombosis using cell population data: a development study.",
+    "doi": "10.1515/cclm-2026-1413",
+    "pmid": "43243598",
+    "pmcid": "",
+    "url": "https://doi.org/10.1515/cclm-2026-1413",
+    "firstPublicationDate": "2026-12-28",
+    "firstIndexDate": "2026-12-27",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Statin-Associated Regression of Carotid Plaque Burden in Men and Women With Advanced Subclinical Atherosclerosis: A Longitudinal Ultrasound Study.",
+    "doi": "10.14740/cr2367",
+    "pmid": "43236816",
+    "pmcid": "",
+    "url": "https://doi.org/10.14740/cr2367",
+    "firstPublicationDate": "2026-12-17",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Statin-Associated Regression of Carotid Plaque Burden in Men and Women With Advanced Subclinical Atherosclerosis: A Longitudinal Ultrasound Study",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13898740",
+    "url": "https://europepmc.org/article/PMC/PMC13898740",
+    "firstPublicationDate": "2026-12-17",
+    "firstIndexDate": "2026-12-24",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Real-World Experience With PCSK9 Monoclonal Antibodies in Acute and Chronic Coronary Syndrome Patients.",
+    "doi": "10.14740/cr2345",
+    "pmid": "43236840",
+    "pmcid": "",
+    "url": "https://doi.org/10.14740/cr2345",
+    "firstPublicationDate": "2026-12-17",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Real-World Experience With PCSK9 Monoclonal Antibodies in Acute and Chronic Coronary Syndrome Patients",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13898764",
+    "url": "https://europepmc.org/article/PMC/PMC13898764",
+    "firstPublicationDate": "2026-12-17",
+    "firstIndexDate": "2026-12-24",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Left Atrial Compression From Metastatic Triple-Negative Breast Cancer Presenting as Obstructive Shock: The Diagnostic and Prognostic Role of Echocardiography",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13898752",
+    "url": "https://europepmc.org/article/PMC/PMC13898752",
+    "firstPublicationDate": "2026-12-17",
+    "firstIndexDate": "2026-12-24",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Gut Microbiota–Derived Metabolite Trimethylamine N-Oxide and Long-Term Mortality in Patients With Angiography-Confirmed Chronic Coronary Disease",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13898757",
+    "url": "https://europepmc.org/article/PMC/PMC13898757",
+    "firstPublicationDate": "2026-12-17",
+    "firstIndexDate": "2026-12-24",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Polyvascular disease: Current evidence and practical considerations to optimize LDL-C management.",
+    "doi": "10.1016/j.atherosclerosis.2026.121991",
+    "pmid": "43227710",
+    "pmcid": "",
+    "url": "https://doi.org/10.1016/j.atherosclerosis.2026.121991",
+    "firstPublicationDate": "2026-12-08",
+    "firstIndexDate": "2026-12-23",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Cardio-Oncological Emergencies and Urgencies: Practical Considerations for the Cardiologist in Intensive Care.",
+    "doi": "10.3390/jcdd13120651",
+    "pmid": "43238396",
+    "pmcid": "",
+    "url": "https://doi.org/10.3390/jcdd13120651",
+    "firstPublicationDate": "2026-12-08",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Beyond broad suppression: a temporal, pathway, and vascular bed-specific framework for precision cardioimmunology.",
+    "doi": "10.1186/s12916-026-05498-0",
+    "pmid": "43229162",
+    "pmcid": "PMC13894493",
+    "url": "https://doi.org/10.1186/s12916-026-05498-0",
+    "firstPublicationDate": "2026-12-08",
+    "firstIndexDate": "2026-12-23",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "brief-report",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Angiographic Characteristics and Revascularisation Patterns in Patients with Concomitant Coronary and Carotid Atherosclerosis: A Single-Centre Retrospective Study.",
+    "doi": "10.3390/jcdd13120652",
+    "pmid": "43238397",
+    "pmcid": "",
+    "url": "https://doi.org/10.3390/jcdd13120652",
+    "firstPublicationDate": "2026-12-08",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Stress ball distraction for pain and anxiety during chest tube removal following cardiac surgery: a randomized controlled trial.",
+    "doi": "10.1186/s12871-026-04470-y",
+    "pmid": "43224192",
+    "pmcid": "PMC13894911",
+    "url": "https://doi.org/10.1186/s12871-026-04470-y",
+    "firstPublicationDate": "2026-12-07",
+    "firstIndexDate": "2026-12-22",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "In Situ Reconstruction for Aortic Graft and Endograft Infection Using Silver-Coated Dacron and Bovine Pericardium: A Single-Center Experience.",
+    "doi": "10.3390/diseases14120479",
+    "pmid": "43237970",
+    "pmcid": "",
+    "url": "https://doi.org/10.3390/diseases14120479",
+    "firstPublicationDate": "2026-12-07",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "FOXP3+ T-Cell niches and high endothelial venule remodeling in the pre-metastatic lymph node microenvironment.",
+    "doi": "10.3389/fcell.2026.1998318",
+    "pmid": "43225242",
+    "pmcid": "PMC13890072",
+    "url": "https://doi.org/10.3389/fcell.2026.1998318",
+    "firstPublicationDate": "2026-12-07",
+    "firstIndexDate": "2026-12-22",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Aortic Branch Geometry and CTA-Defined Branch Involvement in Acute Type A Aortic Dissection.",
+    "doi": "10.3390/jcdd13120649",
+    "pmid": "43238394",
+    "pmcid": "",
+    "url": "https://doi.org/10.3390/jcdd13120649",
+    "firstPublicationDate": "2026-12-07",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Acute Pericarditis in Older Adults: Presentation, Inflammatory Profile and Recurrence in A Real-World Cohort.",
+    "doi": "10.1016/j.jacc.2026.11.061",
+    "pmid": "43219011",
+    "pmcid": "",
+    "url": "https://doi.org/10.1016/j.jacc.2026.11.061",
+    "firstPublicationDate": "2026-12-07",
+    "firstIndexDate": "2026-12-22",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Odynophagia-predominant subacute pericarditis presenting during a recreational run: a case report of prolonged diagnostic delay.",
+    "doi": "10.1093/ehjcr/ytag909",
+    "pmid": "43225788",
+    "pmcid": "PMC13892978",
+    "url": "https://doi.org/10.1093/ehjcr/ytag909",
+    "firstPublicationDate": "2026-12-04",
+    "firstIndexDate": "2026-12-22",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article",
+        "Case Reports",
+        "case-report"
+      ]
+    }
+  },
+  {
+    "title": "Pathophysiological mechanisms linking obstructive sleep apnea and chronic kidney disease.",
+    "doi": "10.1186/s12882-026-05530-8",
+    "pmid": "43229017",
+    "pmcid": "PMC13898095",
+    "url": "https://doi.org/10.1186/s12882-026-05530-8",
+    "firstPublicationDate": "2026-12-03",
+    "firstIndexDate": "2026-12-23",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Beyond Temperature and Arrest Time: An Integrated, Monitoring-Guided Strategy for Cerebral Protection During Adult Aortic Arch Surgery.",
+    "doi": "10.1053/j.jvca.2026.11.053",
+    "pmid": "43241209",
+    "pmcid": "",
+    "url": "https://doi.org/10.1053/j.jvca.2026.11.053",
+    "firstPublicationDate": "2026-12-02",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Review",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "[FABP4/CD36-driven adipocyte-like phenotypic switching of vascular smooth muscle cells contributes to aortic dissection progression].",
+    "doi": "10.12122/j.issn.1673-4254.2026.12.11",
+    "pmid": "43241396",
+    "pmcid": "",
+    "url": "https://doi.org/10.12122/j.issn.1673-4254.2026.12.11",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article",
+        "English Abstract"
+      ]
+    }
+  },
+  {
+    "title": "[Clinical profile and prognosis in Chinese patients with Takotsubo syndrome].",
+    "doi": "10.3760/cma.j.cn112148-20251224-00904",
+    "pmid": "43235717",
+    "pmcid": "",
+    "url": "https://doi.org/10.3760/cma.j.cn112148-20251224-00904",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-24",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Multicenter Study",
+        "Journal Article",
+        "English Abstract",
+        "Observational Study"
+      ]
+    }
+  },
+  {
+    "title": "Simplification amid the complexity of cardiovascular pharmacotherapy.",
+    "doi": "10.1093/ehjcvp/pvag103",
+    "pmid": "43227051",
+    "pmcid": "PMC13895350",
+    "url": "https://doi.org/10.1093/ehjcvp/pvag103",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-23",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "editorial",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Preoperative Lactate Dehydrogenase to Albumin Ratio and Early Severe Oxygenation Impairment After Aortic Surgery-A Retrospective Cohort Study.",
+    "doi": "10.3390/jcdd13120634",
+    "pmid": "43238380",
+    "pmcid": "",
+    "url": "https://doi.org/10.3390/jcdd13120634",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-25",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Iterative transformer-based framework for identifying rare cardiovascular diseases in unstructured clinical text",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13898695",
+    "url": "https://europepmc.org/article/PMC/PMC13898695",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-24",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Hydroxytyrosol Acetate Inhibits Angiogenesis in Rheumatoid Arthritis via the G3BP1‐Mediated HO‐1 Pathway",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13898822",
+    "url": "https://europepmc.org/article/PMC/PMC13898822",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-24",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Glycolysis-Related Genes as Myocardial Biomarkers in Hypertrophic Cardiomyopathy.",
+    "doi": "10.1111/jcmm.71487",
+    "pmid": "43235585",
+    "pmcid": "",
+    "url": "https://doi.org/10.1111/jcmm.71487",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-24",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Femoral artery ligation induces a lipid-associated macrophage program in ischemic skeletal muscle of male mice.",
+    "doi": "10.14814/phy2.71255",
+    "pmid": "43224937",
+    "pmcid": "PMC13894030",
+    "url": "https://doi.org/10.14814/phy2.71255",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-22",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    }
+  },
+  {
+    "title": "Cardiac timing and the Windkessel representation of effective arterial elastance.",
+    "doi": "10.14814/phy2.71272",
+    "pmid": "43224920",
+    "pmcid": "PMC13894028",
+    "url": "https://doi.org/10.14814/phy2.71272",
+    "firstPublicationDate": "2026-12-01",
+    "firstIndexDate": "2026-12-22",
+    "cardioupdate_detected_at": "2026-12-28",
+    "pubTypeList": {
+      "pubType": [
+        "Letter"
+      ]
+    }
+  },
+  {
     "title": "Clinical Features of Hereditary Transthyretin Amyloidosis With Polyneuropathy Carrying the A117S Variant: A Single-Center Case Series.",
     "doi": "10.1111/jns.70201",
     "pmid": "43242166",
@@ -132,7 +608,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article",
         "Case Reports"
       ]
@@ -149,7 +624,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -180,8 +654,7 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "Letter",
-        "IM"
+        "Letter"
       ]
     }
   },
@@ -196,7 +669,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -212,7 +684,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Editorial"
       ]
     }
@@ -228,7 +699,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -244,7 +714,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -260,7 +729,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -291,7 +759,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Editorial"
       ]
     }
@@ -307,7 +774,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -338,7 +804,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -369,7 +834,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -430,7 +894,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -446,7 +909,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -463,7 +925,6 @@
     "pubTypeList": {
       "pubType": [
         "Clinical Trial Protocol",
-        "IM",
         "Journal Article"
       ]
     }
@@ -479,7 +940,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -495,7 +955,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -511,7 +970,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -527,7 +985,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -559,7 +1016,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -607,7 +1063,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -623,7 +1078,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -669,7 +1123,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -701,7 +1154,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -732,7 +1184,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -764,7 +1215,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -780,7 +1230,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Editorial"
       ]
     }
@@ -796,7 +1245,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Multicenter Study",
         "Randomized Controlled Trial",
         "Journal Article"
@@ -815,7 +1263,6 @@
     "pubTypeList": {
       "pubType": [
         "Clinical Trial Protocol",
-        "IM",
         "Journal Article"
       ]
     }
@@ -831,7 +1278,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -847,7 +1293,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -863,7 +1308,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article",
         "Observational Study"
       ]
@@ -895,7 +1339,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -911,7 +1354,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -929,7 +1371,6 @@
     "pubTypeList": {
       "pubType": [
         "Comparative Study",
-        "IM",
         "Journal Article"
       ]
     }
@@ -945,7 +1386,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -961,7 +1401,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Editorial"
       ]
     }
@@ -1007,7 +1446,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1023,7 +1461,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Editorial"
       ]
     }
@@ -1039,7 +1476,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1070,7 +1506,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -1087,7 +1522,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1103,7 +1537,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1134,7 +1567,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1150,7 +1582,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1438,7 +1869,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1684,7 +2114,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Review",
         "Journal Article"
       ]
@@ -1791,7 +2220,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1807,7 +2235,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1883,7 +2310,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1899,7 +2325,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -1931,7 +2356,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
@@ -2259,7 +2683,6 @@
     "cardioupdate_detected_at": "2026-12-27",
     "pubTypeList": {
       "pubType": [
-        "IM",
         "Journal Article"
       ]
     }
