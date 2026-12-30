@@ -31,11 +31,12 @@ class BriefingReliabilityTests(unittest.TestCase):
         self.assertEqual(briefing.parsed_ai_items([], self.pool), [])
 
     def test_fallback_keeps_verified_source_link(self):
-        items = briefing.fallback_items(self.pool, translate=False)
+        with patch.object(briefing, "translate_extract", return_value="Se incluyeron 100 adultos. Las hospitalizaciones disminuyeron del 20% al 10%. Se requieren estudios mayores."):
+            items = briefing.fallback_items(self.pool)
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]["url"], "https://pubmed.ncbi.nlm.nih.gov/123/")
-        self.assertIn("Hospitalizations decreased from 20% to 10%.", items[0]["summary"])
-        self.assertEqual(items[0]["summary_source"], "abstract_original")
+        self.assertIn("del 20% al 10%", items[0]["summary"])
+        self.assertEqual(items[0]["summary_source"], "abstract_es")
         self.assertNotIn("what_happened", items[0])
 
 
@@ -69,7 +70,8 @@ class ClinicalCardiologyBriefingTests(unittest.TestCase):
         source["journalInfo"] = {"journal": {"title": "European Heart Journal"}}
         items = briefing.parsed_ai_items({"items": [self.item(0)]}, [source])
         self.assertEqual(items[0]["journal"], "European Heart Journal")
-        self.assertEqual(briefing.fallback_items([source], translate=False)[0]["journal"], "European Heart Journal")
+        with patch.object(briefing, "translate_extract", return_value="Se estudió la población."):
+            self.assertEqual(briefing.fallback_items([source])[0]["journal"], "European Heart Journal")
 
     def test_prevention_terms_and_database_do_not_override_clinical_design(self):
         prevention = self.source(1, title="LDL cholesterol apoB lipoprotein(a) carotid plaque CAC score review", pubtypes=["Review"])
@@ -108,11 +110,12 @@ class ClinicalCardiologyBriefingTests(unittest.TestCase):
 
     def test_fallback_has_ten_unique_sources_and_no_invented_findings(self):
         pool = [self.source(n) for n in range(12)]
-        items = briefing.fallback_items([pool[0]] + pool, translate=False)
+        with patch.object(briefing, "translate_extract", return_value="Se siguió a adultos con enfermedad cardiovascular."):
+            items = briefing.fallback_items([pool[0]] + pool)
         self.assertEqual(len(items), 10)
         self.assertEqual(len({x["url"] for x in items}), 10)
-        self.assertTrue(all(x["summary"] == pool[0]["abstractText"] for x in items))
-        self.assertTrue(all(x["summary_source"] == "abstract_original" for x in items))
+        self.assertTrue(all(x["summary"] == "Se siguió a adultos con enfermedad cardiovascular." for x in items))
+        self.assertTrue(all(x["summary_source"] == "abstract_es" for x in items))
 
     def test_structured_abstract_prioritizes_findings_and_keeps_complete_sentences(self):
         source = self.source(1)
@@ -122,17 +125,17 @@ class ClinicalCardiologyBriefingTests(unittest.TestCase):
             "RESULTS: Hospitalization occurred in 15% versus 25% (HR 0.60, 95% CI 0.42–0.85). "
             "CONCLUSIONS: The findings require independent confirmation."
         )
-        result = briefing.fallback_items([source], translate=False)[0]
+        excerpt = briefing.abstract_extract(source["abstractText"])
         for phrase in ("240 adults", "15% versus 25%", "HR 0.60", "independent confirmation"):
-            self.assertIn(phrase, result["summary"])
-        self.assertNotIn("vigilancia bibliográfica", result["summary"])
-        self.assertNotIn("RESULTS:", result["summary"])
-        self.assertEqual(result["title"], source["title"])
+            self.assertIn(phrase, excerpt)
+        self.assertNotIn("vigilancia bibliográfica", excerpt)
+        self.assertNotIn("RESULTS:", excerpt)
+        
 
     def test_metadata_only_is_not_published_as_a_clinical_summary(self):
         source = self.source(1)
         source.pop("abstractText")
-        self.assertEqual(briefing.fallback_items([source], translate=False), [])
+        self.assertEqual(briefing.fallback_items([source]), [])
         self.assertEqual(briefing.parsed_ai_items({"items": [self.item(0)]}, [source]), [])
 
     def test_local_translation_is_used_and_labelled(self):
@@ -141,6 +144,33 @@ class ClinicalCardiologyBriefingTests(unittest.TestCase):
             item = briefing.fallback_items([source])[0]
         self.assertEqual(item["summary"], "Resumen traducido.")
         self.assertEqual(item["summary_source"], "abstract_es")
+
+    def test_failed_or_english_translation_is_not_published(self):
+        source = self.source(1)
+        for translation in ("", "The patients were followed for clinical outcomes."):
+            with self.subTest(translation=translation), patch.object(briefing, "translate_extract", return_value=translation):
+                item = briefing.fallback_items([source])[0]
+                self.assertEqual(item["summary"], "")
+                self.assertEqual(item["summary_source"], "translation_pending")
+                self.assertEqual(item["url"], briefing.url(source))
+
+    def test_ai_english_summary_is_rejected(self):
+        self.assertEqual(briefing.parsed_ai_items({"items":[{"source_n":0,"summary":"The study assessed patients with heart failure."}]}, [self.source(0)]), [])
+
+    def test_translation_retries_complete_sentences_preserving_numbers(self):
+        original = "We enrolled 120 patients. Mortality was 15% versus 25%."
+        with patch.object(briefing, "local_translate", side_effect=[
+            "Se incluyeron 120 pacientes. La mortalidad fue del 51% frente al 25%.",
+            "Se incluyeron 120 pacientes.",
+            "La mortalidad fue del 15% frente al 25%.",
+        ]), patch.object(briefing, "_TRANSLATION_UNAVAILABLE", False):
+            result = briefing.translate_extract(original)
+        self.assertIn("15% frente al 25%", result)
+        self.assertNotIn("51%", result)
+
+    def test_translation_fails_closed_if_numbers_cannot_be_verified(self):
+        with patch.object(briefing, "local_translate", return_value="La mortalidad fue del 50%."), patch.object(briefing, "_TRANSLATION_UNAVAILABLE", False):
+            self.assertEqual(briefing.translate_extract("Mortality was 15%."), "")
 
     def test_numeric_signature_preserves_precision(self):
         self.assertEqual(briefing.number_signature("HR 0.60; 15%"), briefing.number_signature("HR 0,60; 15%"))

@@ -19,6 +19,7 @@
   }
 
   function summaryFor(item) {
+    if (['abstract_original','translation_pending'].includes(item.summary_source)) return '';
     if (typeof item.summary === 'string' && item.summary.trim()) return item.summary.trim();
     // Old bibliography-only editions had the same placeholder on every item.
     if (/^Se detectó una publicación reciente en /.test(item.what_happened || '')) return '';
@@ -40,7 +41,7 @@
       add(`Noticia ${i + 1} de ${items.length}. ${item.title || ''}`, i + 1);
       if (item.journal) add(`Fuente: ${item.journal}.`, i + 1);
       const summary = summaryFor(item);
-      if (summary) add(summary, i + 1, item.summary_source === 'abstract_original' ? 'en-US' : 'es-AR');
+      if (summary) add(summary, i + 1);
     });
     return segments;
   }

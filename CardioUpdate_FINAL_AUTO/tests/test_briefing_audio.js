@@ -51,7 +51,10 @@ test('new paragraph replaces old labels and fallback boilerplate in audio and vi
   const item = {title:'Trial', summary:'A clinical summary with 10% versus 20%.', summary_source:'abstract_original',
     what_happened:'Se detectó una publicación reciente en Journal durante la vigilancia bibliográfica.', why_relevant:'Texto antiguo'};
   const segments = buildSegments({date:edition.date,items:[item]});
-  assert(segments.some(x => x.text === item.summary && x.lang === 'en-US'));
+  assert(!segments.some(x => x.text === item.summary));
+  assert.equal(summaryFor(item), '');
+  assert.equal(summaryFor({...item,summary_source:'translation_pending'}), '');
+  assert.equal(summaryFor({...item,summary_source:'abstract_es',summary:'Resumen en castellano.'}), 'Resumen en castellano.');
   assert(!segments.some(x => /Hallazgo principal|Texto antiguo|Se detectó/.test(x.text)));
   assert.equal(summaryFor({...item,summary:undefined}), '');
   assert.equal(summaryFor(edition.items[0]), 'Hallazgo 1. Limitaciones 1. Implicación 1.');
@@ -72,6 +75,10 @@ test('briefing view renders exactly one escaped paragraph, original metadata and
   assert(box.innerHTML.includes('Resultados: 10% &lt; 20%.'));
   assert(box.innerHTML.includes('Original journal') && box.innerHTML.includes('https://doi.org/verified'));
   assert(!/Hallazgo principal|Por qué es relevante|Implicación práctica/.test(box.innerHTML));
+  context.BRIEFINGS[0].items.push({...item,summary_source:'abstract_original',summary:'This text must never appear.'});
+  vm.runInNewContext(code+'\nrenderBriefingHome();',context);
+  assert(!box.innerHTML.includes('This text must never appear.'));
+  assert(box.innerHTML.includes('traducción verificable al castellano'));
 });
 
 test('long passages use short segments without dropping or changing words', () => {

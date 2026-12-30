@@ -187,7 +187,7 @@ def parsed_ai_items(data, pool):
         link=url(x)
         if not link or key(x) in seen:continue
         summary=clean(z.get('summary'))
-        if not summary or not x.get('abstractText'):continue
+        if not looks_spanish(summary) or not x.get('abstractText'):continue
         seen.add(key(x))
         out.append({'title':clean(x.get('title')),'summary':summary,'summary_source':'ai',
             'source_title':clean(x.get('title')),'journal':journal_name(x),
@@ -240,7 +240,8 @@ def abstract_extract(abstract, max_words=105):
     def add(label, body):
         for sentence in SENTENCE_RE.split(body.strip()):
             sentence=sentence.strip()
-            if sentence:rows.append((label.upper(),sentence))
+            if sentence and not re.search(r'^(?:trial registration|clinical trial registration|clinicaltrials|registration number|PROSPERO|registry of clinical trials)\b',sentence,re.I):
+                rows.append((label.upper(),sentence))
     if len(segments)>1:
         add('',segments[0])
         for i in range(1,len(segments),2):
@@ -269,26 +270,61 @@ def abstract_extract(abstract, max_words=105):
 def number_signature(text):
     return Counter(n.replace(',','.') for n in re.findall(r'\d+(?:[.,]\d+)*',text))
 
+# A lightweight language guard rejects untranslated English while allowing
+# clinical abbreviations, proper names and technical terms in Spanish.
+SPANISH_WORDS=set("de del en el la los las un una unos unas y o con sin para por entre sobre que se su sus al es son fue fueron más menos durante tras estudio estudios pacientes resultados objetivo métodos conclusión riesgo resumen traducido hallazgo relevancia interpretación clínica hallazgos".split())
+ENGLISH_WORDS=set("the of and for with without in from by to was were are is this these those that which their between after before during study studies patients results findings objective methods conclusion risk background abstract trial".split())
+
+def looks_spanish(text):
+    words=re.findall(r'[a-záéíóúüñ]+',str(text or '').lower())
+    es=sum(w in SPANISH_WORDS for w in words)
+    en=sum(w in ENGLISH_WORDS for w in words)
+    return es>en and es>0
+
 _TRANSLATION_UNAVAILABLE=False
-def translate_extract(text):
-    """Reuse the existing free, local EN→ES model; keep original if unsafe/unavailable."""
+
+def local_translate(text):
+    """Use the existing local model; never call a paid translation service."""
     global _TRANSLATION_UNAVAILABLE
-    if not text or _TRANSLATION_UNAVAILABLE:return text
+    if not text or _TRANSLATION_UNAVAILABLE:return ''
     try:
         from update_studies import translator
         tok, model=translator()
         batch=tok([text],return_tensors='pt',padding=True,truncation=False)
-        if batch['input_ids'].shape[-1]>400:return text
+        if batch['input_ids'].shape[-1]>400:return ''
         generated=model.generate(**batch,max_new_tokens=400,num_beams=2)
-        translated=clean(tok.batch_decode(generated,skip_special_tokens=True)[0])
-        if translated and number_signature(translated)==number_signature(text):return translated
+        return clean(tok.batch_decode(generated,skip_special_tokens=True)[0])
     except Exception as exc:
         _TRANSLATION_UNAVAILABLE=True
         print(f'Traducción local no disponible: {type(exc).__name__}')
-    return text
+        return ''
 
-def fallback_items(pool, limit=TARGET_ITEMS, translate=True):
-    """Use a short source-abstract extract rather than repeated generic boilerplate."""
+def verified_translation(source, translated):
+    return (bool(translated) and translated!=source and looks_spanish(translated)
+            and number_signature(translated)==number_signature(source))
+
+def translate_extract(text):
+    """Retry by complete sentences if the initial translation loses numbers."""
+    if not text:return ''
+    if looks_spanish(text):return text
+    translated=local_translate(text)
+    if verified_translation(text,translated):return translated
+    if _TRANSLATION_UNAVAILABLE:return ''
+    sentences=[line.strip() for line in SENTENCE_RE.split(text) if line.strip()]
+    if len(sentences)<2:return ''
+    translated=[]
+    for sentence in sentences:
+        if looks_spanish(sentence):
+            translated.append(sentence)
+            continue
+        result=local_translate(sentence)
+        if not verified_translation(sentence,result):return ''
+        translated.append(result)
+    joined=' '.join(translated)
+    return joined if verified_translation(text,joined) else ''
+
+def fallback_items(pool, limit=TARGET_ITEMS):
+    """Keep bibliographic links even when a safe Spanish extract is unavailable."""
     out=[];seen=set()
     for x in pool:
         link=url(x)
@@ -296,12 +332,13 @@ def fallback_items(pool, limit=TARGET_ITEMS, translate=True):
         title=clean(x.get('title'))
         if not title:continue
         excerpt=abstract_extract(x.get('abstractText'))
-        if not excerpt:continue  # No invented results for metadata-only records.
-        summary=translate_extract(excerpt) if translate else excerpt
+        if not excerpt:continue
+        summary=translate_extract(excerpt)
+        if not looks_spanish(summary):summary=''
         seen.add(key(x))
         out.append({
             'title':title,'summary':summary,
-            'summary_source':'abstract_es' if summary!=excerpt else 'abstract_original',
+            'summary_source':'abstract_es' if summary else 'translation_pending',
             'source_title':title,'journal':journal_name(x),
             'source_database':x.get('source_database','Europe PMC'),'url':link,
             'specialty':source_specialty(x),'publication_date':clean(x.get('firstPublicationDate'))})

@@ -5,8 +5,8 @@
     "items": [
       {
         "title": "Effects of a Traditional Natural Dietary Supplement on Obesity: A Randomized Double-Blind Controlled Trial Assessing Body Composition, Lipid Profile, and Thyroid Function.",
-        "summary": "Background and aims Obesity and its metabolic complications are a significant public health challenge worldwide. An herbal medicament derived from Iranian traditional medicine manuscripts, comprising five medicinal plants, that is, Elwendia persica , Trachyspermum copticum , Foeniculum vulgare , Organum vulgare , and Ruta graveolens , plus lac, has long been used for weight loss and body composition modification as an ethnomedicinal compound. The blood lipid levels in both groups decreased after 3 months of intervention. Trial registration The trial was registered at the Iranian Registry of Clinical Trials (IRCT20210406050872N1).",
-        "summary_source": "abstract_original",
+        "summary": "Este ensayo aleatorizado, doble ciego y controlado estudió un preparado tradicional de origen vegetal en relación con la composición corporal, el perfil lipídico y la función tiroidea. Tras tres meses de intervención, los niveles de lípidos sanguíneos disminuyeron en ambos grupos. El extracto disponible no aporta la magnitud de la diferencia entre grupos ni permite concluir que el preparado sea superior al control.",
+        "summary_source": "abstract_es",
         "source_title": "Effects of a Traditional Natural Dietary Supplement on Obesity: A Randomized Double-Blind Controlled Trial Assessing Body Composition, Lipid Profile, and Thyroid Function.",
         "journal": "Health science reports",
         "source_database": "Europe PMC",
@@ -16,8 +16,8 @@
       },
       {
         "title": "CMR-Derived Native T1 and Extracellular Volume in Aortic Stenosis: A Systematic Review and Meta-Analysis",
-        "summary": "To synthesize evidence on cardiovascular magnetic resonance (CMR)-derived native T1 and extracellular volume fraction (ECV) in aortic stenosis (AS), and to evaluate their relationships with aortic valve area (AVA) and left ventricular ejection fraction (LVEF). PubMed, Web of Science, and Scopus were searched in August 2025 (PubMed updated in October 2026) for studies of adults with AS undergoing CMR T1 mapping that included a control group and reported native T1, ECV, AVA, or LVEF. Thirteen studies (1,152 participants) were included. AS is associated with higher myocardial ECV and native T1, consistent with diffuse myocardial remodeling.",
-        "summary_source": "abstract_original",
+        "summary": "Esta revisión sistemática y metaanálisis de resonancia magnética cardíaca evaluó el T1 nativo y la fracción de volumen extracelular en la estenosis aórtica, así como su relación con el área valvular y la fracción de eyección ventricular izquierda. Incluyó 13 estudios con 1.152 participantes. La estenosis aórtica se asoció con mayores valores de T1 nativo y volumen extracelular miocárdico, compatibles con remodelado miocárdico difuso. Se trata de evidencia asociativa, no de un ensayo de intervención.",
+        "summary_source": "abstract_es",
         "source_title": "CMR-Derived Native T1 and Extracellular Volume in Aortic Stenosis: A Systematic Review and Meta-Analysis",
         "journal": "",
         "source_database": "Europe PMC",
@@ -27,8 +27,8 @@
       },
       {
         "title": "Diagnostic and Prognostic Significance of Cardiac Magnetic Resonance Biomarkers in Hypertrophic Cardiomyopathy: An Updated Systematic Review and Meta-Analysis",
-        "summary": "Abstract Cardiac magnetic resonance (CMR) enables assessment of myocardial fibrosis, remodeling and function in hypertrophic cardiomyopathy (HCM), but the pooled diagnostic and prognostic value of CMR biomarkers remains uncertain. Following PRISMA 2020, we searched PubMed/MEDLINE, Embase, Scopus, Web of Science and the Cochrane Library to February 2026 and pooled weighted mean differences (WMDs) and risk ratios (RRs) using random-effects models; prognostic data were summarized narratively. PROSPERO CRD420261433210.",
-        "summary_source": "abstract_original",
+        "summary": "Esta revisión sistemática y metaanálisis actualizado evaluó el valor diagnóstico y pronóstico de los biomarcadores obtenidos mediante resonancia magnética cardíaca en la miocardiopatía hipertrófica. Los autores analizaron marcadores de fibrosis, remodelado y función ventricular mediante modelos de efectos aleatorios, con búsqueda bibliográfica hasta febrero de 2026. El extracto disponible describe la metodología, pero no proporciona resultados cuantitativos suficientes para establecer su utilidad clínica incremental.",
+        "summary_source": "abstract_es",
         "source_title": "Diagnostic and Prognostic Significance of Cardiac Magnetic Resonance Biomarkers in Hypertrophic Cardiomyopathy: An Updated Systematic Review and Meta-Analysis",
         "journal": "",
         "source_database": "Europe PMC",
@@ -551,8 +551,8 @@
       },
       {
         "title": "Long-term effects of gastric bypass on energy and glucose homeostasis and related hormonal pathways: a pilot study from an 8-year observational follow-up of the surgical arm of an RCT.",
-        "summary": "Background Roux-en-Y gastric bypass (RYGB) is an effective treatment for severe obesity and type 2 diabetes (T2D), but long-term endocrine adaptations and their relationship to glucometabolic outcomes remain not completely understood. Results Despite modest weight regain and a high rate of diabetes relapse (7 of 9), enhanced GLP-1, PYY, and cortisol responses to oral glucose persisted up to 8 years post-surgery. Neurohormonal adaptations, especially during an oral glucose challenge, are sustained up to 8 years after the intervention, but further research is needed to clarify their role in long-term metabolic regulation after RYGB. Clinicaltrials Gov registration NCT02729246, registered 2016-03-16.",
-        "summary_source": "abstract_original",
+        "summary": "Este estudio piloto evaluó las adaptaciones neurohormonales y metabólicas hasta ocho años después del bypass gástrico en Y de Roux. A pesar de una recuperación moderada del peso y de la recurrencia de diabetes en 7 de 9 pacientes, persistieron las respuestas aumentadas de GLP-1, PYY y cortisol a la glucosa oral. Los autores señalan que se requiere mayor investigación para esclarecer el papel de estas adaptaciones en la regulación metabólica a largo plazo.",
+        "summary_source": "abstract_es",
         "source_title": "Long-term effects of gastric bypass on energy and glucose homeostasis and related hormonal pathways: a pilot study from an 8-year observational follow-up of the surgical arm of an RCT.",
         "journal": "Endocrine",
         "source_database": "Europe PMC",
@@ -562,8 +562,8 @@
       },
       {
         "title": "Effect of ivabradine on exercise capacity in heart failure patients with reduced ejection fraction: a multicentre randomised controlled trial.",
-        "summary": "Background Ivabradine reduces heart rate (HR) and improves prognosis in heart failure (HF) with reduced ejection fraction (HFrEF); however its impact on exercise capacity is unclear. Methods In this multicentre, randomised controlled trial, 63 patients with HFrEF and an HR ≥75 bpm received ivabradine+standard HF therapy or standard HF therapy alone for 12 weeks. Results At week 12, the change in peak VO ₂ did not differ significantly between the groups (between-group difference, 0.71 mL/kg/min; 95% CI -0.88 to 2.31). Trial registration number Japan Registry of Clinical Trials (jRCTs 031200281).",
-        "summary_source": "abstract_original",
+        "summary": "Este ensayo clínico aleatorizado multicéntrico incluyó 63 pacientes con insuficiencia cardíaca con fracción de eyección reducida y frecuencia cardíaca ≥75 lpm. Comparó ivabradina más tratamiento habitual frente al tratamiento habitual durante 12 semanas. El cambio en el consumo máximo de oxígeno (VO₂ pico) no difirió significativamente entre los grupos: diferencia de 0,71 mL/kg/min (IC 95%: −0,88 a 2,31). Los resultados no demuestran una mejoría adicional de la capacidad de ejercicio en esta población.",
+        "summary_source": "abstract_es",
         "source_title": "Effect of ivabradine on exercise capacity in heart failure patients with reduced ejection fraction: a multicentre randomised controlled trial.",
         "journal": "Open heart",
         "source_database": "Europe PMC",
