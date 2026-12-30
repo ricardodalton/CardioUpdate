@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30T17:18:27.149979+00:00",
+    "items": [
+      {
+        "title": "Effects of a Traditional Natural Dietary Supplement on Obesity: A Randomized Double-Blind Controlled Trial Assessing Body Composition, Lipid Profile, and Thyroid Function.",
+        "summary": "Background and aims Obesity and its metabolic complications are a significant public health challenge worldwide. An herbal medicament derived from Iranian traditional medicine manuscripts, comprising five medicinal plants, that is, Elwendia persica , Trachyspermum copticum , Foeniculum vulgare , Organum vulgare , and Ruta graveolens , plus lac, has long been used for weight loss and body composition modification as an ethnomedicinal compound. The blood lipid levels in both groups decreased after 3 months of intervention. Trial registration The trial was registered at the Iranian Registry of Clinical Trials (IRCT20210406050872N1).",
+        "summary_source": "abstract_original",
+        "source_title": "Effects of a Traditional Natural Dietary Supplement on Obesity: A Randomized Double-Blind Controlled Trial Assessing Body Composition, Lipid Profile, and Thyroid Function.",
+        "journal": "Health science reports",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/hsr2.73707",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-27"
+      },
+      {
+        "title": "CMR-Derived Native T1 and Extracellular Volume in Aortic Stenosis: A Systematic Review and Meta-Analysis",
+        "summary": "To synthesize evidence on cardiovascular magnetic resonance (CMR)-derived native T1 and extracellular volume fraction (ECV) in aortic stenosis (AS), and to evaluate their relationships with aortic valve area (AVA) and left ventricular ejection fraction (LVEF). PubMed, Web of Science, and Scopus were searched in August 2025 (PubMed updated in October 2026) for studies of adults with AS undergoing CMR T1 mapping that included a control group and reported native T1, ECV, AVA, or LVEF. Thirteen studies (1,152 participants) were included. AS is associated with higher myocardial ECV and native T1, consistent with diffuse myocardial remodeling.",
+        "summary_source": "abstract_original",
+        "source_title": "CMR-Derived Native T1 and Extracellular Volume in Aortic Stenosis: A Systematic Review and Meta-Analysis",
+        "journal": "",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.21203/rs.3.rs-12241463/v1",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-29"
+      },
+      {
+        "title": "Diagnostic and Prognostic Significance of Cardiac Magnetic Resonance Biomarkers in Hypertrophic Cardiomyopathy: An Updated Systematic Review and Meta-Analysis",
+        "summary": "Abstract Cardiac magnetic resonance (CMR) enables assessment of myocardial fibrosis, remodeling and function in hypertrophic cardiomyopathy (HCM), but the pooled diagnostic and prognostic value of CMR biomarkers remains uncertain. Following PRISMA 2020, we searched PubMed/MEDLINE, Embase, Scopus, Web of Science and the Cochrane Library to February 2026 and pooled weighted mean differences (WMDs) and risk ratios (RRs) using random-effects models; prognostic data were summarized narratively. PROSPERO CRD420261433210.",
+        "summary_source": "abstract_original",
+        "source_title": "Diagnostic and Prognostic Significance of Cardiac Magnetic Resonance Biomarkers in Hypertrophic Cardiomyopathy: An Updated Systematic Review and Meta-Analysis",
+        "journal": "",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.21203/rs.3.rs-12241763/v1",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-29"
+      },
+      {
+        "title": "Causal Inference Methods in Observational Research: A Case Study of Coronary Thrombectomy in STEMI.",
+        "summary": "Los ensayos controlados aleatorios son el patrón oro para evaluar intervenciones terapéuticas, pero pueden ser poco prácticos en contextos reales.Se analizaron retrospectivamente las admisiones de IAMCEST en la base de datos clínica Vizient (2016-2023), comparando la trombectomía frente a la no trombectomía.De 92.041 admisiones, 14.718 (16,0%) incluyeron la trombectomía.En el análisis IV, los riesgos de accidente cerebrovascular estimados con y sin trombectomía fueron 2,47% y 2,38%, respectivamente (diferencia de riesgo, 0,09 puntos porcentuales, intervalo de confianza del 95% [IC] -1,93 a 2,10).Los análisis primarios emparejados y IV arrojaron hallazgos similares para el accidente cerebrovascular y la mortalidad, aunque las estimaciones IV fueron imprecisas.",
+        "summary_source": "abstract_es",
+        "source_title": "Causal Inference Methods in Observational Research: A Case Study of Coronary Thrombectomy in STEMI.",
+        "journal": "American heart journal",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.ahj.2026.107705",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-29"
+      },
+      {
+        "title": "Triglyceride-glucose index and clinical outcomes after transcatheter aortic valve replacement in pure aortic stenosis and pure aortic regurgitation: an observational single-centre matched study in China.",
+        "summary": "Objetivos Determinar si la asociación entre el índice basal de triglicéridos-glucosa (TyG) y los resultados clínicos después del reemplazo valvular aórtico transcatéter (TAVR) difiere entre los pacientes con estenosis aórtica pura (AS) y regurgitación aórtica pura (AR). Participantes Los adultos consecutivos sometidos a TAVR pura para AS o AR pura entre enero de 2019 y diciembre de 2024 fueron examinados. Resultados El TyG basal fue modestamente superior en AS pura que en AR pura (8,82±0,50 vs 8,70±0,46, p=0,003). Durante una mediana de seguimiento de 1084 días, la muerte por cualquier causa se produjo en 18 pacientes con AS pura y 29 con AR pura (7,0% vs 11,2%; rango logarítico p=0,046). Registro de ensayos No aplicable; estudio observacional retrospectivo.",
+        "summary_source": "abstract_es",
+        "source_title": "Triglyceride-glucose index and clinical outcomes after transcatheter aortic valve replacement in pure aortic stenosis and pure aortic regurgitation: an observational single-centre matched study in China.",
+        "journal": "BMJ open",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1136/bmjopen-2026-125683",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-28"
+      },
+      {
+        "title": "Concurrent Antibody-Drug Conjugate Therapy and Brain Radiotherapy for Breast Cancer Brain Metastases: A Retrospective Analysis of Safety and Efficacy.",
+        "summary": "Antecedentes Las metástasis cerebrales siguen siendo una causa importante de morbilidad y mortalidad en pacientes con cáncer de mama HER2 positivo y HER2 bajo. Métodos Se analizó retrospectivamente a 46 pacientes con BCBM HER2 positivo o HER2 bajo que se sometieron a radioterapia cerebral con o sin terapia anti-HER2 ADC concurrente. Los pacientes que recibieron terapia ADC simultánea demostraron una mediana bPFS numéricamente más larga que los que recibieron radioterapia sola (14,4 vs. 9,0 meses), aunque la diferencia no fue estadísticamente significativa (p = 0,161). Conclusión Terapia anti-HER2 ADC concurrente con radioterapia cerebral demostró fomentar la actividad intracraneal sin un aumento aparente de la lesión cerebral relacionada con la radiación.",
+        "summary_source": "abstract_es",
+        "source_title": "Concurrent Antibody-Drug Conjugate Therapy and Brain Radiotherapy for Breast Cancer Brain Metastases: A Retrospective Analysis of Safety and Efficacy.",
+        "journal": "Cancer innovation",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/cai2.70098",
+        "specialty": "Cardiooncología",
+        "publication_date": "2026-12-27"
+      },
+      {
+        "title": "Long-Term Outcomes of Subcutaneous ICD Therapy in Arrhythmogenic Cardiomyopathy: A Multicenter Cohort Study.",
+        "summary": "Antecedentes Los sistemas transvenosos están sobrecargados por complicaciones a largo plazo en pacientes con miocardiopatía arritmia (ACM). Métodos Ciento veintitrés pacientes consecutivos con MCA (edad media, 40±15 años; 67% hombres) fueron sometidos a implante de desfibrilador cardioverter implantable subcutáneo de novo. La variante fenotípica de la MCA fue fenotipo ACM de dominio derecho en 31 (25%) pacientes, fenotipo ACM biventricular en 57 (46%) pacientes y fenotipo ACM de dominio izquierdo en 35 (29%) pacientes de acuerdo con los recientes criterios diagnósticos de consenso del Grupo de Trabajo Europeo 2024. URL del registro: https://www.clinictrials.gov; Identificador único: CT02275637.",
+        "summary_source": "abstract_es",
+        "source_title": "Long-Term Outcomes of Subcutaneous ICD Therapy in Arrhythmogenic Cardiomyopathy: A Multicenter Cohort Study.",
+        "journal": "Circulation. Arrhythmia and electrophysiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1161/circep.126.015418",
+        "specialty": "Arritmias y electrofisiología",
+        "publication_date": "2026-12-29"
+      },
+      {
+        "title": "Cystatin C and the Depression-Cardiovascular Risk Link in Diabetes and Prediabetes: The CHARLS Chinese Cohort.",
+        "summary": "Objetivo Examinar si la cistatina C (Cys-C) influye en el riesgo de enfermedad cardiovascular de nuevo inicio (ECV) relacionada con la depresión en pacientes con prediabetes o diabetes para informar sobre el manejo del riesgo. Métodos Este análisis secundario de una cohorte de CHARLS recopilada de forma prospectiva (2011-2020) incluyó a 2964 pacientes con prediabetes o diabetes. Resultados La depresión se asoció significativamente con un riesgo de ECV de nuevo inicio más alto (OR = 1,37, IC 95%: 1,10-1,71, p = 0,004). Cys-C no se asoció directamente con el riesgo de ECV de nuevo inicio (OR = 1,12, IC 95%: 0,91-1,37, p = 0,298). La evaluación combinada de la función renal y la salud mental puede ayudar a estratificar el riesgo, y estos hallazgos requieren validación adicional en cohortes independientes.",
+        "summary_source": "abstract_es",
+        "source_title": "Cystatin C and the Depression-Cardiovascular Risk Link in Diabetes and Prediabetes: The CHARLS Chinese Cohort.",
+        "journal": "Journal of clinical laboratory analysis",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/jcla.70418",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-28"
+      },
+      {
+        "title": "Age-dependent risks of thrombosis and bleeding in atrial fibrillation patients treated with direct oral anticoagulants: a retrospective cohort study.",
+        "summary": "Antecedentes La fibrilación auricular (AF) se asocia con riesgos de tromboembolismo y sangrado dependientes de la edad durante la anticoagulación. Métodos En esta cohorte retrospectiva de 2.396 pacientes tratados en el Hospital de Zhongshan entre 2020 y 2023, los participantes se estratificaron en Resultados Tromboembolismo arterial, la variable principal, se produjo en 19 pacientes (1,0% frente a 0,6% en el grupo de ≥65 años) y no se asoció de forma independiente con la edad (HR ajustada 0,78 por 10 años, IC 95% [0,52-1,15], p = 0,206). Rivaroxabán se asoció con mayor riesgo de sangrado que el dabigatrán, apoyando la anticoagulación estratificada por edad; si esto refleja una diferencia verdadera o una confusión residual requiere confirmación prospectiva.",
+        "summary_source": "abstract_es",
+        "source_title": "Age-dependent risks of thrombosis and bleeding in atrial fibrillation patients treated with direct oral anticoagulants: a retrospective cohort study.",
+        "journal": "PeerJ",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.7717/peerj.22129",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-25"
+      },
+      {
+        "title": "Outcomes of Adolescents and Adults With Turner Syndrome After Cardiovascular Surgery: A Multicenter Study.",
+        "summary": "El objetivo fue describir los resultados quirúrgicos parciales de los pacientes con síndrome de Turner (TS) después de intervenciones cardiovasculares; los eventos tardíos se definieron como hospitalización o reintervención dentro de 1 año de la operación; se produjeron efusiones pleurales en 20 pacientes (47%); 4 requirieron colocación de tubo torácico o drenaje invasivo; 11 pacientes (26%) tuvieron hemorragias que requirieron transfusión; y 8 pacientes (19%) tuvieron fibrilación auricular postoperatoria o aleteo; los proveedores deben considerar estos riesgos cuando asesoren a pacientes jóvenes y sanos sobre estas cirugías electivas.",
+        "summary_source": "abstract_es",
+        "source_title": "Outcomes of Adolescents and Adults With Turner Syndrome After Cardiovascular Surgery: A Multicenter Study.",
+        "journal": "The Journal of surgical research",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.jss.2026.11.054",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-29"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "bibliographic_fallback",
+    "summary_format": 2
+  },
+  {
     "date": "2026-12-29",
     "generated_at": "2026-12-29T04:40:18.462149+00:00",
     "items": [
