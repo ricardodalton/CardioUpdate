@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31T17:31:01.731600+00:00",
+    "items": [
+      {
+        "title": "Association Between Statin Use and Achilles Tendon Disorders in Adults: A Systematic Review.",
+        "summary": "Las estatinas son eficaces en la prevención cardiovascular, sin embargo, su asociación con los trastornos del tendón de Aquiles no está clara, es una revisión sistemática para la cual se buscaron múltiples bases de datos desde el inicio hasta mayo de 2026 y se siguió la guía PRISMA 2020. Once estudios publicados entre 2001 y 2023 fueron incluidos en la revisión sistemática, incluyendo grandes estudios observacionales y reportes clínicos más pequeños. Los tamaños de muestra reportados en los estudios con datos disponibles superaron los 450.000 participantes.",
+        "summary_source": "abstract_es",
+        "source_title": "Association Between Statin Use and Achilles Tendon Disorders in Adults: A Systematic Review.",
+        "journal": "Journal of foot and ankle research",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1002/jfa2.70262",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2027"
+      },
+      {
+        "title": "Real-world adherence and effectiveness of lipid-lowering biological therapy in a Spanish cohort: An observational cross-sectional study.",
+        "summary": "Para evaluar la adhesión a los inhibidores de la proproteína convertasa subtilisina/kexina tipo 9 en pacientes con hipercolesterolemia primaria y dislipidemia, identificar los factores que influyen en la adhesión y evaluar su efectividad en la reducción de los niveles de lípidos, el cuestionario de adherencia a medicamentos simplificados, la proporción de días cubiertos y la escala analógica visual, la media de edad (DE) fue de 61 años (±10,7) y el 65% (66) fueron varones, la tasa media de adhesión fue de 79,5% utilizando el cuestionario de adhesión a medicamentos simplificados, el 97% con la proporción de días cubiertos y el 90,2% con la escala analógica visual. Intervenciones como la educación del paciente, el seguimiento estrecho y el seguimiento regular podrían ayudar a optimizar aún más la adhesión y los resultados clínicos.",
+        "summary_source": "abstract_es",
+        "source_title": "Real-world adherence and effectiveness of lipid-lowering biological therapy in a Spanish cohort: An observational cross-sectional study.",
+        "journal": "Farmacia hospitalaria : organo oficial de expresion cientifica de la Sociedad Espanola de Farmacia Hospitalaria",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.farma.2026.05.009",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-30"
+      },
+      {
+        "title": "Intraoperative Tachycardia Burden and Detrended Heart Rate Variability in Relation to Mortality and ICU Admission After Abdominal Surgery: A Retrospective Cohort Study Based on the INSPIRE Database",
+        "summary": "Resumen Antecedentes La hipotensión intraoperatoria tiene una base de evidencia madura, pero la señal de la frecuencia cardíaca -cuánto tiempo es un paciente taquicárdico, cuánta variabilidad se mantiene y de qué manera se mueve la frecuencia cardíaca cuando la presión cae - normalmente se derrumbó en una media. Las exposiciones fueron carga de taquicardia, desviación estándar de la frecuencia cardíaca destendida, duración de la hipotensión (minutos con resultados de la PAM De 18.250 operaciones abdominales, 16.037 formaron la muestra analítica primaria (365 días de mortalidad 6,02%); los valores liberados fueron censurados y redondeados a 46-108 lpm, por lo que las estimaciones de la carga son conservadoras.",
+        "summary_source": "abstract_es",
+        "source_title": "Intraoperative Tachycardia Burden and Detrended Heart Rate Variability in Relation to Mortality and ICU Admission After Abdominal Surgery: A Retrospective Cohort Study Based on the INSPIRE Database",
+        "journal": "",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.21203/rs.3.rs-12210414/v1",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-30"
+      },
+      {
+        "title": "Elevated early shock index and in-hospital mortality among critically ill adults with pelvic ring or acetabular fractures and preserved systolic blood pressure: a two-cohort study.",
+        "summary": "Los adultos con anillo pélvico o fracturas acetabulares que sobrevivieron y permanecieron en la UTI a través de un punto de referencia de 2 h fueron elegibles; el aumento de la IAM inicial estuvo presente en 105 pacientes (22,7%) en el MIMIC-IV y 131 (28,2%) en la UTI-CRD; la mortalidad fue del 12,4% frente al 6,4% en el SI ≥ 0,9 frente al < 0,9 en el MIC-IV y del 12,2% frente al 7,2% en el IUC-CRD; estos hallazgos apoyan una evaluación adicional de la IAM como marcador de riesgo hemodinámico adyuvante en pacientes con mediana preservada de PAS temprana.",
+        "summary_source": "abstract_es",
+        "source_title": "Elevated early shock index and in-hospital mortality among critically ill adults with pelvic ring or acetabular fractures and preserved systolic blood pressure: a two-cohort study.",
+        "journal": "Injury",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.injury.2026.114067",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-29"
+      },
+      {
+        "title": "Cost-effectiveness analysis of a transcatheter valve repair system for treating degenerative mitral valve regurgitation in those at prohibitive risk of mitral valve repair in a UK healthcare setting.",
+        "summary": "Se recomienda la reparación de válvulas o cirugía de reemplazo para la regurgitación mitral degenerativa (DMR), pero es de riesgo prohibitivo para muchos. Se realizó un análisis de costo-efectividad utilizando una combinación de modelos de supervivencia dividida y \"proporción en estado\" basados en clases de la New York Heart Association (NYHA). A un umbral de £30.000 por año de vida ajustado a la calidad (QALY), el sistema PASCAL es rentable comparado con la terapia médica sola, con una relación de costo-efectividad incremental probabilista estimada de £12,877/QALY. El sistema PASCAL puede ser considerado una alternativa rentable a la terapia médica solo para pacientes con DMR en riesgo quirúrgico prohibitivo, desde una perspectiva del NHS del Reino Unido.",
+        "summary_source": "abstract_es",
+        "source_title": "Cost-effectiveness analysis of a transcatheter valve repair system for treating degenerative mitral valve regurgitation in those at prohibitive risk of mitral valve repair in a UK healthcare setting.",
+        "journal": "Journal of medical economics",
+        "source_database": "PubMed",
+        "url": "https://doi.org/10.1080/13696998.2026.2778296",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2026-12-31"
+      },
+      {
+        "title": "A composite biomarker score for monitoring outcomes of exercise-based cardiac rehabilitation in patients with coronary artery disease.",
+        "summary": "El objetivo de este estudio fue evaluar la efectividad de una puntuación de biomarcadores en sangre para el seguimiento de la reducción del riesgo cardiovascular durante y después de la rehabilitación cardiaca con base en ejercicio (ECR) en pacientes con enfermedad arterial coronaria (ECD). Se realizó un estudio prospectivo de cohorte longitudinal en el que participaron 528 pacientes con EAC (edad = 56,1 ± 7,0 años, media ± DE; 20% mujeres) sometidos a fase central II ECR. El riesgo de mortalidad a 10 años estimado por el CRBS disminuyó del 19,0% al 15,4% durante la fase II ECR (p < 0,0001).",
+        "summary_source": "abstract_es",
+        "source_title": "A composite biomarker score for monitoring outcomes of exercise-based cardiac rehabilitation in patients with coronary artery disease.",
+        "journal": "Journal of sport and health science",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.jshs.2026.101209",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-30"
+      },
+      {
+        "title": "Mini-Thoracotomy, Mini-J-incision Sternotomy and Full Sternotomy for Isolated Aortic Valve Disease: Pain and Safety Beyond Cosmesis.",
+        "summary": "Antecedentes En este estudio se compararon los resultados clínicos postoperatorios después de la sustitución/reparación de la válvula aórtica aislada mediante minitoracotomía, esternotomía de mini-incisión J y abordaje de la esternotomía completa en un solo centro de alto volumen. Se desarrollaron tres modelos de propensión: mini-toracotomía versus mini-incisión J, mini-toracotomía versus esternotomía completa y mini-incisión versus esternotomía completa.",
+        "summary_source": "abstract_es",
+        "source_title": "Mini-Thoracotomy, Mini-J-incision Sternotomy and Full Sternotomy for Isolated Aortic Valve Disease: Pain and Safety Beyond Cosmesis.",
+        "journal": "The Annals of thoracic surgery",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1016/j.athoracsur.2026.12.008",
+        "specialty": "Valvulopatías",
+        "publication_date": "2026-12-28"
+      },
+      {
+        "title": "Beyond Diagnostic Accuracy: Demonstrating Clinical Utility and Patient Benefit of Artificial Intelligence Enabled Electrocardiography",
+        "summary": "La electrocardiografía artificial (AI-ECG) permite ampliar la utilidad del electrocardiograma estándar más allá de la interpretación convencional de la forma de onda identificando firmas sutiles de enfermedades cardiovasculares no reconocidas y estratificando a pacientes para pruebas diagnósticas específicas o vigilancia más estrecha. En atención primaria, el ensayo EAGLE aumentó los diagnósticos de 90 días de fracción de eyección del ventrículo izquierdo reducida del 1,6% al 2,1%, pero no demostró reducciones en la hospitalización o mortalidad por insuficiencia cardíaca. En última instancia, la cuestión definitoria no es simplemente si AI-ECG detecta más anomalías subclínicas, sino si actuar sobre sus resultados confiere un beneficio clínico suficiente para justificar la carga posterior asociada.",
+        "summary_source": "abstract_es",
+        "source_title": "Beyond Diagnostic Accuracy: Demonstrating Clinical Utility and Patient Benefit of Artificial Intelligence Enabled Electrocardiography",
+        "journal": "",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.20944/preprints202612.3042.v1",
+        "specialty": "Miocardiopatías y miocarditis",
+        "publication_date": "2026-12-28"
+      },
+      {
+        "title": "Undiagnosed Paraganglioma Complicated by Intraoperative Ventricular Fibrillation and Takotsubo-Like Cardiomyopathy: A Case Report.",
+        "summary": "Los feocromocitomas y paragangliomas (PPGL) son tumores neuroendocrinos poco comunes que pueden segregar catecolaminas, lo que lleva a diversas manifestaciones clínicas, especialmente trastornos cardiovasculares como hipertensión, arritmias y cardiomiopatía, que conllevan riesgos significativos de morbilidad y mortalidad si no se detectan o manejan de manera óptima antes de la cirugía.Este caso destaca los principales desafíos perioperatorios que plantean los PPGL y subraya la importancia crítica de un abordaje multidisciplinario que involucra anestesiología, cirugía, endocrinología y radiología para asegurar el diagnóstico oportuno, optimizar la preparación preoperatoria e implementar estrategias anestésicas perioperatorias apropiadas, reduciendo así el riesgo de eventos cardiovasculares catastróficos.",
+        "summary_source": "abstract_es",
+        "source_title": "Undiagnosed Paraganglioma Complicated by Intraoperative Ventricular Fibrillation and Takotsubo-Like Cardiomyopathy: A Case Report.",
+        "journal": "Case reports in anesthesiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1155/cria/7243911",
+        "specialty": "Aorta y enfermedad vascular periférica",
+        "publication_date": "2026-12-28"
+      },
+      {
+        "title": "Short-term risk of major adverse cardiac and cerebrovascular events following herpes zoster: a self-controlled case series study in China.",
+        "summary": "El objetivo Herpes zoster (HZ) se ha asociado con un aumento de los riesgos de eventos cardíacos y cerebrovasculares adversos mayores (MACCE), sin embargo la evidencia de poblaciones chinas sigue siendo limitada, la edad media fue de 68,3 (±10,8) años y el 45,5% fueron varones. Resultados El IRR ajustado para MACCE dentro de 90 días después del herpes zoster fue de 2,36 (IC 95% 2,28 a 2,44). El riesgo alcanzó su máximo durante los primeros 14 días (IRR ajustado (aIRR)=6,15, IC 95% 5,89 a 6,42) y disminuyó gradualmente después. Estos hallazgos apoyan una vigilancia clínica mejorada durante el período postherpético y subrayan el potencial beneficio doble de la vacunación con herpes zoster para prevenir tanto la infección como las complicaciones vasculares posteriores.",
+        "summary_source": "abstract_es",
+        "source_title": "Short-term risk of major adverse cardiac and cerebrovascular events following herpes zoster: a self-controlled case series study in China.",
+        "journal": "BMJ open",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1136/bmjopen-2026-120536",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2026-12-26"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "bibliographic_fallback",
+    "summary_format": 2
+  },
+  {
     "date": "2026-12-30",
     "generated_at": "2026-12-30T17:18:27.149979+00:00",
     "items": [
