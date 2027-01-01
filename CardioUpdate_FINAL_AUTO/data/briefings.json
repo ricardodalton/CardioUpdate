@@ -1,5 +1,125 @@
 [
   {
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T17:43:22.754619+00:00",
+    "items": [
+      {
+        "title": "Asundexian in Cardiovascular Disease: Does Factor XIa Inhibition Improve Clinical Outcomes? A Systematic Review and Meta-Analysis.",
+        "summary": "Antecedentes Asundexiano, un inhibidor oral del factor XIa, ha surgido como un agente antitrombótico potencial con el objetivo de reducir los acontecimientos tromboembólicos al tiempo que se minimiza el sangrado. Métodos Después de PRISMA 2020, agrupamos PACIFIC-AF, PACIFIC-AMI, PACIFIC-STROKE, OCEANIC-AF y OCEANIC-STROKE (31,301 participantes) como coeficientes de riesgo (RR) con intervalos de confianza del 95% (IC) utilizando modelos de efectos aleatorios, estratificados por indicación (fibrilación auricular [AF], ictus no cardioembólico, infarto de miocardio [IM]). Resultados Los efectos difieren según la indicación (interacción p 2 = 75%) o sangrado (RR 0,87, 0,49 a 1,54; I 2 = 86%), sin interacción de dosis. Registro El protocolo de revisión fue registrado prospectivamente en el Registro Prospectivo Internacional de Exámenes Sistemáticos (PROSPERO; CRD420261471065).",
+        "summary_source": "abstract_es",
+        "source_title": "Asundexian in Cardiovascular Disease: Does Factor XIa Inhibition Improve Clinical Outcomes? A Systematic Review and Meta-Analysis.",
+        "journal": "Clinical cardiology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/clc.70573",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "Short-Term Testosterone Therapy in Testicular Cancer Survivors to Lower Fat and Cardiometabolic Risk: A Double-Blind, Randomized, Placebo-Controlled Trial.",
+        "summary": "Antecedentes Los sobrevivientes de cáncer testicular (TCS) tratados con quimioterapia tienen un mayor riesgo de desarrollar hipogonadismo y sobrepeso, resultando en un mayor riesgo de enfermedades cardiometabólicas. Métodos En este ensayo doble ciego, aleatorizado, controlado con placebo, el SCT con testosterona baja (2 y > 1 año después de la quimioterapia recibió 20 semanas de TRT o placebo, seguido de 20 semanas de TRT abierta. Resultados Después de 20 semanas, la mediana del cambio porcentual en la masa grasa no difirió entre los grupos TRT (-1,5%, n = 16) y placebo (0,3%, n = 15) (p = 0,653). Este patrón sugiere que los futuros estudios controlados con placebo pueden beneficiarse de una duración del tratamiento más larga.",
+        "summary_source": "abstract_es",
+        "source_title": "Short-Term Testosterone Therapy in Testicular Cancer Survivors to Lower Fat and Cardiometabolic Risk: A Double-Blind, Randomized, Placebo-Controlled Trial.",
+        "journal": "Andrology",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1111/andr.70445",
+        "specialty": "Dislipidemias",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "Predictors of Peak Body Weight Loss With Semaglutide in the SELECT Trial.",
+        "summary": "Objetivo Evaluar si las características basales clínicamente disponibles predicen la pérdida de peso corporal máximo porcentual (%BWL) lograda con el uso crónico de semaglutida.Diseño y métodos de investigación SELECT (Efectos de Semaglutida en los Resultados Cardiovasculares en Personas con Sobrepeso u Obesidad) evaluó los beneficios cardiovasculares de semaglutida en adultos (edad media 62 años, 72% hombres) con obesidad y enfermedad aterosclerótica preexistente sin diabetes.Demografía basal, historia clínica, variables de laboratorio y mediciones clínicas fueron predictores candidatos de pico %BWL evaluados en un modelo lineal general estimado con mínimos cuadrados ordinarios.Las mujeres tratadas con la dosis más alta de semaglutida experimentaron el mayor %BWL.",
+        "summary_source": "abstract_es",
+        "source_title": "Predictors of Peak Body Weight Loss With Semaglutide in the SELECT Trial.",
+        "journal": "Diabetes care",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.2337/dc26-0784",
+        "specialty": "Dislipidemias",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "Intracardiac Extension and Inferior Vena Cava Tumor Thrombus in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis.",
+        "summary": "Antecedentes El carcinoma hepatocelular (HCC) es una de las principales causas de muertes relacionadas con el cáncer en todo el mundo. La mortalidad a los 6 y 12 meses fue estimada por el análisis de Kaplan-Meier. Resultados Un total de 474 estudios describieron a 3256 pacientes: 663 (20,4%) con afectación intracardíaca documentada y 2577 (79,1%) con trombo sólo de VCI. La edad media fue de 58,7 ± 14,4 años (567 de 581 pacientes descritos individualmente); el 89,7% eran varones. Debido a que faltan datos de desenlace para la mitad de los pacientes notificados y el seguimiento no está estandarizado, la fatalidad del caso agrupado es descriptiva y se necesitan registros prospectivos con seguimiento estandarizado.",
+        "summary_source": "abstract_es",
+        "source_title": "Intracardiac Extension and Inferior Vena Cava Tumor Thrombus in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis.",
+        "journal": "Cancer medicine",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/cam4.72582",
+        "specialty": "Insuficiencia cardíaca",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "Updated clinical recommendations for cardiovascular risk assessment to facilitate hormone therapy prescribing: incorporating PREVENT risk calculator and the 2026 multisociety lipid guidelines.",
+        "summary": "La enfermedad cardiovascular sigue siendo la principal causa de muerte entre las mujeres y es una consideración clave a la hora de evaluar a los candidatos para la terapia hormonal menopáusica (TC). Al integrar la evaluación del riesgo cardiovascular y el manejo de la menopausia, los médicos pueden optimizar la reducción del riesgo cardiovascular e individualizar las decisiones de tratamiento para las mujeres de mediana edad sintomáticas.",
+        "summary_source": "abstract_es",
+        "source_title": "Updated clinical recommendations for cardiovascular risk assessment to facilitate hormone therapy prescribing: incorporating PREVENT risk calculator and the 2026 multisociety lipid guidelines.",
+        "journal": "Menopause (New York, N.Y.)",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1097/gme.0000000000002953",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "Inclisiran for LDL-C Lowering Across Cardiovascular Disease Spectrum: Meta-Analysis of Randomised Controlled Trials.",
+        "summary": "Antecedentes Inclisiran es un tratamiento de ARN interferente pequeño de acción prolongada que produce inhibición sostenida de la síntesis de PCSK9 hepático y reducción de LDL-C. Se realizó un metaanálisis de los ensayos controlados aleatorizados disponibles para evaluar la eficacia y seguridad de inclisiran y evaluar si los efectos del tratamiento diferían según el estado de prevención primaria versus secundario. Inclisiran redujo significativamente los niveles de LDL-C (MD -48,01%, IC 95%: -53,35 a -42,67; p Conclusiones Inclisiran proporciona reducciones sustanciales y consistentes en LDL-C y otros parámetros lipídicos aterogénicos en pacientes con o sin ASCVD. La menor incidencia de MACE es exploratoria y el beneficio del resultado cardiovascular requiere confirmación en ensayos de resultados específicos con seguimiento a largo plazo.",
+        "summary_source": "abstract_es",
+        "source_title": "Inclisiran for LDL-C Lowering Across Cardiovascular Disease Spectrum: Meta-Analysis of Randomised Controlled Trials.",
+        "journal": "Endocrinology, diabetes & metabolism",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/edm2.70413",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "Effects of Vagus Nerve Stimulation on Hypertension: A Systematic Review.",
+        "summary": "Antecedentes La hipertensión arterial sistémica (SHA) es muy prevalente, y el control de la presión arterial (PA) sigue siendo un reto a pesar del tratamiento farmacológico. La estimulación del nervio vago (NSV), administrada de forma invasiva o no invasiva, ha sido investigada como una estrategia adyuvante potencial para modular estos mecanismos. Los estudios elegibles incluyeron ensayos aleatorizados o cuasialeatorios en humanos con HAS y estudios controlados en los que participaron modelos animales hipertensos, comparando el SVV invasivo o no invasivo con una condición de control.Los desacuerdos se resolvieron mediante discusión o consulta con un tercer revisor.",
+        "summary_source": "abstract_es",
+        "source_title": "Effects of Vagus Nerve Stimulation on Hypertension: A Systematic Review.",
+        "journal": "Physiotherapy research international : the journal for researchers and clinicians in physical therapy",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/pri.70384",
+        "specialty": "Dislipidemias",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "Efficacy and Safety of Oral PCSK9 Inhibitors in Adults With Hypercholesterolemia: A GRADE-Assessed Meta-Analysis and Meta-Regression of Randomized Controlled Trials With Trial Sequential Analysis.",
+        "summary": "Antecedentes Los inhibidores orales de PCSK9 están surgiendo como una alternativa conveniente a las terapias inyectables de PCSK9 para pacientes con hipercolesterolemia que requieren una reducción adicional de la lipoproteína de baja densidad (LDL-C). Métodos Realizamos una revisión sistemática y un metaanálisis de ensayos controlados aleatorizados (RCT) comparando inhibidores orales de PCSK9 con placebo en adultos con hipercolesterolemia que requieren una mayor reducción de la LDL-C. Representan una adición prometedora a la terapia hipolipemiante, aunque se necesitan datos de resultados cardiovasculares a más largo plazo.",
+        "summary_source": "abstract_es",
+        "source_title": "Efficacy and Safety of Oral PCSK9 Inhibitors in Adults With Hypercholesterolemia: A GRADE-Assessed Meta-Analysis and Meta-Regression of Randomized Controlled Trials With Trial Sequential Analysis.",
+        "journal": "Endocrinology, diabetes & metabolism",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1002/edm2.70407",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "Cardiovascular Risk Burden and Gaps in Lipid Management in MASLD: Evidence From a Real-World, Biopsy-Confirmed Multicentre Cohort.",
+        "summary": "Antecedentes y objetivos La enfermedad cardiovascular es una de las principales causas de mortalidad en la enfermedad hepática esteatómica asociada a disfunción metabólica (MASLD). Los pacientes fueron clasificados como pacientes con esteatosis simple, esteatohepatitis asociada a disfunción metabólica no avanzada (MASH; F0-F2) o MASH avanzada (F3-F4). Resultados Entre 1866 pacientes, el 26,5% tenía MASH avanzada y el 63,0% tenía RMC alta o muy alta. A pesar de la mejora de los niveles de CLD-LDL, el logro de los objetivos siguió siendo pobre, con un bajo tratamiento de estatina sustancial en pacientes de alto riesgo, destacando una brecha sustancial en la prevención cardiovascular y apoyando la evaluación y el manejo sistemático de la RRC en la MASLD.",
+        "summary_source": "abstract_es",
+        "source_title": "Cardiovascular Risk Burden and Gaps in Lipid Management in MASLD: Evidence From a Real-World, Biopsy-Confirmed Multicentre Cohort.",
+        "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1111/liv.71053",
+        "specialty": "Prevención cardiovascular y aterosclerosis",
+        "publication_date": "2027-01-01"
+      },
+      {
+        "title": "External assessment of discrimination and risk stratification of the ACUTE HF score for 30-day all-cause mortality in a Vietnamese cohort.",
+        "summary": "La puntuación ACUTE HF es una herramienta sencilla que combina variables clínicas, bioquímicas y ecocardiográficas para predecir los resultados a corto plazo en la insuficiencia cardiaca aguda (ICA). Para evaluar la discriminación y la estratificación de riesgo de la puntuación ACUTE HF para mortalidad por cualquier causa de 30 días en una cohorte vietnamita de pacientes hospitalizados con ICA. El resultado primario fue la mortalidad por todas las causas dentro de los 30 días del ingreso al índice. La mediana de edad fue de 71,5 años y 105 pacientes (52,5%) eran mujeres. Se necesitan estudios multicéntricos más grandes para evaluar su desempeño en otros entornos del sudeste asiático, y se necesitan estudios prospectivos para determinar si la atención guiada por score mejora los resultados clínicos.",
+        "summary_source": "abstract_es",
+        "source_title": "External assessment of discrimination and risk stratification of the ACUTE HF score for 30-day all-cause mortality in a Vietnamese cohort.",
+        "journal": "PloS one",
+        "source_database": "Europe PMC",
+        "url": "https://doi.org/10.1371/journal.pone.0365184",
+        "specialty": "Dislipidemias",
+        "publication_date": "2026-12-31"
+      }
+    ],
+    "target_items": 10,
+    "selection_policy": "clinical-cardiology-v1",
+    "selection_mode": "bibliographic_fallback",
+    "summary_format": 2
+  },
+  {
     "date": "2026-12-31",
     "generated_at": "2026-12-31T17:31:01.731600+00:00",
     "items": [
